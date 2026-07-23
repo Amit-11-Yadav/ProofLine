@@ -1,0 +1,7 @@
+transformers
+sentence-transformers
+torch
+rank_bm25
+pandas
+scikit-learn
+accelerate

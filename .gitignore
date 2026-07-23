@@ -1,0 +1,31 @@
+# Dataset
+data/
+
+# Model checkpoints
+subtask1/finetuned_labse_retriever/
+subtask1/finetuned_mdeberta_classifier/
+subtask1/finetuned_mdeberta_classifier_checkpoints/
+
+# FAISS
+subtask1/indices/
+
+# Predictions
+subtask1/outputs/
+subtask2/*.json
+
+# Python cache
+__pycache__/
+**/__pycache__/
+
+# Torch checkpoints
+*.pt
+*.pth
+*.safetensors
+training_args.bin
+optimizer.pt
+scheduler.pt
+rng_state.pth
+
+tmp_set_hf_token.py
+.env
+*.env
