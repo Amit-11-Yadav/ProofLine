@@ -1,42 +1,42 @@
 
 """
 subtask2/retrieval.py — Step 7 of the IndicClaimVer@FIRE-2026 plan.
- 
+
 Given a claim, retrieves real evidence passages from:
   1. A domain-restricted web search (Serper.dev by default)
   2. Wikipedia (language-appropriate)
 then deduplicates near-identical passages using the fine-tuned LaBSE
 embedding model from Step 4 (cosine similarity via the model itself,
 not the word-overlap heuristic the previous draft used).
- 
+
 Environment variables required:
   SERPER_API_KEY   — free key from https://serper.dev
- 
+
 Swap search providers: replace the body of search_web() with a Bing/Google
 CSE call — keep the same return shape (list of {"url","title","snippet"}).
 """
- 
+
 import os
 import re
 import sys
 import json
 from pathlib import Path
 from typing import Any, Dict, List, Optional
- 
+
 import numpy as np
 import requests
 from sentence_transformers import SentenceTransformer
- 
+
 try:
     import trafilatura
 except ImportError:
     trafilatura = None
- 
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
- 
- 
+
+
 # ---------------------------------------------------------------------------
 # Domain allow-lists (Step 7.2 of the plan) — adjust freely per your judgment
 # of which fact-check / news sources you trust for each language.
@@ -61,21 +61,21 @@ DOMAIN_ALLOWLIST = {
         "indianexpress.com", "timesofindia.indiatimes.com",
     ],
 }
- 
+
 WIKI_API = {
     "english": "https://en.wikipedia.org/w/api.php",
     "hindi": "https://hi.wikipedia.org/w/api.php",
     "bengali": "https://bn.wikipedia.org/w/api.php",
     "codemix": "https://en.wikipedia.org/w/api.php",
 }
- 
+
 SERPER_URL = "https://google.serper.dev/search"
- 
- 
+
+
 def normalize_text(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip().lower()
- 
- 
+
+
 def detect_language(entry_id: str) -> str:
     """
     Best-effort language detection from the claim ID pattern, e.g.
@@ -91,8 +91,8 @@ def detect_language(entry_id: str) -> str:
     if "/CM/" in upper_id or "CODEMIX" in upper_id:
         return "codemix"
     return "english"
- 
- 
+
+
 # ---------------------------------------------------------------------------
 # Step 7.2 — domain-restricted web search
 # ---------------------------------------------------------------------------
@@ -103,11 +103,11 @@ def search_web(query: str, language: str = "english", num_results: int = 6) -> L
             "SERPER_API_KEY environment variable not set. Get a free key at "
             "https://serper.dev and run (Windows cmd): set SERPER_API_KEY=your_key_here"
         )
- 
+
     domains = DOMAIN_ALLOWLIST.get(language, DOMAIN_ALLOWLIST["english"])
     site_filter = " OR ".join(f"site:{d}" for d in domains)
     full_query = f"{query} ({site_filter})"
- 
+
     resp = requests.post(
         SERPER_URL,
         headers={"X-API-KEY": api_key, "Content-Type": "application/json"},
@@ -116,7 +116,7 @@ def search_web(query: str, language: str = "english", num_results: int = 6) -> L
     )
     resp.raise_for_status()
     data = resp.json()
- 
+
     results = []
     for item in data.get("organic", [])[:num_results]:
         results.append({
@@ -125,8 +125,8 @@ def search_web(query: str, language: str = "english", num_results: int = 6) -> L
             "snippet": item.get("snippet", ""),
         })
     return results
- 
- 
+
+
 # ---------------------------------------------------------------------------
 # Step 7.3 — Wikipedia
 # ---------------------------------------------------------------------------
@@ -142,7 +142,7 @@ def search_wikipedia(query: str, language: str = "english") -> Optional[Dict[str
         if not hits:
             return None
         title = hits[0]["title"]
- 
+
         extract_resp = requests.get(api_url, params={
             "action": "query", "prop": "extracts", "exintro": True,
             "explaintext": True, "titles": title, "format": "json",
@@ -161,32 +161,43 @@ def search_wikipedia(query: str, language: str = "english") -> Optional[Dict[str
     except requests.RequestException:
         return None
     return None
- 
- 
+
+
 # ---------------------------------------------------------------------------
 # Step 7.4 — fetch full page text (falls back to the search snippet if the
 # page can't be fetched/parsed, so one bad URL doesn't kill retrieval).
+# Uses a hard timeout via requests instead of trafilatura.fetch_url(),
+# whose default timeout handling is unreliable and can hang far longer
+# than expected on a slow/dead site.
 # ---------------------------------------------------------------------------
-def fetch_page_text(url: str) -> Optional[str]:
+def fetch_page_text(url: str, timeout: int = 8) -> Optional[str]:
     if not url or trafilatura is None:
         return None
     try:
-        downloaded = trafilatura.fetch_url(url)
-        if not downloaded:
-            return None
-        text = trafilatura.extract(downloaded, favor_precision=True)
+        resp = requests.get(
+            url,
+            timeout=timeout,
+            headers={"User-Agent": "Mozilla/5.0"},
+            allow_redirects=True,
+        )
+        resp.raise_for_status()
+    except requests.exceptions.RequestException:
+        return None  # dead/slow site — skip it, don't hang the pipeline
+
+    try:
+        text = trafilatura.extract(resp.text, favor_precision=True)
         return text.strip() if text else None
     except Exception:
         return None
- 
- 
+
+
 # ---------------------------------------------------------------------------
 # Step 7.5 — embedding-based deduplication, reusing the fine-tuned retriever
 # from Step 4 (this replaces the word-overlap heuristic from the old draft).
 # ---------------------------------------------------------------------------
 _EMBEDDER = None
- 
- 
+
+
 def get_embedder() -> SentenceTransformer:
     global _EMBEDDER
     if _EMBEDDER is None:
@@ -195,8 +206,8 @@ def get_embedder() -> SentenceTransformer:
             model_path = "sentence-transformers/LaBSE"  # fallback to base model
         _EMBEDDER = SentenceTransformer(str(model_path))
     return _EMBEDDER
- 
- 
+
+
 def deduplicate_passages(passages: List[Dict[str, Any]], threshold: float = 0.92) -> List[Dict[str, Any]]:
     if not passages:
         return []
@@ -204,12 +215,12 @@ def deduplicate_passages(passages: List[Dict[str, Any]], threshold: float = 0.92
     valid = [(p, t) for p, t in zip(passages, texts) if t]
     if not valid:
         return []
- 
+
     embedder = get_embedder()
     vectors = embedder.encode(
         [t for _, t in valid], normalize_embeddings=True, convert_to_numpy=True
     )
- 
+
     kept: List[Dict[str, Any]] = []
     kept_vectors: List[np.ndarray] = []
     for (passage, _text), vector in zip(valid, vectors):
@@ -223,14 +234,17 @@ def deduplicate_passages(passages: List[Dict[str, Any]], threshold: float = 0.92
             kept.append(passage)
             kept_vectors.append(vector)
     return kept
- 
- 
+
+
 # ---------------------------------------------------------------------------
 # Orchestration — Step 7 end-to-end for one claim
 # ---------------------------------------------------------------------------
-def retrieve_evidence(claim_text: str, language: str = "english", max_passages: int = 6) -> List[Dict[str, Any]]:
+def retrieve_evidence(claim_text: str, language: str = "english", max_passages: int = 4) -> List[Dict[str, Any]]:
+    # max_passages default reduced from 6 -> 4: fewer passages sent to
+    # summarize.py means fewer input tokens per Groq call, which is what
+    # was actually blowing past the free-tier TPM (tokens-per-minute) cap.
     passages: List[Dict[str, Any]] = []
- 
+
     web_results = search_web(claim_text, language=language, num_results=6)
     for item in web_results:
         text = fetch_page_text(item.get("url", ""))
@@ -242,25 +256,24 @@ def retrieve_evidence(claim_text: str, language: str = "english", max_passages: 
                 "title": item.get("title", ""),
                 "text": text,
             })
- 
+
     wiki_hit = search_wikipedia(claim_text, language=language)
     if wiki_hit:
         passages.append(wiki_hit)
- 
+
     deduped = deduplicate_passages(passages, threshold=0.92)
     return deduped[:max_passages]
- 
- 
+
+
 # ---------------------------------------------------------------------------
 # Shared I/O helpers (same shape as the old draft, kept for compatibility)
 # ---------------------------------------------------------------------------
 def load_claims(path: str):
     with open(path, "r", encoding="utf-8") as handle:
         return json.load(handle)
- 
- 
+
+
 def write_submission(path: str, records: List[Dict[str, Any]]):
     Path(path).parent.mkdir(parents=True, exist_ok=True)
     with open(path, "w", encoding="utf-8") as handle:
         json.dump(records, handle, ensure_ascii=False, indent=2)
- 

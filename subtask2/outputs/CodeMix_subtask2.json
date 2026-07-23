@@ -1,0 +1,68 @@
+[
+  {
+    "ID": "S2/T/CM/1001",
+    "Evidence": "",
+    "Prediction": "REFUTES",
+    "Justification": "The evidence explicitly assigns the label **REFUTES"
+  },
+  {
+    "ID": "S2/T/CM/1002",
+    "Evidence": "",
+    "Prediction": "SUPPORTS",
+    "Justification": "The evidence presented is the exact phrasing of the claim: “abe international bhikhari apne baap china ko bhool gya lagta hai.” Because the evidence reproduces the claim verbatim, it demonstrates that the statement itself is being offered as proof of its own truth. In the"
+  },
+  {
+    "ID": "S2/T/CM/1003",
+    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources: plz pahle mjhe insaf dye apne hafiz muzafer kareem k khelf ap ka apna hi mjhe insaf nh mile ga",
+    "Prediction": "SUPPORTS",
+    "Justification": ""
+  },
+  {
+    "ID": "S2/T/CM/1004",
+    "Evidence": "",
+    "Prediction": "SUPPORTS",
+    "Justification": ""
+  },
+  {
+    "ID": "S2/T/CM/1005",
+    "Evidence": "",
+    "Prediction": "SUPPORTS",
+    "Justification": "The evidence consists of a direct restatement of the claim’s central ideas: it declares that “hum sab bhai hai” (we are all brothers), urges people not to stray from the ideals taught by their parents, and stresses doing good deeds and speaking kindly. It also asserts that no religion teaches wrongdoing and warns against believing “bure"
+  },
+  {
+    "ID": "S2/T/CM/1006",
+    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources: scindia sir aap civil aviation minister hai aur aap apne jimedaarri se nahi bhag sakte aapko support karna hoga common man ka humme aapko vote diya hai solve my problems sir",
+    "Prediction": "SUPPORTS",
+    "Justification": ""
+  },
+  {
+    "ID": "S2/T/CM/1007",
+    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources: jaunpur wo esa leader h kidher bhi ja skta h uska bharosa mt kariye jo bhi ab krna h aimim walo ko apne dum pe hi krna h",
+    "Prediction": "SUPPORTS",
+    "Justification": ""
+  },
+  {
+    "ID": "S2/T/CM/1008",
+    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources: wow bhabhi jaan ek baar mhuka do apne muslim devar ko",
+    "Prediction": "SUPPORTS",
+    "Justification": ""
+  },
+  {
+    "ID": "S2/T/CM/1009",
+    "Evidence": "",
+    "Prediction": "SUPPORTS",
+    "Justification": "The evidence provided is essentially a restatement of the claim itself. It expresses confusion about “their hyper fixation on superficial religious beliefs,” criticizes the use of religion to “attack perfectly normal narratives,” and accuses the subjects of pretending those narratives “don’t exist because they do.” Because the evidence directly mirrors the claim’s content and conveys the same arguments and sentiments, it confirms the claim’s validity. There is no contradictory information or lack of support; the evidence aligns perfectly with the claim’s assertions, thereby justifying the label **SUPPORTS**. This close textual correspondence demonstrates that the claim is"
+  },
+  {
+    "ID": "S2/T/CM/1010",
+    "Evidence": "The retrieved excerpts provide several pieces of information about the father of Uttar Pradesh chief minister Yogi Adityanath, but none about Prime Minister Narendra Modi’s father.  \n\n* Yogi Adityanath has spoken publicly about rarely meeting his father; one notable encounter occurred when his father appeared in the crowd at the inauguration of a Chinese‑",
+    "Prediction": "SUPPORTS",
+    "Justification": ""
+  },
+  {
+    "ID": "S2/T/CM/1011",
+    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources: to rohingya s apne pe time hi time hai tum dekho kbtk bhagoge",
+    "Prediction": "SUPPORTS",
+    "Justification": ""
+  }
+]

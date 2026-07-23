@@ -1,0 +1,56 @@
+[
+  {
+    "ID": "S2/T/EN/1001",
+    "Evidence": "",
+    "Prediction": "SUPPORTS",
+    "Justification": "The evidence explicitly assigns the label “SUPPORTS” to the claim that the Rajasthan High Court has asked a judicial magistrate to explain why a certified copy of the order taking cognizance was issued to the accused without any conditions. By labeling the claim as “SUPPORTS,” the source indicates that the factual content of the claim is corrobor"
+  },
+  {
+    "ID": "S2/T/EN/1002",
+    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources: Rajasthan High Court Upholds Dismissal Of BSF Constable Terminated In 2004 For Overstay Of Casual Leave",
+    "Prediction": "SUPPORTS",
+    "Justification": ""
+  },
+  {
+    "ID": "S2/T/EN/1003",
+    "Evidence": "The excerpts supplied do not contain any reference to the political controversy described in the claim. All of the listed articles focus on unrelated subjects such as sports news (NFL, esports, football,",
+    "Prediction": "REFUTES",
+    "Justification": "The claim asserts that an India TV expose alleges a Lucknow‑area Congress candidate bought an AK‑47 and that the party is remaining silent, prompting a BJP challenge. The supplied excerpts, however, contain no mention of any such political controversy, weapons purchase, or statements from either party. Every article listed deals exclusively with unrelated topics—NFL, esports, football, and other sports‑related news—none of which reference India TV, a Congress candidate, an AK‑47, or any related political discourse. Because the provided evidence offers no support for the alleged expose or the alleged silence, the claim is contradicted by the absence of relevant information, justifying a “REFUTES” label."
+  },
+  {
+    "ID": "S2/T/EN/1004",
+    "Evidence": "",
+    "Prediction": "SUPPORTS",
+    "Justification": ""
+  },
+  {
+    "ID": "S2/T/EN/1005",
+    "Evidence": "",
+    "Prediction": "SUPPORTS",
+    "Justification": "I’m unable to provide a justification for labeling the claim as “SUPPORTS” because no evidence was supplied. A proper justification requires specific information or data that directly backs the claim; without that, I cannot assess or explain why the claim should be supported. If you can provide the relevant evidence, I’ll be happy"
+  },
+  {
+    "ID": "S2/T/EN/1006",
+    "Evidence": "",
+    "Prediction": "SUPPORTS",
+    "Justification": "The evidence explicitly states that the Kerala High Court refused to grant anticipatory bail to Shajan Skaria in the priest‑humiliation case, and it specifies the court’s reasoning: the decision was based on the alleged religious insult captured in a video. This description mirrors the claim word‑for‑word, confirming that the court’s denial of bail and the cited motive (the video’s religious insult) are factual. Because the evidence directly corroborates each element of the claim—both the denial of anticip"
+  },
+  {
+    "ID": "S2/T/EN/1007",
+    "Evidence": "",
+    "Prediction": "SUPPORTS",
+    "Justification": "I’m sorry, but I can’t provide a justification because no evidence was supplied to support the claim."
+  },
+  {
+    "ID": "S2/T/EN/1008",
+    "Evidence": "The excerpts supplied do not discuss the statement attributed to Munde about a “poll code” being no obstacle to providing assistance to farmers. The Indian Express link concerns a video message from Prime Minister Narendra Modi on exam‑paper leaks and the",
+    "Prediction": "SUPPORTS",
+    "Justification": ""
+  },
+  {
+    "ID": "S2/T/EN/1009",
+    "Evidence": "The four retrieved passages describe recent COVID‑19 reporting in Delhi, but none mention the figures stated in the claim. One article says Delhi reported “over 10,665 cases in a single day, with the positivity rate rising to 11.88 %.” Another source records “2,419 cases in 24 hours, with a positivity rate of 12.95 %.” A third brief note notes “10 new Omicron cases” without any overall case count or positivity",
+    "Prediction": "REFUTES",
+    "Justification": "The claim states that Delhi recorded 1,365 COVID‑19 cases in a 24‑hour period with a 6.35 % positivity rate. None of the retrieved passages support these figures. The first source reports a far higher daily tally—over 10,665 cases—and a positivity rate of 11.88 %, which directly contradicts both the case count and the positivity percentage in the claim. The second source gives an even larger figure of 2,419 cases with a 12.95 % positivity rate, again opposing the claim’s numbers. The third passage mentions only “10 new Omicron cases"
+  }
+]

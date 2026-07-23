@@ -5,3 +5,7 @@ rank_bm25
 pandas
 scikit-learn
 accelerate
+faiss-cpu
+numpy
+requests
+trafilatura
