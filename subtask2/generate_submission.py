@@ -34,23 +34,30 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
-from subtask2.retrieval import retrieve_evidence, load_claims, write_submission, detect_language
-from subtask2.summarize import summarize_evidence, justify_prediction
+from subtask2.retrieval import (
+    retrieve_evidence, load_claims, write_submission, write_review_flags, detect_language,
+)
+from subtask2.summarize import summarize_evidence, justify_prediction, has_sufficient_evidence
 from subtask2.classify import VeracityClassifier
 
 
-def _load_existing_records(output_path: str):
-    """If output_path already has partial results (from a previous crashed
-    run), load them so we can resume instead of starting over."""
-    path = Path(output_path)
-    if not path.exists():
+def _load_existing_records(path: str):
+    """If path already has partial results (from a previous crashed run),
+    load them so we can resume instead of starting over. Used for both the
+    main submission file and the companion needs-review file."""
+    p = Path(path)
+    if not p.exists():
         return {}
     try:
-        with open(path, "r", encoding="utf-8") as f:
+        with open(p, "r", encoding="utf-8") as f:
             existing = json.load(f)
         return {rec["ID"]: rec for rec in existing}
     except (json.JSONDecodeError, KeyError):
         return {}
+
+
+def _review_path_for(output_path: str) -> str:
+    return str(Path(output_path).with_name(Path(output_path).stem + "_needs_review.json"))
 
 
 def _format_hms(seconds: float) -> str:
@@ -76,12 +83,17 @@ def generate_subtask2_submission(
     if limit:
         claims = claims[:limit]
 
+    review_path = _review_path_for(output_path)
     existing = _load_existing_records(output_path) if resume else {}
+    existing_flagged = _load_existing_records(review_path) if resume else {}
     if existing:
         print(f"[resume] found {len(existing)} already-completed records in {output_path}")
+    if existing_flagged:
+        print(f"[resume] found {len(existing_flagged)} already-flagged records in {review_path}")
 
     classifier = VeracityClassifier()
     records = []
+    flagged_records = list(existing_flagged.values())
 
     total = len(claims)
     run_start = time.monotonic()
@@ -101,6 +113,12 @@ def generate_subtask2_submission(
                   f"| elapsed {_format_hms(elapsed)}")
             continue
 
+        if claim_id in existing_flagged:
+            elapsed = time.monotonic() - run_start
+            print(f"[{i + 1}/{total}] {claim_id} -> (skipped, already flagged for review) "
+                  f"| elapsed {_format_hms(elapsed)}")
+            continue
+
         claim_start = time.monotonic()
 
         claim_text = entry.get("Text") or entry.get("text") or ""
@@ -117,7 +135,30 @@ def generate_subtask2_submission(
             passages = []
 
         summary = summarize_evidence(claim_text, passages)
-        label = classifier.predict(claim_text, summary)
+
+        claim_duration = time.monotonic() - claim_start
+        elapsed = time.monotonic() - run_start
+
+        if not has_sufficient_evidence(summary):
+            # No real evidence was found (even after the unrestricted
+            # fallback search in retrieve_evidence()). Do NOT ask the
+            # classifier for a label and do NOT ask the LLM for a
+            # justification — there's nothing for either to be grounded in,
+            # and forcing an output here is exactly the bug being fixed.
+            # Flag it for a human to go find evidence for instead.
+            flagged_records.append({
+                "ID": claim_id,
+                "Text": claim_text,
+                "Reason": "no_evidence_retrieved",
+            })
+            write_review_flags(output_path, flagged_records)
+
+            print(f"[{i + 1}/{total}] {claim_id} -> FLAGGED (no evidence found) "
+                  f"| this claim {claim_duration:.1f}s | elapsed {_format_hms(elapsed)}")
+            time.sleep(sleep_between)
+            continue
+
+        label, confidence = classifier.predict(claim_text, summary)
         justification = justify_prediction(claim_text, summary, label)
 
         records.append({
@@ -127,12 +168,10 @@ def generate_subtask2_submission(
             "Justification": justification,
         })
 
-        claim_duration = time.monotonic() - claim_start
         recent_durations.append(claim_duration)
         if len(recent_durations) > ROLLING_WINDOW:
             recent_durations.pop(0)
 
-        elapsed = time.monotonic() - run_start
         avg_per_claim = sum(recent_durations) / len(recent_durations)
         remaining_claims = total - (i + 1)
         eta_seconds = avg_per_claim * remaining_claims
@@ -154,6 +193,12 @@ def generate_subtask2_submission(
     total_elapsed = time.monotonic() - run_start
     print(f"\nWrote {len(records)} records to {output_path} "
           f"(total time: {_format_hms(total_elapsed)})")
+    if flagged_records:
+        print(f"Flagged {len(flagged_records)} claims with no retrievable evidence "
+              f"to {review_path} — these need evidence found manually (or a wider "
+              f"search) before they can get a real SUPPORTED/REFUTED label. They are "
+              f"NOT included in {output_path}, so the submission file is currently "
+              f"incomplete for these IDs.")
 
 
 if __name__ == "__main__":

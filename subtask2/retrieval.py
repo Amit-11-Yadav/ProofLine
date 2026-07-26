@@ -127,6 +127,38 @@ def search_web(query: str, language: str = "english", num_results: int = 6) -> L
     return results
 
 
+def search_web_unrestricted(query: str, num_results: int = 6) -> List[Dict[str, Any]]:
+    """Fallback for when the domain-restricted search in search_web() comes
+    back empty. Same endpoint, no site: filter. This is a genuine second
+    attempt at finding evidence — not a substitute for having any — so it's
+    only ever called after the allow-listed search fails, and its results
+    still have to survive dedup/relevance the same as anything else."""
+    api_key = os.environ.get("SERPER_API_KEY")
+    if not api_key:
+        raise RuntimeError(
+            "SERPER_API_KEY environment variable not set. Get a free key at "
+            "https://serper.dev and run (Windows cmd): set SERPER_API_KEY=your_key_here"
+        )
+
+    resp = requests.post(
+        SERPER_URL,
+        headers={"X-API-KEY": api_key, "Content-Type": "application/json"},
+        json={"q": query, "num": num_results},
+        timeout=20,
+    )
+    resp.raise_for_status()
+    data = resp.json()
+
+    results = []
+    for item in data.get("organic", [])[:num_results]:
+        results.append({
+            "url": item.get("link", ""),
+            "title": item.get("title", ""),
+            "snippet": item.get("snippet", ""),
+        })
+    return results
+
+
 # ---------------------------------------------------------------------------
 # Step 7.3 — Wikipedia
 # ---------------------------------------------------------------------------
@@ -246,6 +278,12 @@ def retrieve_evidence(claim_text: str, language: str = "english", max_passages: 
     passages: List[Dict[str, Any]] = []
 
     web_results = search_web(claim_text, language=language, num_results=6)
+    if not web_results:
+        # The allow-listed domains found nothing — try one broader,
+        # unrestricted search before concluding there's no evidence at all.
+        # Still subject to the same fetch/dedup treatment below, so a hit
+        # here isn't treated any differently than a hit from search_web().
+        web_results = search_web_unrestricted(claim_text, num_results=6)
     for item in web_results:
         text = fetch_page_text(item.get("url", ""))
         if not text:
@@ -277,3 +315,16 @@ def write_submission(path: str, records: List[Dict[str, Any]]):
     Path(path).parent.mkdir(parents=True, exist_ok=True)
     with open(path, "w", encoding="utf-8") as handle:
         json.dump(records, handle, ensure_ascii=False, indent=2)
+
+
+def write_review_flags(path: str, flagged: List[Dict[str, Any]]):
+    """Writes claims that had no retrievable evidence to a companion
+    '<name>_needs_review.json' file next to the main submission, so they're
+    never silently classified/justified and never silently dropped either —
+    they need a human to go find evidence (or confirm none exists) before
+    they can get a real SUPPORTED/REFUTED label."""
+    review_path = str(Path(path).with_name(Path(path).stem + "_needs_review.json"))
+    Path(review_path).parent.mkdir(parents=True, exist_ok=True)
+    with open(review_path, "w", encoding="utf-8") as handle:
+        json.dump(flagged, handle, ensure_ascii=False, indent=2)
+    return review_path
