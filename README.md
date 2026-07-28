@@ -65,9 +65,9 @@ pip install -r requirements.txt
 
 You will also need:
 
-- a Groq API key for Subtask 2 summarization/justification
-- a search API key for open-web retrieval
-- a Hugging Face token for gated model access
+- a local Ollama installation for Subtask 2 summarization/justification, or another compatible local LLM serving endpoint
+- a search API key for open-web retrieval (SERPER_API_KEY)
+- a Hugging Face token for gated model access if you use private transformer models
 
 ## Quick start
 

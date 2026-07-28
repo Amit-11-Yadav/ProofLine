@@ -4,13 +4,14 @@ subtask2/generate_submission.py — Step 10 of the plan: produces one of the
 
     claim
       -> retrieve_evidence()      [Step 7: search + Wikipedia + fetch + dedup]
-      -> summarize_evidence()     [Step 8: Groq/Llama grounded summary]
+      -> summarize_evidence()     [Step 8: Ollama-grounded summary]
       -> VeracityClassifier.predict()  [Step 9: reused Subtask 1 mDeBERTa]
-      -> justify_prediction()     [Step 9: Groq/Llama justification]
+      -> justify_prediction()     [Step 9: Ollama justification]
 
 Required environment variables (Windows cmd):
     set SERPER_API_KEY=your_key_here
-    set GROQ_API_KEY=your_key_here
+    set OLLAMA_MODEL=llama3.1:8b
+    set OLLAMA_HOST=http://localhost:11434
 
 Usage (run from the repo root, once per language):
     python -m subtask2.generate_submission ^
@@ -52,7 +53,9 @@ def _load_existing_records(path: str):
         with open(p, "r", encoding="utf-8") as f:
             existing = json.load(f)
         return {rec["ID"]: rec for rec in existing}
-    except (json.JSONDecodeError, KeyError):
+    except (json.JSONDecodeError, KeyError) as exc:
+        print(f"[warn] could not load existing records from {p}: {exc}. "
+              "Starting fresh for this file.")
         return {}
 
 
@@ -196,7 +199,7 @@ def generate_subtask2_submission(
     if flagged_records:
         print(f"Flagged {len(flagged_records)} claims with no retrievable evidence "
               f"to {review_path} — these need evidence found manually (or a wider "
-              f"search) before they can get a real SUPPORTED/REFUTED label. They are "
+              f"search) before they can get a real SUPPORTS/REFUTES label. They are "
               f"NOT included in {output_path}, so the submission file is currently "
               f"incomplete for these IDs.")
 

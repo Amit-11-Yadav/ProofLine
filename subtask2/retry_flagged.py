@@ -72,15 +72,49 @@ from subtask2.classify import VeracityClassifier
 # ---------------------------------------------------------------------------
 
 LEGAL_NEWS_DOMAINS = {
-    "english": ["livelaw.in", "barandbench.com", "scconline.com"],
-    "hindi": ["hindi.livelaw.in"],
-    "bengali": ["livelaw.in", "barandbench.com"],
-    "codemix": ["livelaw.in", "barandbench.com"],
+    "english": [
+        "livelaw.in",
+        "barandbench.com",
+        "scconline.com",
+        "verdictum.in",
+        "latestlaws.com"
+    ],
+
+    "hindi": [
+        "hindi.livelaw.in",
+        "jagran.com",
+        "amarujala.com"
+    ],
+
+    "bengali": [
+        "livelaw.in",
+        "barandbench.com",
+        "anandabazar.com"
+    ],
+
+    "codemix": [
+        "livelaw.in",
+        "barandbench.com",
+        "scconline.com",
+        "verdictum.in"
+    ],
 }
 
 GLOBAL_FACTCHECK_DOMAINS = [
-    "factcheck.org", "snopes.com", "politifact.com",
-    "reuters.com", "apnews.com", "afp.com", "fullfact.org",
+    "boomlive.in",
+    "altnews.in",
+    "newschecker.in",
+    "factchecker.in",
+    "vishvasnews.com",
+
+    "factcheck.org",
+    "snopes.com",
+    "politifact.com",
+    "fullfact.org",
+
+    "reuters.com",
+    "apnews.com",
+    "afp.com"
 ]
 
 _STOPWORDS = {
@@ -150,25 +184,62 @@ def _serper_site_search(query: str, domains: List[str], num_results: int = 6) ->
     api_key = os.environ.get("SERPER_API_KEY")
     if not api_key:
         raise RuntimeError(
-            "SERPER_API_KEY environment variable not set. Get a free key at "
-            "https://serper.dev and run (Windows cmd): set SERPER_API_KEY=your_key_here"
+            "SERPER_API_KEY environment variable not set."
         )
-    site_filter = " OR ".join(f"site:{d}" for d in domains)
-    full_query = f"{query} ({site_filter})"
 
-    resp = requests.post(
-        SERPER_URL,
-        headers={"X-API-KEY": api_key, "Content-Type": "application/json"},
-        json={"q": full_query, "num": num_results},
-        timeout=20,
-    )
-    resp.raise_for_status()
-    data = resp.json()
+    headers = {
+        "X-API-KEY": api_key,
+        "Content-Type": "application/json"
+    }
 
-    return [
-        {"url": item.get("link", ""), "title": item.get("title", ""), "snippet": item.get("snippet", "")}
-        for item in data.get("organic", [])[:num_results]
-    ]
+    # Google ignores very long OR queries.
+    # Search 8 domains at a time and merge the results.
+    BATCH_SIZE = 8
+
+    all_results = []
+    seen = set()
+
+    for i in range(0, len(domains), BATCH_SIZE):
+
+        batch = domains[i:i + BATCH_SIZE]
+
+        site_filter = " OR ".join(f"site:{d}" for d in batch)
+        full_query = f"{query} ({site_filter})"
+
+        try:
+            resp = requests.post(
+                SERPER_URL,
+                headers=headers,
+                json={
+                    "q": full_query,
+                    "num": num_results
+                },
+                timeout=20,
+            )
+
+            resp.raise_for_status()
+
+            data = resp.json()
+
+            for item in data.get("organic", []):
+
+                url = item.get("link", "")
+
+                if not url or url in seen:
+                    continue
+
+                seen.add(url)
+
+                all_results.append({
+                    "url": url,
+                    "title": item.get("title", ""),
+                    "snippet": item.get("snippet", "")
+                })
+
+        except Exception as e:
+            print(f"[warn] search batch failed: {e}")
+
+    return all_results[:num_results]
 
 
 def search_web_legal_news(query: str, language: str = "english", num_results: int = 6) -> List[Dict[str, Any]]:
@@ -323,7 +394,19 @@ def retry_flagged(output_path: str, review_path: str = None, language: str = Non
             passages = []
 
         t_summarize_start = time.monotonic()
+        print("\n========== PASSAGES ==========")
+        for idx, p in enumerate(passages, 1):
+            print(f"\nPassage {idx}")
+            print("URL:", p.get("url", ""))
+            print("Title:", p.get("title", ""))
+            print("Text:", p.get("text", "")[:500])   # first 500 chars
+            print("==============================\n")
         summary = summarize_evidence(claim_text, passages)
+        print("\n==========================")
+        print("CLAIM:", claim_text)
+        print("SUMMARY:")
+        print(summary)
+        print("==========================\n")
         t_summarize = time.monotonic() - t_summarize_start
         print(f"    [timing] summarize={t_summarize:.1f}s")
 

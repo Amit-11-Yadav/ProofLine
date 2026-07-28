@@ -1,6 +1,6 @@
 """
 subtask2/classify.py — reuses the Subtask 1 fine-tuned mDeBERTa classifier
-(Step 5) to predict SUPPORTED/REFUTED for Subtask 2, per Step 9 of the plan.
+(Step 5) to predict SUPPORTS/REFUTES for Subtask 2, per Step 9 of the plan.
 
 The plan is explicit that no separate Subtask-2 classifier should be
 trained — there's no labeled (claim, evidence) data for it, so the
@@ -9,18 +9,6 @@ Subtask 1 model is reused as-is on (claim, evidence_summary) pairs.
 Label mapping is read directly from the saved model's config.json
 (id2label), rather than hardcoded, so this can't silently produce
 backwards predictions if the training-time label order changes.
-"""
-
-"""
-subtask2/classify.py
-
-Uses the fine-tuned mDeBERTa model from Subtask 1
-to classify claim/evidence pairs into the task-spec labels:
-
-    SUPPORTED
-    REFUTED
-
-Returns both prediction and confidence.
 """
 
 import sys
@@ -55,18 +43,18 @@ class VeracityClassifier:
 
         raw_mapping = dict(self.model.config.id2label)
 
-        # The task spec requires the exact strings "SUPPORTED" / "REFUTED"
+        # The task spec requires the exact strings "SUPPORTS" / "REFUTES"
         # in the submission. The fine-tuned model's own config.json may say
-        # SUPPORTS/REFUTES (or SUPPORTED/REFUTED, or something else entirely
+        # SUPPORTED/REFUTED (or SUPPORTS/REFUTES, or something else entirely
         # depending on how it was trained) - normalize whatever it says into
         # the two spec-required values here, once, so nothing downstream has
         # to guess or re-map.
         def _to_spec_label(raw_label: str) -> str:
             v = str(raw_label).upper()
             if v.startswith("SUPPORT"):
-                return "SUPPORTED"
+                return "SUPPORTS"
             if v.startswith("REFUT"):
-                return "REFUTED"
+                return "REFUTES"
             return v  # unexpected label - passed through as-is, not silently coerced
 
         self.id2label = {
@@ -105,7 +93,7 @@ class VeracityClassifier:
 
         label = self.id2label.get(pred_id)
 
-        if label not in ("SUPPORTED", "REFUTED"):
-            label = "SUPPORTED" if pred_id == 0 else "REFUTED"
+        if label not in ("SUPPORTS", "REFUTES"):
+            label = "SUPPORTS" if pred_id == 0 else "REFUTES"
 
         return label, confidence

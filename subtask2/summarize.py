@@ -1,8 +1,7 @@
 """
 subtask2/summarize.py — Steps 8 & 9 of the plan: LLM-based evidence
-summarization and justification, now via a local Ollama model instead of
-Groq's hosted API (no API key, no rate limits, everything runs on your
-own machine).
+summarization and justification, now via a local Ollama model (no hosted API
+keys or external rate limits; everything runs on your own machine).
 
 Setup:
   1. Install Ollama: https://ollama.com/download

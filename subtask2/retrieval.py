@@ -25,7 +25,7 @@ from typing import Any, Dict, List, Optional
 
 import numpy as np
 import requests
-from sentence_transformers import SentenceTransformer
+from sentence_transformers import SentenceTransformer, util
 
 try:
     import trafilatura
@@ -36,6 +36,9 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
+# Load once when retrieval.py is imported
+RERANK_MODEL = SentenceTransformer("sentence-transformers/LaBSE")
+
 
 # ---------------------------------------------------------------------------
 # Domain allow-lists (Step 7.2 of the plan) — adjust freely per your judgment
@@ -43,22 +46,144 @@ if str(REPO_ROOT) not in sys.path:
 # ---------------------------------------------------------------------------
 DOMAIN_ALLOWLIST = {
     "english": [
-        "boomlive.in", "altnews.in", "pib.gov.in", "factchecker.in",
-        "thehindu.com", "indianexpress.com", "ndtv.com",
-        "timesofindia.indiatimes.com", "reuters.com", "pti.in",
+        # Fact Check
+        "boomlive.in",
+        "altnews.in",
+        "newschecker.in",
+        "factchecker.in",
+        "vishvasnews.com",
+
+        # Government / Official
+        "pib.gov.in",
+        "eci.gov.in",
+        "mohfw.gov.in",
+        "who.int",
+        "mygov.in",
+        "india.gov.in",
+        "uidai.gov.in",
+        "supremecourt.gov.in",
+
+        # National Newspapers
+        "thehindu.com",
+        "indianexpress.com",
+        "hindustantimes.com",
+        "timesofindia.indiatimes.com",
+        "deccanherald.com",
+        "telegraphindia.com",
+        "theprint.in",
+        "livemint.com",
+        "business-standard.com",
+        "financialexpress.com",
+        "economictimes.indiatimes.com",
+
+        # Wire Services
+        "reuters.com",
+        "apnews.com",
+        "afp.com",
+        "pti.in",
+        "aninews.in",
+
+        # TV News
+        "ndtv.com",
+        "indiatoday.in",
+        "news18.com",
+        "cnnnews18.com",
+        "timesnownews.com",
+        "republicworld.com",
+        "wionews.com",
+        "tv9bharatvarsh.com",
+        "zeenews.india.com",
+
+        # Legal
+        "livelaw.in",
+        "barandbench.com",
+        "scconline.com"
     ],
+
     "hindi": [
-        "boomlive.in", "altnews.in", "aajtak.in",
-        "jagran.com", "bhaskar.com", "abplive.com",
+        "aajtak.in",
+        "abplive.com",
+        "tv9hindi.com",
+        "jagran.com",
+        "amarujala.com",
+        "bhaskar.com",
+        "livehindustan.com",
+        "patrika.com",
         "navbharattimes.indiatimes.com",
+        "zeenews.india.com",
+        "news18.com",
+        "ndtv.in",
+
+        "boomlive.in",
+        "altnews.in",
+        "newschecker.in",
+        "vishvasnews.com",
+
+        "pib.gov.in",
+        "eci.gov.in",
+        "mohfw.gov.in",
+
+        "hindi.livelaw.in"
     ],
+
     "bengali": [
-        "anandabazar.com", "bartamanpatrika.com", "eisamay.com",
-        "boomlive.in", "zeenews.india.com",
+        "anandabazar.com",
+        "bartamanpatrika.com",
+        "eisamay.com",
+        "sangbadpratidin.in",
+        "tv9bangla.com",
+        "abpananda.abplive.in",
+        "news18.com",
+
+        "boomlive.in",
+        "altnews.in",
+        "newschecker.in",
+
+        "pib.gov.in",
+        "eci.gov.in"
     ],
+
     "codemix": [
-        "boomlive.in", "altnews.in", "aajtak.in", "ndtv.com",
-        "indianexpress.com", "timesofindia.indiatimes.com",
+        "boomlive.in",
+        "altnews.in",
+        "newschecker.in",
+        "vishvasnews.com",
+
+        "thehindu.com",
+        "indianexpress.com",
+        "hindustantimes.com",
+        "timesofindia.indiatimes.com",
+        "deccanherald.com",
+
+        "ndtv.com",
+        "indiatoday.in",
+        "news18.com",
+        "cnnnews18.com",
+        "timesnownews.com",
+        "republicworld.com",
+        "wionews.com",
+
+        "aajtak.in",
+        "abplive.com",
+        "tv9hindi.com",
+        "jagran.com",
+        "amarujala.com",
+        "bhaskar.com",
+        "livehindustan.com",
+
+        "reuters.com",
+        "apnews.com",
+        "afp.com",
+        "pti.in",
+        "aninews.in",
+
+        "pib.gov.in",
+        "eci.gov.in",
+        "mohfw.gov.in",
+        "who.int",
+
+        "livelaw.in",
+        "barandbench.com"
     ],
 }
 
@@ -70,6 +195,110 @@ WIKI_API = {
 }
 
 SERPER_URL = "https://google.serper.dev/search"
+
+STOPWORDS = {
+    "hai","hain","tha","thi","the","ko","ki","ke","ka","aur","or","par","se",
+    "me","mai","main","ye","yeh","wo","woh","to","tu","tum","hum","ham","apne",
+    "apna","apni","apko","sir","ji","bhai","k","kr","kar","bhi","hi","nahi",
+    "nahi","ab","fir","phir","iska","iske","inki","unka","unki","uska","uski",
+    "is","are","was","were","be","a","an","the","of","for","and","in","on"
+}
+
+MIN_SIMILARITY = 0.45
+
+def rerank_passages(claim, passages, top_k=4):
+
+    if not passages:
+        return []
+
+    texts = [
+        p.get("title", "") + "\n" + p.get("text", "")[:1200]
+        for p in passages
+    ]
+
+    claim_emb = RERANK_MODEL.encode(
+        claim,
+        normalize_embeddings=True,
+        convert_to_numpy=True,
+    )
+
+    passage_emb = RERANK_MODEL.encode(
+        texts,
+        normalize_embeddings=True,
+        convert_to_numpy=True,
+    )
+
+    scores = passage_emb @ claim_emb
+
+    ranked = sorted(
+        zip(scores.tolist(), passages),
+        key=lambda x: x[0],
+        reverse=True,
+    )
+
+    filtered = [
+        p
+        for score, p in ranked
+        if score >= MIN_SIMILARITY
+    ]
+
+    return filtered[:top_k]
+
+def generate_queries(claim: str):
+    """
+    Produce multiple search queries from one noisy claim.
+    Returns 4-6 progressively broader queries.
+    """
+
+    claim = claim.strip()
+
+    queries = []
+
+    # 1. Original claim
+    queries.append(claim)
+
+    # 2. Clean punctuation
+    cleaned = re.sub(r"[^A-Za-z0-9\u0900-\u097F ]+", " ", claim)
+    cleaned = re.sub(r"\s+", " ", cleaned).strip()
+
+    if cleaned != claim:
+        queries.append(cleaned)
+
+    # 3. Keyword query
+    words = cleaned.split()
+
+    keywords = [
+        w for w in words
+        if len(w) > 2 and w.lower() not in STOPWORDS
+    ]
+
+    if keywords:
+        queries.append(" ".join(keywords[:8]))
+
+    # 4. Named entities (capitalized OR long words)
+    entities = []
+
+    for w in words:
+        if (
+            w[:1].isupper()
+            or len(w) >= 6
+        ):
+            entities.append(w)
+
+    if len(entities) >= 2:
+        queries.append(" ".join(entities[:5]))
+
+    # Remove duplicates
+    seen = set()
+    final_queries = []
+
+    for q in queries:
+        q = q.strip()
+        if q and q.lower() not in seen:
+            seen.add(q.lower())
+            final_queries.append(q)
+
+    return final_queries
 
 
 def normalize_text(text: str) -> str:
@@ -100,31 +329,89 @@ def search_web(query: str, language: str = "english", num_results: int = 6) -> L
     api_key = os.environ.get("SERPER_API_KEY")
     if not api_key:
         raise RuntimeError(
-            "SERPER_API_KEY environment variable not set. Get a free key at "
-            "https://serper.dev and run (Windows cmd): set SERPER_API_KEY=your_key_here"
+            "SERPER_API_KEY environment variable not set. "
+            "Get a free key at https://serper.dev"
         )
 
     domains = DOMAIN_ALLOWLIST.get(language, DOMAIN_ALLOWLIST["english"])
-    site_filter = " OR ".join(f"site:{d}" for d in domains)
-    full_query = f"{query} ({site_filter})"
 
-    resp = requests.post(
-        SERPER_URL,
-        headers={"X-API-KEY": api_key, "Content-Type": "application/json"},
-        json={"q": full_query, "num": num_results},
-        timeout=20,
-    )
-    resp.raise_for_status()
-    data = resp.json()
+    # Generate multiple search queries
+    queries = generate_queries(query)
 
-    results = []
-    for item in data.get("organic", [])[:num_results]:
-        results.append({
-            "url": item.get("link", ""),
-            "title": item.get("title", ""),
-            "snippet": item.get("snippet", ""),
-        })
-    return results
+    seen_urls = set()
+    all_results = []
+
+    for q in queries:
+
+        # Split domains into batches so the Google query doesn't become too long
+        batch_size = 8
+
+        for i in range(0, len(domains), batch_size):
+
+            batch = domains[i:i + batch_size]
+
+            site_filter = " OR ".join(f"site:{d}" for d in batch)
+
+            full_query = f"{q} ({site_filter})"
+
+            try:
+                resp = requests.post(
+                    SERPER_URL,
+                    headers={
+                        "X-API-KEY": api_key,
+                        "Content-Type": "application/json",
+                    },
+                    json={
+                        "q": full_query,
+                        "num": min(6, num_results),
+                    },
+                    timeout=20,
+                )
+
+                resp.raise_for_status()
+
+                data = resp.json()
+
+                for item in data.get("organic", []):
+
+                    url = item.get("link", "")
+
+                    if not url or url in seen_urls:
+                        continue
+
+                    seen_urls.add(url)
+
+                    # Filter obvious junk
+                    lower = url.lower()
+
+                    if any(x in lower for x in [
+                        "youtube.com",
+                        "youtu.be",
+                        "instagram.com",
+                        "facebook.com",
+                        "/archives",
+                        "archive",
+                        "appstore",
+                        "play.google",
+                        "itunes",
+                        "apps.apple",
+                    ]):
+                        continue
+
+                    all_results.append({
+                        "url": url,
+                        "title": item.get("title", ""),
+                        "snippet": item.get("snippet", ""),
+                    })
+
+            except requests.RequestException:
+                continue
+
+            # Enough evidence collected
+            if len(all_results) >= num_results:
+                return all_results[:num_results]
+
+    return all_results[:num_results]
 
 
 def search_web_unrestricted(query: str, num_results: int = 6) -> List[Dict[str, Any]]:
@@ -271,36 +558,81 @@ def deduplicate_passages(passages: List[Dict[str, Any]], threshold: float = 0.92
 # ---------------------------------------------------------------------------
 # Orchestration — Step 7 end-to-end for one claim
 # ---------------------------------------------------------------------------
-def retrieve_evidence(claim_text: str, language: str = "english", max_passages: int = 4) -> List[Dict[str, Any]]:
-    # max_passages default reduced from 6 -> 4: fewer passages sent to
-    # summarize.py means fewer input tokens per Groq call, which is what
-    # was actually blowing past the free-tier TPM (tokens-per-minute) cap.
+def retrieve_evidence(
+    claim_text: str,
+    language: str = "english",
+    max_passages: int = 4,
+) -> List[Dict[str, Any]]:
+
     passages: List[Dict[str, Any]] = []
 
-    web_results = search_web(claim_text, language=language, num_results=6)
-    if not web_results:
-        # The allow-listed domains found nothing — try one broader,
-        # unrestricted search before concluding there's no evidence at all.
-        # Still subject to the same fetch/dedup treatment below, so a hit
-        # here isn't treated any differently than a hit from search_web().
-        web_results = search_web_unrestricted(claim_text, num_results=6)
-    for item in web_results:
-        text = fetch_page_text(item.get("url", ""))
-        if not text:
-            text = item.get("snippet", "")
-        if text:
+    seen_urls = set()
+
+    # Generate multiple search queries
+    queries = generate_queries(claim_text)
+
+    for q in queries:
+
+        web_results = search_web(
+            q,
+            language=language,
+            num_results=4,
+        )
+
+        if not web_results:
+            web_results = search_web_unrestricted(
+                q,
+                num_results=4,
+            )
+
+        for item in web_results:
+
+            url = item.get("url", "")
+
+            if not url or url in seen_urls:
+                continue
+
+            seen_urls.add(url)
+
+            text = fetch_page_text(url)
+
+            if not text:
+                text = item.get("snippet", "")
+
+            if not text:
+                continue
+
             passages.append({
-                "url": item.get("url", ""),
+                "url": url,
                 "title": item.get("title", ""),
                 "text": text,
             })
 
-    wiki_hit = search_wikipedia(claim_text, language=language)
-    if wiki_hit:
-        passages.append(wiki_hit)
+        # Stop once we've collected enough passages
+        if len(passages) >= max_passages * 3:
+            break
 
-    deduped = deduplicate_passages(passages, threshold=0.92)
-    return deduped[:max_passages]
+    # Wikipedia using the cleanest query
+    wiki = search_wikipedia(
+        queries[-1],
+        language=language,
+    )
+
+    if wiki:
+        passages.append(wiki)
+
+    deduped = deduplicate_passages(
+    passages,
+    threshold=0.92,
+    )
+
+    ranked = rerank_passages(
+        claim_text,
+        deduped,
+        top_k=max_passages,
+    )
+
+    return ranked
 
 
 # ---------------------------------------------------------------------------
@@ -311,10 +643,18 @@ def load_claims(path: str):
         return json.load(handle)
 
 
+def _atomic_write_json(path: str, data: List[Dict[str, Any]]) -> str:
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temp_path = path.with_suffix(path.suffix + ".tmp")
+    with open(temp_path, "w", encoding="utf-8") as handle:
+        json.dump(data, handle, ensure_ascii=False, indent=2)
+    os.replace(temp_path, path)
+    return str(path)
+
+
 def write_submission(path: str, records: List[Dict[str, Any]]):
-    Path(path).parent.mkdir(parents=True, exist_ok=True)
-    with open(path, "w", encoding="utf-8") as handle:
-        json.dump(records, handle, ensure_ascii=False, indent=2)
+    return _atomic_write_json(path, records)
 
 
 def write_review_flags(path: str, flagged: List[Dict[str, Any]]):
@@ -322,9 +662,9 @@ def write_review_flags(path: str, flagged: List[Dict[str, Any]]):
     '<name>_needs_review.json' file next to the main submission, so they're
     never silently classified/justified and never silently dropped either —
     they need a human to go find evidence (or confirm none exists) before
-    they can get a real SUPPORTED/REFUTED label."""
-    review_path = str(Path(path).with_name(Path(path).stem + "_needs_review.json"))
-    Path(review_path).parent.mkdir(parents=True, exist_ok=True)
-    with open(review_path, "w", encoding="utf-8") as handle:
-        json.dump(flagged, handle, ensure_ascii=False, indent=2)
-    return review_path
+    they can get a real SUPPORTS/REFUTES label.
+
+    The write is atomic, so a crash while the file is being written cannot
+    leave the review file blank or truncated."""
+    review_path = Path(path).with_name(Path(path).stem + "_needs_review.json")
+    return _atomic_write_json(review_path, flagged)
