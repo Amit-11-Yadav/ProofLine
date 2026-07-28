@@ -6,10 +6,26 @@ on the first pass).
 This does NOT modify retrieval.py at all — it builds a broader search on
 top of retrieval.py's existing public functions (search_web,
 search_web_unrestricted, search_wikipedia, fetch_page_text,
-deduplicate_passages), adding two more attempts of its own:
+deduplicate_passages), adding several things of its own:
+  - a search restricted to Indian legal-news outlets (LiveLaw, Bar & Bench,
+    SCC Online) — retrieval.py's DOMAIN_ALLOWLIST has no legal-specialist
+    sources at all, which misses a large share of court-judgment-headline
+    claims
   - a search restricted to international fact-check domains
-  - the same searches retried with a shortened/denoised query, for noisy
-    or very long claim text that confuses search engines
+  - the same searches retried with a shortened/denoised query
+  - a hard wall-clock timeout wrapper around fetch_page_text(), because
+    requests' own `timeout=` parameter does NOT bound DNS resolution time
+  - a junk-URL filter: site-restricted searches sometimes return
+    auto-generated sitemap/index pages (e.g.
+    ".../staticsitemap/toi/news/2025-May-1") instead of real articles.
+    These count as "results" but have no usable content, which was
+    previously causing the pipeline to stop searching (treating a junk hit
+    as success) instead of falling through to a tier that might have real
+    evidence. They're now filtered out before deciding whether a tier
+    "found" anything.
+  - per-stage timing prints, so a slow claim shows exactly where the time
+    went (search / fetch / wikipedia / summarizer) instead of one opaque
+    total.
 
 Does NOT touch claims that already have a real prediction in the main
 submission file — only processes what's in the review file. Claims that
@@ -27,6 +43,7 @@ automatically (same naming convention as generate_submission.py) unless
 """
 
 import argparse
+import concurrent.futures
 import json
 import os
 import re
@@ -53,6 +70,14 @@ from subtask2.classify import VeracityClassifier
 # ---------------------------------------------------------------------------
 # Extra search tiers, local to this script — retrieval.py is untouched.
 # ---------------------------------------------------------------------------
+
+LEGAL_NEWS_DOMAINS = {
+    "english": ["livelaw.in", "barandbench.com", "scconline.com"],
+    "hindi": ["hindi.livelaw.in"],
+    "bengali": ["livelaw.in", "barandbench.com"],
+    "codemix": ["livelaw.in", "barandbench.com"],
+}
+
 GLOBAL_FACTCHECK_DOMAINS = [
     "factcheck.org", "snopes.com", "politifact.com",
     "reuters.com", "apnews.com", "afp.com", "fullfact.org",
@@ -64,13 +89,56 @@ _STOPWORDS = {
     "mein", "me", "par", "bhi", "to", "toh", "apne", "apna", "unka",
 }
 
+# NEW: URL patterns that are almost never real articles — auto-generated
+# sitemap/index/tag/category listing pages. Matching one of these means
+# the URL is filtered out of the result list entirely, BEFORE deciding
+# whether a search tier "found" anything — so a page of junk no longer
+# blocks fallback to a better tier.
+_JUNK_URL_PATTERNS = [
+    "/staticsitemap/", "/sitemap/", "/sitemap.xml", "/sitemap-",
+    "/tag/", "/tags/", "/topic/", "/topics/", "/category/", "/categories/",
+    "/archives/", "/archive/",
+]
+
+
+def _is_junk_url(url: str) -> bool:
+    lowered = url.lower()
+    return any(pattern in lowered for pattern in _JUNK_URL_PATTERNS)
+
+
+def _filter_junk(results: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    kept = [r for r in results if not _is_junk_url(r.get("url", ""))]
+    dropped = len(results) - len(kept)
+    if dropped:
+        print(f"    [filter] dropped {dropped} sitemap/index junk URL(s) from this tier's results")
+    return kept
+
+
+# One shared thread pool for hardened fetches, reused across the whole run
+# instead of spinning up a new one per URL.
+_FETCH_EXECUTOR = concurrent.futures.ThreadPoolExecutor(max_workers=4)
+FETCH_WALL_CLOCK_TIMEOUT = 10  # seconds — hard cap regardless of what's hanging
+
+
+def fetch_page_text_hardened(url: str) -> Optional[str]:
+    """Wraps retrieval.py's fetch_page_text() with a hard wall-clock timeout.
+    requests' own timeout= parameter does NOT cover DNS resolution — only
+    time after a connection is established. Running the call in a worker
+    thread and enforcing our own timeout on future.result() guarantees this
+    returns within FETCH_WALL_CLOCK_TIMEOUT seconds no matter what's hanging
+    underneath (DNS, connect, read, redirects, everything)."""
+    if not url:
+        return None
+    future = _FETCH_EXECUTOR.submit(fetch_page_text, url)
+    try:
+        return future.result(timeout=FETCH_WALL_CLOCK_TIMEOUT)
+    except concurrent.futures.TimeoutError:
+        print(f"    [fetch] {url[:70]} did not respond within "
+              f"{FETCH_WALL_CLOCK_TIMEOUT}s (likely slow DNS) — skipping")
+        return None
+
 
 def simplify_query(claim_text: str, max_words: int = 12) -> str:
-    """Shorter, denoised query for the simplified-query retry tier. Long
-    social-media posts (especially code-mixed ones) often confuse search
-    engines more than they help — keeps only the first max_words
-    non-stopword tokens, which tends to preserve names/entities/keywords
-    while dropping filler."""
     tokens = re.findall(r"[\w']+", claim_text, flags=re.UNICODE)
     kept = [t for t in tokens if t.lower() not in _STOPWORDS]
     if not kept:
@@ -78,17 +146,14 @@ def simplify_query(claim_text: str, max_words: int = 12) -> str:
     return " ".join(kept[:max_words])
 
 
-def search_web_global_factcheck(query: str, num_results: int = 6) -> List[Dict[str, Any]]:
-    """International fact-check outlets — same request shape as
-    retrieval.py's search_web()/search_web_unrestricted(), just with a
-    different domain filter, built here instead of in retrieval.py."""
+def _serper_site_search(query: str, domains: List[str], num_results: int = 6) -> List[Dict[str, Any]]:
     api_key = os.environ.get("SERPER_API_KEY")
     if not api_key:
         raise RuntimeError(
             "SERPER_API_KEY environment variable not set. Get a free key at "
             "https://serper.dev and run (Windows cmd): set SERPER_API_KEY=your_key_here"
         )
-    site_filter = " OR ".join(f"site:{d}" for d in GLOBAL_FACTCHECK_DOMAINS)
+    site_filter = " OR ".join(f"site:{d}" for d in domains)
     full_query = f"{query} ({site_filter})"
 
     resp = requests.post(
@@ -106,10 +171,21 @@ def search_web_global_factcheck(query: str, num_results: int = 6) -> List[Dict[s
     ]
 
 
+def search_web_legal_news(query: str, language: str = "english", num_results: int = 6) -> List[Dict[str, Any]]:
+    domains = LEGAL_NEWS_DOMAINS.get(language, [])
+    if not domains:
+        return []
+    return _serper_site_search(query, domains, num_results=num_results)
+
+
+def search_web_global_factcheck(query: str, num_results: int = 6) -> List[Dict[str, Any]]:
+    return _serper_site_search(query, GLOBAL_FACTCHECK_DOMAINS, num_results=num_results)
+
+
 def _passages_from_results(web_results: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
     passages = []
     for item in web_results:
-        text = fetch_page_text(item.get("url", ""))
+        text = fetch_page_text_hardened(item.get("url", ""))
         if not text:
             text = item.get("snippet", "")
         if text:
@@ -121,39 +197,55 @@ def _passages_from_results(web_results: List[Dict[str, Any]]) -> List[Dict[str, 
     return passages
 
 
+def _search_all_tiers(query: str, language: str, num_results: int = 6) -> List[Dict[str, Any]]:
+    """Runs one query through every search tier in order, stopping at the
+    first one that returns USABLE (non-junk) results: language allowlist ->
+    legal-news -> unrestricted -> global fact-check. Junk sitemap/index
+    hits are filtered out of each tier's results before checking whether
+    that tier "found" anything — a tier that only turned up junk no longer
+    blocks falling through to the next one."""
+    for search_fn in (
+        lambda: search_web(query, language=language, num_results=num_results),
+        lambda: search_web_legal_news(query, language=language, num_results=num_results),
+        lambda: search_web_unrestricted(query, num_results=num_results),
+        lambda: search_web_global_factcheck(query, num_results=num_results),
+    ):
+        results = _filter_junk(search_fn())
+        if results:
+            return results
+    return []
+
+
 def retrieve_evidence_broadened(claim_text: str, language: str = "english",
                                  max_passages: int = 4) -> List[Dict[str, Any]]:
-    """The retry-only broadened search: language domains -> unrestricted ->
-    global fact-check domains -> same three again with a simplified query
-    -> Wikipedia. Everything except the last two tiers and the simplified
-    pass reuses retrieval.py's own functions directly."""
-    web_results = search_web(claim_text, language=language, num_results=6)
-    if not web_results:
-        web_results = search_web_unrestricted(claim_text, num_results=6)
-    if not web_results:
-        web_results = search_web_global_factcheck(claim_text, num_results=6)
+    """The retry-only broadened search: language domains -> legal-news ->
+    unrestricted -> global fact-check domains -> same four again with a
+    simplified query -> Wikipedia."""
+    t0 = time.monotonic()
+    web_results = _search_all_tiers(claim_text, language)
 
     if not web_results:
         simplified = simplify_query(claim_text)
         if simplified and simplified.lower() != claim_text.strip().lower():
-            web_results = search_web(simplified, language=language, num_results=6)
-            if not web_results:
-                web_results = search_web_unrestricted(simplified, num_results=6)
-            if not web_results:
-                web_results = search_web_global_factcheck(simplified, num_results=6)
+            web_results = _search_all_tiers(simplified, language)
+    t_search = time.monotonic() - t0
 
+    t0 = time.monotonic()
     passages = _passages_from_results(web_results)
+    t_fetch = time.monotonic() - t0
 
+    t0 = time.monotonic()
     wiki_hit = search_wikipedia(claim_text, language=language)
     if wiki_hit:
         passages.append(wiki_hit)
     elif language != "english":
-        # retrieval.py's search_wikipedia() only checks the language-specific
-        # wiki; try English Wikipedia too since international topics often
-        # aren't covered on smaller-language Wikipedias at all.
         wiki_hit_en = search_wikipedia(claim_text, language="english")
         if wiki_hit_en:
             passages.append(wiki_hit_en)
+    t_wiki = time.monotonic() - t0
+
+    print(f"    [timing] search={t_search:.1f}s fetch={t_fetch:.1f}s "
+          f"wiki={t_wiki:.1f}s ({len(passages)} passages before dedup)")
 
     deduped = deduplicate_passages(passages, threshold=0.92)
     return deduped[:max_passages]
@@ -189,16 +281,8 @@ def retry_flagged(output_path: str, review_path: str = None, language: str = Non
                    sleep_between: float = 0.5, limit: int = None):
     review_path = review_path or _review_path_for(output_path)
 
-    # Load the FULL review file before any --limit slicing. write_review_flags()
-    # overwrites review_path wholesale, so anything not accounted for here would
-    # otherwise be silently destroyed the moment this run writes its first update
-    # (this is exactly what happened previously: a --limit run wiped out every
-    # flagged claim beyond the limit, because only the limited subset was ever
-    # tracked in memory).
     flagged_full = _load_json_list(review_path)
     flagged = flagged_full[:limit] if limit else flagged_full
-    # Entries present in the full file but excluded by --limit this run — these
-    # must be carried through to every write_review_flags() call untouched.
     untouched_beyond_limit = flagged_full[len(flagged):] if limit else []
 
     if not flagged:
@@ -233,12 +317,16 @@ def retry_flagged(output_path: str, review_path: str = None, language: str = Non
         try:
             passages = retrieve_evidence_broadened(claim_text, language=lang)
         except RuntimeError:
-            raise  # missing API key — fail loudly
+            raise
         except Exception as exc:
             print(f"[warn] retrieval failed for {claim_id}: {exc}")
             passages = []
 
+        t_summarize_start = time.monotonic()
         summary = summarize_evidence(claim_text, passages)
+        t_summarize = time.monotonic() - t_summarize_start
+        print(f"    [timing] summarize={t_summarize:.1f}s")
+
         claim_duration = time.monotonic() - claim_start
         elapsed = time.monotonic() - run_start
 
@@ -280,15 +368,11 @@ def retry_flagged(output_path: str, review_path: str = None, language: str = Non
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--output", required=True,
-                         help="Main submission file (e.g. subtask2/outputs/Codemix_subtask2.json). "
-                              "The matching _needs_review.json is read/written automatically.")
-    parser.add_argument("--review_file", default=None,
-                         help="Override the auto-derived needs_review file path.")
+    parser.add_argument("--output", required=True)
+    parser.add_argument("--review_file", default=None)
     parser.add_argument("--language", default=None, choices=["english", "hindi", "bengali", "codemix"])
     parser.add_argument("--sleep", type=float, default=0.5)
-    parser.add_argument("--limit", type=int, default=None,
-                         help="Only retry the first N flagged claims (for testing).")
+    parser.add_argument("--limit", type=int, default=None)
     args = parser.parse_args()
 
     retry_flagged(

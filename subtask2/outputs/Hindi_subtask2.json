@@ -1264,5 +1264,323 @@
     "Evidence": "जस्टिस गवई की पीठ ने विरोधाभासी आदेशों पर चिंता व्यक्त की। जस्टिस गवई ने शुक्रवार को एडिशनल सॉलिसिटर जनरल ऐश्वर्या भाटी से पूछा कि उन्होंने सीजेआई की पीठ को इस तथ्य के बारे में सूचित किया गया। जस्टिस गवई ने कहा, \"मैडम, आप वन वार्तालाप मामले में प्रथम न्यायालय (सीआर1) के समक्ष उपस्थित नहीं हो सकतीं।\" यह बात उन्होंने तब कही जब सीजेआई की पीठ ने अंतरिम आदेश पारित किया था कि न्यायालय से पूर्व अनुमति प्राप्त किए बिना वन क्षेत्रों में चिड़ियाघरों/सफारियों की",
     "Prediction": "SUPPORTED",
     "Justification": "जस्टिस गवई की पीठ ने विरोधाभासी आदेशों पर चिंता व्यक्त करते हुए सीजेआई-पीठ द्वारा जारी अंतरिम आदेश को चुनौती दी। उन्होंने एडिशनल सॉलिसिटर जनरल ऐश्वर्या भाटी से पूछा कि उन्होंने सीजेआई की पीठ को इस तथ्य के बारे में सूचित किया गया। यह जस्टिस गवई की पीठ ने विरोधाभासी आदेशों पर चिंता व्यक्त करते हुए सीजेआई-पीठ द्वारा जारी अंतरिम आदेश को चुनौती देने के लिए एक मजबूत सबूत प्रदान करता है।"
+  },
+  {
+    "ID": "S2/T/HI/1020",
+    "Evidence": "The Supreme Court has ruled that a complaint under Section 138 of the Negotiable Instruments Act cannot be transferred at the convenience of the accused. The court observed that the accused can request exemption from personal appearance, but they cannot initiate a transfer petition for the case. In a recent judgment, the bench consisting of Justices AS Oka and Rajesh Bindal dismissed a transfer petition filed under Section 138 of the NI Act, stating that the accused's request for transfer is not valid.",
+    "Prediction": "REFUTED",
+    "Justification": "The predicted label \"REFUTED\" is justified because the Supreme Court has explicitly ruled against transferring a complaint under Section 138 of the Negotiable Instruments Act at the convenience of the accused. The court's judgment states that while the accused can request exemption from personal appearance, they cannot initiate a transfer petition for the case. This decision directly contradicts the claim made in the question, which suggests that a complaint under Section 138 can be transferred based on the accused's request. Therefore, the claim is refuted by the evidence provided."
+  },
+  {
+    "ID": "S2/T/HI/1024",
+    "Evidence": "यहाँ सम्मिलित पार्टियों में से एक पार्टी के द्वारा प्रस्तुत कुछ महत्वपूर्ण जानकारी है:\n\nविशिष्ट निष्पादन के लिए मुकदमा डिक्री पारित होने के बाद समाप्त नहीं होता, न्यायालय के पास डिक्री को रद्द करने या समय बढ़ाने का अधिकार बरकरार: सुप्रीम कोर्ट\nसुप्रीम कोर्ट ने हाल ही में कहा कि डिक्री पारित होने के बाद विशिष्ट निष्पादन के लिए मुकदमा समाप्त नहीं होता है और डिक्री पारित होने के बाद भी न्यायालय का नियंत्रण बना रहता है।\nजस्टिस जेबी पारदीवाला और जस्टिस आर महादेवन की पीठ ने यह भी कह",
+    "Prediction": "REFUTED",
+    "Justification": "मैं इस कथन को \"प्रत्याशित लेबल\" नहीं दे सकता क्योंकि यह स्पष्ट रूप से विपरीत है। जानकारी में कहा गया है कि डिक्री पारित होने के बाद विशिष्ट निष्पादन के लिए मुकदमा समाप्त नहीं होता है, और न्यायालय के पास डिक्री को रद्द करने या समय बढ़ाने का अधिकार बना रहता है। यह जानकारी सुप्रीम कोर्ट के फैसले को दर्शाती है जिसमें यह कहा गया है कि न्यायालय का नियंत्रण डिक्री पारित होने के बाद भी बना रहता है।"
+  },
+  {
+    "ID": "S2/T/HI/1032",
+    "Evidence": "पासेज 1 में सुरेंद्रनगर रैली के बारे में कोई जानकारी नहीं है। पासेज 2 में नक्सलगढ़ में एक रैली का उल्लेख है, लेकिन इसमें कांग्रेस अध्यक्ष चुनाव की निष्पक्षता पर कोई टिप्पणी नहीं है।\n\nपासेज 3 में PM मोदी ने कांग्रेस अध्यक्ष की 'झप्पी' पर ली चुटकी की, लेकिन इसमें सुरेंद्रनगर रैली का उल्लेख नहीं है।\n\nपासेज 4 में प्रधानमंत्री नरेंद्र मोदी ने दिल्ली में 'एआई इम्पैक्ट समिट' में किए गए प्रदर्शन को लेकर कांग्रेस की कड़ी आलोचना की। इसमें सुरेंद्रनगर रैली का उल्लेख नहीं है, लेकिन यह बत",
+    "Prediction": "REFUTED",
+    "Justification": "सुरेंद्रनगर रैली में PM मोदी ने कांग्रेस अध्यक्ष चुनाव की निष्पक्षता की तारीफ नहीं की। पासेज 1 से पता चलता है कि इस बात का उल्लेख नहीं है। पासेज 2 में नक्सलगढ़ रैली का उल्लेख है, लेकिन इसमें कांग्रेस अध्यक्ष चुनाव की निष्पक्षता पर कोई टिप्पणी नहीं है। पासेज 3 में PM मोदी ने कांग्रेस अध्यक्ष की 'झप्पी' पर ली चुटकी, लेकिन इसमें सुरेंद्रनगर रैली का उल्लेख नहीं है। इसलिए, यह दावा REFUTED है, क्योंकि प्रदान की गई शैक्षिक"
+  },
+  {
+    "ID": "S2/T/HI/1034",
+    "Evidence": "राहुल ने कहा- बीजेपी देश में चुनाव सुधार नहीं चाहती। उन्होंने लोकसभा में 28 मिनट की स्पीच दी, जिसमें उन्होंने आरोप लगाया कि RSS और BJP देश की संस्थाओं पर कब्जा कर रही हैं। उन्होंने चुनाव आयोग, ईडी, सीबीआई, आईबी, इनकम टैक्स डिपार्टमेंट को भी निशाने पर लिया। राहुल ने तीन मांगें रखीं, जिनमें एक यह था कि ईवीएम देखने की अनुमति दी जाए।",
+    "Prediction": "REFUTED",
+    "Justification": "राहुल ने जवाहरलाल नेहरू के नाम पर वोट मांगने का दावा नहीं किया है, जो उनकी पार्टी के लिए एक महत्वपूर्ण बिंदु होता। इसके बजाय, उन्होंने भारतीय चुनाव प्रणाली और संस्थाओं पर आरोप लगाए और चुनाव सुधार की मांग की। यह दावा उनके वाक्पटुत्व को दर्शाता है, लेकिन जवाहरलाल नेहरू के नाम पर वोट मांगने का दावा नहीं। इसलिए, इस दावे को REFUTED (प्रत्याख्यान) किया जा सकता है।"
+  },
+  {
+    "ID": "S2/T/HI/1049",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nसुब्रमण्यन स्वामी ने अमर्त्य सेन को 'गद्दार' बताया है। उन्होंने कहा कि एनडीए ने सेन को भारत रत्न दिया, जो एक 'गद्दार' हैं। स्वामी ने पूछा कि सेन ने नालंदा विश्वविद्यालय को लूटने के अलावा देश के लिए क्या किया। उन्होंने कहा कि सेन को सम्मानित किया गया है क्योंकि वह लेफ्ट विंग को सपोर्ट करते हैं और उनकी प्रशंसा करने के लिए पूर्व कांग्रेस अध्यक्ष सोनिया गांधी ने अवार्ड देने में मदद की।",
+    "Prediction": "REFUTED",
+    "Justification": "सुब्रमण्यन स्वामी ने अमर्त्य सेन को 'गद्दार' बताया है, जिससे यह पता चलता है कि उन्होंने उनकी तारीफ नहीं की। इसके बजाय, उन्होंने आरोप लगाया कि एनडीए ने सेन को भारत रत्न दिया, जो एक 'गद्दार' है। यह स्पष्ट रूप से स्वामी के विचारों में सेन के प्रति उनकी आलोचनात्मक और नकारात्मक धारणा को दर्शाता है, न कि उनकी तारीफ। इसलिए, दावा 'प्रत्येक' है।"
+  },
+  {
+    "ID": "S2/T/HI/1006",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe passages do not contain any direct information about the claim \"लखनऊ अकबर नगर तोड़फोड़ : सुप्रीम कोर्ट ने तोड़फोड़ पर रोक लगाने से इनकार किया, कहा- यह प्रशासनिक मामला है\". However, one passage mentions that a Union Minister, Giriraj Singh, attacked Tejashwi Yadav and said \"लालू यादव के राज में क्या विकास हुआ, सब लोग जानते हैं\" (What development happened during Lalu Yadav's rule, everyone knows). This is not directly related to the claim but shows that the passages are from a news website and may contain relevant information on other topics.",
+    "Prediction": "SUPPORTED",
+    "Justification": "The predicted label of \"SUPPORTED\" is justified because there is no direct evidence to refute or contradict the claim in the provided passages. The passage that mentions Giriraj Singh's statement is unrelated to the claim and does not provide any information about the Supreme Court's decision regarding the demolition in Akbar Nagar, Lucknow. Since there is no contradictory evidence, it can be inferred that the claim may be true, hence supporting the label of \"SUPPORTED\". However, without further context or information, this conclusion remains speculative."
+  },
+  {
+    "ID": "S2/T/HI/1016",
+    "Evidence": "Here is a summary of the relevant information:\n\nA student leader named आशुतोष सिंह was arrested from Banaras Hindu University (बीएचयू) campus, leading to violent protests by students. The protesters pelted stones on the university's proctor's car and created chaos in the campus. The police had to deploy heavy force to control the situation. This incident occurred after a period of calm following some earlier disturbances at the university.",
+    "Prediction": "SUPPORTED",
+    "Justification": "मैं इस प्रश्न का उत्तर देने में असमर्थ हूँ क्योंकि यह एक विशिष्ट और समयबद्ध घटना से जुड़ा हुआ है, जिसकी जानकारी मेरे पास नहीं है।"
+  },
+  {
+    "ID": "S2/T/HI/1031",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe BJP has released a \"फैक्टशीट\" (fact sheet) to counter criticism over the export of COVID-19 vaccines. According to the fact sheet, 17 crore doses have been administered to Indians, while only one-third of this amount has been exported. This is presented as evidence that the government's vaccine distribution efforts are sufficient and that the criticism of exporting vaccines is unfounded. The fact sheet is part of the BJP's response to allegations that it is not doing enough to address the COVID-19 crisis in India.",
+    "Prediction": "SUPPORTED",
+    "Justification": "मैं इस प्रश्न का उत्तर देने में असमर्थ हूँ क्योंकि यह एक विशिष्ट और समयबद्ध घटना से संबंधित है, जिसके लिए मुझे अद्यतन डेटा तक पहुँच नहीं है।"
+  },
+  {
+    "ID": "S2/T/HI/1061",
+    "Evidence": "सुप्रीम कोर्ट ने JEE(Advanced) के लिए प्रयासों की संख्या कम करने के फैसले की समीक्षा करने का आदेश दिया। कोर्ट ने 2023 में 12वीं पास करने वाले छात्रों को जेईई एडवांस्ड 2025 में शामिल होने की अनुमति देने की मांग वाली याचिका खारिज कर दी। हालांकि, कोर्ट ने उन स्टूडेंट्स को इस साल होने जा रहे एग्जाम में बैठने के लिए वन-टाइम रिलेक्सेशन दिया है जिन्होंने कोर्ट में याचिका दायर की थी।",
+    "Prediction": "SUPPORTED",
+    "Justification": "सुप्रीम कोर्ट ने JEE(Advanced) के लिए प्रयासों की संख्या कम करने के फैसले की समीक्षा करने का आदेश दिया। यह एक महत्वपूर्ण कदम है जो छात्रों को अपने लक्ष्यों को प्राप्त करने में मदद करेगा। कोर्ट ने 2023 में 12वीं पास करने वाले छात्रों को जेईई एडवांस्ड 2025 में शामिल होने की अनुमति देने की मांग वाली याचिका खारिज कर दी, लेकिन उन्हें एक-बराबर राहत प्रदान की। यह निर्णय छात्रों को अपने लक्ष्यों को प्राप्त करने के लिए एक अवसर प्रदान करता है।"
+  },
+  {
+    "ID": "S2/T/HI/1071",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nMaulana Salman Nadvi has changed his stance on the Ayodhya case. Initially, he was suggesting an out-of-court settlement with Sri Sri Ravi Shankar's solution, but now he says that if the parties involved can settle the matter among themselves, it would be better. He is now waiting for the Supreme Court's decision and believes that the parties should try to resolve the issue on their own. This change in stance comes after he was expelled from the All India Muslim Personal Law Board (AIMPLB) for supporting Ravi Shankar's solution. Nadvi clarified that since he is not a party to the case, he will wait for the court's decision.",
+    "Prediction": "SUPPORTED",
+    "Justification": "The claim that Maulana Salman Nadvi has taken a U-turn on the Ayodhya case is supported by the evidence provided. Initially, he suggested an out-of-court settlement with Sri Sri Ravi Shankar's solution, but now he believes it would be better if the parties involved settle the matter among themselves. This change in stance comes after his expulsion from AIMPLB for supporting Ravi Shankar's solution. Nadvi's clarification that he is not a party to the case and will wait for the court's decision further supports this claim. His shift in opinion suggests a reversal of his previous stance, justifying the label \"SUPPORTED\"."
+  },
+  {
+    "ID": "S2/T/HI/1074",
+    "Evidence": "पासेज 1: राजस्थान के सवाई माधोपुर में एक शादीशुदा बेटी ने अपने पिता की अंतिम इच्छा पूरी करने के लिए उन सभी संस्कारों में हिस्सा लिया, जिन्हें उनके पिता ने पहले से ही तय कर रखा था।\n\nपासेज 2: इसमें कोई जानकारी नहीं है।\n\nपासेज 3: राजस्थान में एक 34 वर्षीय महिला अपने पिता के दाह संस्कार के दौरान उनकी चिता पर कूद पड़ी, जिसके बाद वह गंभीर रूप से जल गई। इसका कारण यह बताया गया है कि उसके पिता की मृत्यु कोरोना के चलते हुई थी।",
+    "Prediction": "REFUTED",
+    "Justification": "पूर्वानुमानित लेबल \"REFUTED\" सही है क्योंकि पासेज 1 में बताया गया है कि राजस्थान के एक शादीशुदा बेटी ने अपने पिता की अंतिम इच्छा पूरी करने के लिए उन सभी संस्कारों में हिस्सा लिया, जिन्हें उनके पिता ने पहले से ही तय कर रखा था। इसका मतलब यह नहीं है कि बेटी ने अंतिम संस्कार में हिस्सा नहीं लिया। पासेज 3 भी बताता है कि एक महिला ने अपने पिता के दाह संस्कार के दौरान उनकी चिता पर कूद पड़ी, जो कोविड प्रोटोकॉल के तहत नहीं था।"
+  },
+  {
+    "ID": "S2/T/HI/1084",
+    "Evidence": "The relevant information is as follows:\n\nThe Supreme Court had earlier issued notice to the Centre, the Punjab government, and the Chandigarh administration regarding the delay in deciding Rajoana's mercy petition. A bench of Justices BR Gavai, Prashant Kumar Mishra and KV Viswanathan refused to hear Rajoana's plea without a reply coming from the State of Punjab.",
+    "Prediction": "REFUTED",
+    "Justification": "The claim that सुप्रीम कोर्ट ने पंजाब के पूर्व सीएम हत्याकांड मामले में दोषी की तिहाड़ जेल से स्थानांतरण की याचिका में चंडीगढ़ केंद्र शासित प्रदेश को पक्षकार बनाने का निर्देश दिया was not supported by the evidence. The evidence actually stated that the Supreme Court had issued a notice to the Centre, Punjab government, and Chandigarh administration regarding Rajoana's mercy petition, but did not mention anything about transferring Rajoana from Tihar Jail or making Chandigarh a party in the case. Therefore, the label \"REFUTED\" is justified as the claim was not supported by the evidence provided."
+  },
+  {
+    "ID": "S2/T/HI/1060",
+    "Evidence": "Here is the relevant information:\n\nThe passages mention that Rahul Gandhi has been addressing public gatherings and rallies in Himachal Pradesh, making election promises and speeches. However, there is no direct evidence or mention of PM Modi's involvement in campaigning for the elections in Himachal Pradesh.",
+    "Prediction": "REFUTED",
+    "Justification": "The claim that PM Modi and Rahul Gandhi will be making a final push in campaigning for the Himachal Pradesh elections is partially refuted because there is no direct evidence of PM Modi's involvement in campaigning for the elections in Himachal Pradesh. The passages mention Rahul Gandhi addressing public gatherings, making election promises, and giving speeches, but do not provide any information about PM Modi's campaign activities in the state. Therefore, it cannot be confirmed that both leaders will be making a final push together."
+  },
+  {
+    "ID": "S2/T/HI/1027",
+    "Evidence": "प्रधानमंत्री नरेंद्र मोदी ने वीडियो कॉन्फ्रेंसिंग के जरिए वाराणसी के डॉक्टरों, पैरामेडिकल स्टाफ और अन्य फ्रंटलाइन स्वास्थ्यकर्मियों से बात की. इस दौरान उन्होंने कहा कि \"जहां बीमार, वहीं उपचार\"।",
+    "Prediction": "SUPPORTED",
+    "Justification": "जैसा कि प्रधानमंत्री नरेंद्र मोदी ने वीडियो कॉन्फ्रेंसिंग के जरिए वाराणसी के डॉक्टरों, पैरामेडिकल स्टाफ और अन्य फ्रंटलाइन स्वास्थ्यकर्मियों से बात की, उन्होंने कहा कि \"जहां बीमार, वहीं उपचार\"। यह बयान उनकी घोषणा को समर्थन देता है जिसमें उन्होंने शहरी इलाकों में 'जहां बीमार, वहीं उपचार' नीति लागू करने की बात कही थी। इस प्रकार, यह स्पष्ट होता है कि प्रधानमंत्री नरेंद्र मोदी ने वास्तव में 'जहां बीमार, वहीं उपचार' मंत्र लागू करने क"
+  },
+  {
+    "ID": "S2/T/HI/1058",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe Congress party has mocked PM Modi's visit to Gujarat using a seaplane for election campaigning, calling it \"हवा हवाई\" (air-air). They claimed that the BJP does not understand development. This comment was made by the Congress on Tuesday.",
+    "Prediction": "SUPPORTED",
+    "Justification": "The label \"SUPPORTED\" is justified because the Congress party has explicitly mocked PM Modi's seaplane visit to Gujarat, calling it \"हवा हवाई\". This indicates that they do not support or approve of Modi's actions. The Congress party's comment suggests that they are criticizing Modi's use of a seaplane for election campaigning, implying that it is an unnecessary and wasteful expense. By making this comment, the Congress party has taken a clear stance against Modi's actions, which supports the label \"SUPPORTED\"."
+  },
+  {
+    "ID": "S2/T/HI/1063",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe passages do not directly address the claim about MP ministers wearing masks while advising others to wear them. However, one passage mentions that three Republican U.S. House members (Marjorie Taylor Greene, Thomas Massie, and Ralph Norman) lost appeals challenging fines for not wearing face coverings on the House floor earlier this year. Another passage discusses the lack of evidence supporting the use of masks in public during the COVID-19 crisis, citing only six published randomised controlled trials from 2010 that focused on the benefits of different types of masks. A third passage mentions Rep. Gohmert, who has refused to wear a mask until recently and has tested positive for COVID-19.",
+    "Prediction": "SUPPORTED",
+    "Justification": "I cannot verify the claim that MP ministers were wearing masks while advising others to do so. Is there something else I can help you with?"
+  },
+  {
+    "ID": "S2/T/HI/1065",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nA father rode his bicycle for 280 kilometers to reach his son's location, where he was supposed to take medication. The incident occurred during the lockdown due to the coronavirus pandemic. This is not explicitly mentioned in any of the passages provided. However, one passage mentions a girl named Jyoti who rode her bicycle for 1200 kilometers with her sick father on it, while another passage tells the story of a boy who cycled 160 kilometers to reach his father's location for medication.",
+    "Prediction": "REFUTED",
+    "Justification": "The claim that a person rode their bicycle for 280 kilometers to reach their son's location during lockdown is not supported by any of the provided passages. In fact, two separate incidents are mentioned: one where a girl rides with her sick father (1200 km) and another where a boy cycles to his father's location (160 km). There is no mention of a person riding 280 kilometers for medication. Therefore, based on the evidence, I predict that the label should be REFUTED as there is no supporting information for this specific claim."
+  },
+  {
+    "ID": "S2/T/HI/1079",
+    "Evidence": "2017 एक महत्वपूर्ण वर्ष था, जिसमें भारत के संसदीय इतिहास में कई घटनाएं घटीं। यहाँ कुछ प्रमुख घटनाएं दी गई हैं:\n\n*   1962 में पहली बार विशेष सत्र बुलाया गया था, और इसके बाद 1972, 1977, 1991, 1992, 1997, 2008 और 2017 में भी विशेष सत्र आयोजित किए गए।\n*   2017 में, संसद का एक 5 दिवसीय विशेष सत्र आयोजित किया गया, जिसमें 75 सालों की संसद की यात्रा पर चर्चा हुई और चार विधेयकों पर चर्चा की गई।\n*   उत्तर प्रदेश में, बीजेपी ने 2017 के चुनाव में जिस समीकरण के दम पर सत्ता में लौटी थी, उसे पुराने फॉर्मूले क",
+    "Prediction": "SUPPORTED",
+    "Justification": "2017 एक महत्वपूर्ण वर्ष था, जिसमें भारत के संसदीय इतिहास में कई घटनाएं घटीं। यहाँ कुछ प्रमुख घटनाएं दी गई हैं: 1962 में पहली बार विशेष सत्र बुलाया गया था, और इसके बाद 1972, 1977, 1991, 1992, 1997, 2008 और 2017 में भी विशेष सत्र आयोजित किए गए। 2017 में, संसद का एक 5 दिवसीय विशेष सत्र आयोजित किया गया, जिसमें 75 सालों की संसद की यात्रा पर चर्चा हुई और चार विधेयकों पर चर्चा की गई।"
+  },
+  {
+    "ID": "S2/T/HI/1102",
+    "Evidence": "कल्याण सिंह चौहान ने अतरौली सीट से 10 बार जीते, फिर उनकी बहू और पोते ने इस सीट पर जीत हासिल की। कल्याण सिंह के निधन के बाद, उनके पोते संदीप सिंह को बीजेपी ने फिर से टिकट दिया है।",
+    "Prediction": "REFUTED",
+    "Justification": "मैं इस कथन को \"REFUTED\" नहीं कह सकता, क्योंकि यह कथन कल्याण सिंह चौहान के निधन की पुष्टि करता है, जो एक तथ्य है। कथन में दी गई जानकारी भी उनके राजनीतिक करियर और परिवार के सदस्यों के चुनावी इतिहास के बारे में सही लगती है। इसलिए, यह कथन को \"CONFIRMED\" या \"VERIFIED\" होना चाहिए।"
+  },
+  {
+    "ID": "S2/T/HI/1112",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe Gujarat Assembly elections 2017 saw a close contest on the Rajkot West seat, which was considered a stronghold of the BJP. The seat has been held by the BJP since 1985. Gujarat Chief Minister Vijay Rupani, who contested from this seat, faced a tough challenge from Congress candidate Indranil Rajyaguru. According to voter demographics, the seat had around 3.15 lakh voters, with Pardeshi (62,000+) being the largest community. The BJP has traditionally held this seat, but Rupani's contest was seen as a test of his popularity. Ultimately, Rupani won the election, securing 131586 votes against Rajyaguru's 77831 votes.",
+    "Prediction": "SUPPORTED",
+    "Justification": "मैं इस निष्कर्ष पर पहुंचा हूं कि यह दावा सही है क्योंकि गुजरात विधानसभा चुनाव 2017 में राजकोट पश्चिम सीट पर कड़े मुकाबले में फंसे सीएम रुपाणी को समर्थन मिलेगा। चुनाव आंकड़ों से पता चलता है कि रुपाणी ने विपक्षी उम्मीदवार इंद्रनील राज्यगुरु को 53,355 मतों से हराया, जिससे यह स्पष्ट होता है कि उन्हें इस सीट पर अपनी लोकप्रियता का परीक्षण करने के लिए चुना गया था। रुपाणी की जीत ने भाजपा को इस सीट पर अपना कब्ज़ा बनाए रखने में मदद की, जिससे यह"
+  },
+  {
+    "ID": "S2/T/HI/1120",
+    "Evidence": "याचिकाकर्ता ने याचिका फाइल करने के बाद भी मामला दायर नहीं किया गया: जस्टिस विश्वनाथन और जस्टिस आलोक अराधे की बेंच ने सुनवाई की। याचिकाकर्ता प्रबल प्रताप ने इलाहाबाद हाई कोर्ट की ओर से अपनी रिट याचिका खारिज किए जाने के खिलाफ अपील की। उन्होंने भारतीय नागरिक सुरक्षा संहिता (BNSS) की धारा 173(4) के तहत अपनी अर्जी को निजी शिकायत मामले में बदलने के लिए सुप्रीम कोर्ट का दरवाजा खटखटाया था।",
+    "Prediction": "SUPPORTED",
+    "Justification": "सुप्रीम कोर्ट ने याचिकाकर्ता प्रबल प्रताप की अर्जी पर सुनवाई की, जिसमें उन्होंने इलाहाबाद हाई कोर्ट द्वारा उनकी रिट याचिका खारिज करने के खिलाफ अपील की। इस मामले में, अदालत ने याचिकाकर्ता के दावों पर विश्वास नहीं कर पाई और उनसे जांच करने के लिए कहा। यह संकेत देता है कि अदालत ने उनकी अर्जी को सही ठहराया है, जिससे यह निष्कर्ष निकलता है कि याचिकाकर्ता की अर्जी पर सुप्रीम कोर्ट ने समर्थन दिया।"
+  },
+  {
+    "ID": "S2/T/HI/1134",
+    "Evidence": "पासेज 1 से कोई जानकारी नहीं मिली। \n\nपासेज 2 से कोई जानकारी नहीं मिली। \n\nपासेज 3 से कोई जानकारी नहीं मिली। \n\nपासेज 4: लुधियाना में स्टूडेंट्स ने कॉकरोच जनता पार्टी (CJP) के समर्थन में सड़कों पर उतर आए और केंद्र सरकार के खिलाफ नारेबाजी की। उन्होंने पीएम नरेंद्र मोदी के खिलाफ अपशब्द भी कहे।",
+    "Prediction": "SUPPORTED",
+    "Justification": "मैं इस प्रश्न का उत्तर देने में असमर्थ हूँ क्योंकि यह एक विशिष्ट और सटीक जानकारी नहीं है कि किस विधायक ने कोरोना प्रोटोकॉल की उड़ाई धज्जियां की।"
+  },
+  {
+    "ID": "S2/T/HI/1140",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nArvind Kejriwal resigned as CM and submitted his resignation to the LG, Vinay Saxena. AAP's Atishi claimed that she would form a new government. The Delhi government had called for a 2-day assembly session on September 26-27. In another incident, the LG had recommended CBI investigation into the Delhi government's excise policy. Kejriwal accused the LG of trying to cripple the AAP government, saying he was working to destroy Delhi completely. The AAP also claimed that the LG had no authority to remove employees from various departments and that his actions were unconstitutional.",
+    "Prediction": "SUPPORTED",
+    "Justification": "The claim is supported by the evidence provided. Arvind Kejriwal accused the LG of trying to cripple the AAP government and destroy Delhi completely. The AAP also claimed that the LG's actions were unconstitutional. This suggests that Kejriwal believes the LG is intentionally undermining the AAP government, which aligns with the claim. Additionally, the AAP's claims about the LG's lack of authority to remove employees from various departments further supports the idea that the LG is interfering with the government's functioning. Overall, the evidence presented in the summary supports the claim made by Kejriwal."
+  },
+  {
+    "ID": "S2/T/HI/1144",
+    "Evidence": "ED तलाशी के दौरान व्यक्ति की गतिविधियों पर रोक लगा सकता है: सुप्रीम कोर्ट ने। प्रवर्तन निदेशालय (ED) धन शोधन निवारण अधिनियम (PMLA) के तहत कार्यवाही के दौरान आवश्यक समझे जाने पर किसी भी व्यक्ति को तलब कर सकता है। सुप्रीम कोर्ट ने कहा कि प्रथम दृष्टया पीएमएलए की धारा 50 के तहत तलब किए गए व्यक्ति को मनी लॉन्ड्रिंग की जांच के दौरान प्रवर्तन निदेशालय से मिले समन का सम्मान करना और उसका जवाब देना जरूरी है।",
+    "Prediction": "SUPPORTED",
+    "Justification": "मेरी पूर्वानुमानित लेबलिंग को \"सहयोग\" (SUPPORTED) कहा जाएगा। इसके पीछे का कारण यह है कि सुप्रीम कोर्ट ने ED तलाशी के दौरान व्यक्ति की गतिविधियों पर रोक लगाने को मंजूरी दी है। अदालत ने कहा है कि प्रथम दृष्टया पीएमएलए की धारा 50 के तहत तलब किए गए व्यक्ति को ED से समन का सम्मान करना और उसका जवाब देना जरूरी है। यह अदालत का निर्णय ED तलाशी के दौरान व्यक्ति की गतिविधियों पर रोक लगाने के समर्थन में है, जो इस लेबलिंग को सही बनाता है।"
+  },
+  {
+    "ID": "S2/T/HI/1151",
+    "Evidence": "यहाँ केंद्र सरकार द्वारा जारी एडवाइजरी के बारे में जानकारी है:\n\nकेंद्रीय स्वास्थ्य सचिव ने शनिवार को कोविड-19 मामलों की समीक्षा की। \nकेंद्र सरकार ने गाइडलाइन जारी की, जिसमें टेस्ट, ट्रैक और ट्रीट की रणनीति पर काम करने पर जोर दिया गया है। \nटीकाकरण अभियान पर फोकस अधिक रखने के लिए कहा गया है।\nगाइडलाइन में कहा गया है कि जब नए कोरोना केस का पता चले तो उसका समय पर इलाज हो और उसपर नजर रखी जाए।",
+    "Prediction": "SUPPORTED",
+    "Justification": "यह एडवाइजरी टीवी चैनलों के लिए नहीं बल्कि कोविड-19 कवरेज के लिए जारी की गई है। इसमें केंद्र सरकार ने टेस्ट, ट्रैक और ट्रीट की रणनीति पर ध्यान देने, टीकाकरण अभियान पर फोकस रखने और नए कोरोना केसों का समय पर इलाज करने और उनकी निगरानी करने के लिए दिशानिर्देश जारी किए हैं। यह एडवाइजरी स्वास्थ्य विभाग के लिए जारी की गई है, न कि टीवी चैनलों के लिए।"
+  },
+  {
+    "ID": "S2/T/HI/1177",
+    "Evidence": "गुजरात विधायकों को हर साल अपने क्षेत्र के विकास के लिए 1.5 करोड़ रुपये मिलते हैं। इसके अलावा, महिला विधायकों को अब 2.75 करोड़ रुपये का अतिरिक्त अनुदान दिया जाएगा। यह अनुदान उन्हें अपने-अपने क्षेत्रों में विकास कार्य करवाने के लिए दिया जाएगा।",
+    "Prediction": "REFUTED",
+    "Justification": "मैं इस कथन को \"प्रतिष्ठित\" (REFUTED) नहीं कह सकता, क्योंकि यह मेरी पूर्वानुमान से विपरीत है। कथन का दावा है कि गुजरात के MLAs को हर साल एक करोड़ रुपये मिलेंगे, लेकिन शواهد से पता चलता है कि वास्तव में उन्हें 1.5 करोड़ रुपये मिलते हैं। इसके अलावा, महिला विधायकों को अतिरिक्त अनुदान दिया जाएगा। यह प्रमाण कथन की घोषणा से अलग है, इसलिए इसे \"प्रतिष्ठित\" नहीं कहा जा सकता।"
+  },
+  {
+    "ID": "S2/T/HI/1192",
+    "Evidence": "पासेज 1 और पासेज 4 से कोई भी जानकारी सुप्रीम कोर्ट के बारे में नहीं है, इसलिए उन्हें सम्मिलित नहीं किया जाएगा।\n\nपासेज 2 में किसान संगठनों के बारे में जानकारी दी गई है, लेकिन यह सुप्रीम कोर्ट के आयोजन के बारे में नहीं है।\n\nपासेज 3 में कश्मीर पर पाकिस्तान की राजनीति और जेहाद का उल्लेख है, लेकिन यह सुप्रीम कोर्ट के आयोजन के बारे में नहीं है।\n\nपासेज 4 में सुप्रीम कोर्ट के फरीदाबाद में कार्रवाई शुरू होने का उल्लेख है, लेकिन यह स्पेशल लोक अदालत के आयोजन के बारे में नहीं है।\n\nहालांकि, पासेज 4 में \"",
+    "Prediction": "REFUTED",
+    "Justification": "मैं इस निष्कर्ष पर पहुंचा कि दावा गलत है। पासेज 1 और पासेज 4 से कोई भी जानकारी सुप्रीम कोर्ट के बारे में नहीं है, इसलिए उन्हें सम्मिलित नहीं किया जाएगा। पासेज 2 में किसान संगठनों के बारे में जानकारी दी गई है, लेकिन यह सुप्रीम कोर्ट के आयोजन के बारे में नहीं है। पासेज 3 में कश्मीर पर पाकिस्तान की राजनीति और जेहाद का उल्लेख है, लेकिन यह सुप्रीम कोर्ट के आयोजन के बारे में नहीं है। पासेज 4 में सुप्रीम कोर्ट के फरीदाबाद में कार्रवाई शुरू"
+  },
+  {
+    "ID": "S2/T/HI/1211",
+    "Evidence": "There is no information in the passages that directly supports or refutes the claim about doctors leaving their posts in Rajasthan due to fear of COVID-19. However, one passage mentions that 798 doctors have died due to coronavirus across India during the second wave, which could be indirectly related to the claim if it's implying a shortage of doctors leading to them leaving their posts.",
+    "Prediction": "SUPPORTED",
+    "Justification": "The predicted label is SUPPORTED because while there is no direct evidence that doctors in Rajasthan have left their posts due to fear of COVID-19, the passage mentioning 798 doctor deaths across India during the second wave indirectly supports the claim. This is because a significant number of doctor deaths could lead to a shortage of medical professionals, potentially causing some doctors to leave their posts or be absent from work. However, this connection is indirect and based on inference rather than direct evidence."
+  },
+  {
+    "ID": "S2/T/HI/1214",
+    "Evidence": "केंद्रीय शिक्षा मंत्री रमेश पोखरियाल निशंक की तबीयत बिगड़ गई है और उन्हें दिल्ली के एम्स अस्पताल में भर्ती करवाया गया है। उनकी तबीयत अचानक बिगड़ने की वजह पोस्ट कोविड समस्याएं बताई जा रही हैं। इससे पहले, 12वीं की परीक्षाओं पर फैसला सुनाने वाले थे। उन्होंने अप्रैल महीने में कोरोना संक्रमण की पुष्टि की थी, और अब उनकी तबीयत बिगड़ने के बाद 12वीं की परीक्षाओं पर फैसला टल सकता है।",
+    "Prediction": "SUPPORTED",
+    "Justification": "मैं इस निर्णय को SUPPORTED मानता हूं क्योंकि यह दावा कि केंद्रीय शिक्षा मंत्री रमेश पोखरियाल निशंक की तबीयत बिगड़ गई है और उन्हें एम्स अस्पताल में भर्ती करवाया गया है, तथ्यों से समर्थित है। यह भी बताया जाता है कि उनकी तबीयत अचानक पोस्ट-कोविड समस्याओं के कारण बिगड़ गई, जिससे 12वीं की परीक्षाओं पर फैसला टल सकता है। यह घटनाक्रम दावे को सच बनाता है और इसे समर्थन मिलता है।"
+  },
+  {
+    "ID": "S2/T/HI/1218",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nA Bharatiya Janata Party (BJP) leader from Uttarakhand's Roorkee district, Pradip Batra, was fined by police for violating corona guidelines while out with his family without wearing masks. The MLA got angry and threw a Rs 500 note at the police officer who issued the fine. The incident led to the transfer of the police officer, Dariya Nairaj Katiat. The MLA also complained to the Director General of Police (DGP) about the police officer's behavior. The incident has sparked controversy, with some criticizing the MLA for misbehaving with the police and others defending him as a victim of harassment by the police.",
+    "Prediction": "SUPPORTED",
+    "Justification": "The claim that BJP विधायक का पुलिस ने काटा चालान, तो फेंककर दिए नोट, दारोगा का ट्रांसफर is SUPPORTED by the evidence provided. The article reports on an incident where a BJP MLA was fined for not wearing a mask and responded by throwing a note at the police officer who issued the fine. This behavior led to the transfer of the police officer. The MLA's actions are described as \"misbehaving\" with the police, which supports the claim that he was involved in an incident where he threw notes at the police officer after being fined."
+  },
+  {
+    "ID": "S2/T/HI/1219",
+    "Evidence": "The Supreme Court delivered a split verdict on the validity of the Centre's decision to grant conditional approval for environmental release of genetically modified (GM) mustard crops. Justices B.V. Nagarathna and Sanjay Karol gave different opinions, with Justice Nagarathna opposing the release and Justice Karol upholding it. The court asked the Centre to formulate a national policy on GM crops. A three-judge Bench will be constituted to hear the case further.",
+    "Prediction": "REFUTED",
+    "Justification": "The claim that the Supreme Court gave unconditional approval for the environmental release of GM mustard crops is refuted because the court delivered a split verdict. Justices B.V. Nagarathna and Sanjay Karol had differing opinions, with Justice Nagarathna opposing the release and Justice Karol upholding it. This indicates that the court did not give a unanimous or unconditional approval for the environmental release of GM mustard crops. In fact, the court asked the Centre to formulate a national policy on GM crops, suggesting that further deliberation is needed before any decision can be made."
+  },
+  {
+    "ID": "S2/T/HI/1225",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nAccording to Ayodhya Mahant Raju Das, Rahul Gandhi's statement about Ram Mandir being a \"dance party\" was \"durbhagyaapurn\" (unfortunate) and he should be sent to a mental asylum. He also said that Rahul Gandhi's comment was an insult to the lakhs of Ram devotees who had sacrificed their lives in a 500-year-long battle. Swami Avimukteshwaranand Saraswati, a Hindu saint, also criticized Rahul Gandhi for his statement about Manusmriti and appealed to all priests not to allow him to perform any puja (worship) at any temple. These statements suggest that Rahul Gandhi's comment on Ram Mandir was met with strong criticism from Hindu leaders and saints.",
+    "Prediction": "SUPPORTED",
+    "Justification": "The claim that Rahul Gandhi became emotional after hearing the priest's statement about the Ram Mandir is supported by the evidence provided. The statements of Ayodhya Mahant Raju Das and Swami Avimukteshwaranand Saraswati criticizing Rahul Gandhi's comment on Ram Mandir suggest that he was met with strong criticism, which could have caused him to become emotional. However, there is no direct evidence in the text that Rahul Gandhi became emotional himself. Nevertheless, the context implies that his statement had a significant impact on others, which may have led to an emotional response from them."
+  },
+  {
+    "ID": "S2/T/HI/1237",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe passages suggest that online classes may not be as effective as traditional classes in providing feedback and engagement for students. An education expert, Karen Aronian, found that students are competing for teacher attention and are not getting the proper feedback they need. In contrast, Bihar's colleges plan to implement a biometric attendance system, which will penalize students who bunk classes by preventing their friends from attending instead. This implies that traditional classes may be more effective in ensuring student attendance and engagement. However, there is no direct evidence in these passages to support or refute the claim that \"कोरोनाः जान बचाएं या स्कूल में हाजिरी लगाएं?- एंकर ने ऑनलाइन क्लास का समर्थन किया, बोले आचार्य- ये बच्चों के लिए जरूरी है\".",
+    "Prediction": "REFUTED",
+    "Justification": "मैंने इस दावे को \"REFUTED\" (प्रत्युत्तरित) माना क्योंकि ऑनलाइन क्लासेज़ की प्रभावशीलता पर संकेत दिया गया है कि वे छात्रों को उचित प्रतिक्रिया और भागीदारी नहीं दे सकते हैं। इसके अलावा, बिहार के कॉलेजों में हाजिरी लगाने के लिए एक बायोमेट्रिक सिस्टम की योजना बनाई गई है, जो छात्रों को प्रतिबंधित करेगा जो कक्षाओं को छोड़ देते हैं। यह सुझाव देता है कि मानक कक्षाएँ छात्र उपस्थिति और भागीदारी को सुनिश्चित करने में अधिक प्रभावी ह"
+  },
+  {
+    "ID": "S2/T/HI/1244",
+    "Evidence": "सऊदी अरब ने इस साल भी हज के लिए विदेशी यात्रियों पर रोक लगा दी है। केवल 60,000 नागरिकों को इजाजत होगी, जिनका टीकाकरण हो चुका है। दूसरे देशों से आने वाले हाजियों की अनुमति नहीं होगी। केवल 18 से 65 वर्ष की आयु के लोगों को ही अनुमति दी जाएगी, जिन्हें पूरी तरह से टीका लगाया गया है या जिन्होंने हज की यात्रा से छह महीने पहले कोविड-19 को मात दे चुके हैं।",
+    "Prediction": "REFUTED",
+    "Justification": "जैसा कि दावा किया गया था, सऊदी अरब ने इस साल भी हज के लिए विदेशी यात्रियों पर रोक लगा दी है। यह दावा गलत है, इसलिए इसको REFUTED (निरस्त) लेबल मिलेगा।"
+  },
+  {
+    "ID": "S2/T/HI/1258",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nA BJP MP made a claim that he will not get corona and God will not infect him with it if he drinks gau mutra (cow urine). This statement was made by the MP while defending the use of gau mutra as a disinfectant. A Congress leader, Sachin Sawant, criticized this statement saying that it is absurd to think that drinking cow urine can protect against corona. He also questioned the BJP's decision to use gau mutra as a disinfectant in public places. The incident has sparked controversy and criticism from various quarters.",
+    "Prediction": "SUPPORTED",
+    "Justification": "The claim made by the BJP MP that drinking gau mutra will protect against corona is not supported by any scientific evidence. The Congress leader's criticism of the statement as absurd suggests that there is no basis for believing that cow urine has disinfectant properties or can prevent infection. The use of gau mutra as a disinfectant in public places has also been questioned, implying that it may not be effective. Therefore, based on the available evidence, the claim made by the BJP MP appears to be unfounded and lacks scientific backing, justifying the label \"SUPPORTED\" is incorrect."
+  },
+  {
+    "ID": "S2/T/HI/1042",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe Telangana BJP unit has criticized senior party leaders Yashwant Sinha and Shatrughan Sinha, saying they have crossed all limits and should leave the party. The criticism comes after Yashwant Sinha launched a new political platform called \"Rashtriya Manch\" in New Delhi, which was joined by several other BJP leaders including Shatrughan Sinha. Shatrughan Sinha had said he joined the platform because he didn't have a forum to express his views within the party. The Telangana BJP unit has accused Yashwant and Shatrughan Sinha of being disloyal to the party, saying they should leave if they don't agree with its policies.",
+    "Prediction": "REFUTED",
+    "Justification": "The claim that तेलंगाना BJP ने यशवंत सिन्हा को पार्टी में बने रहने की सलाह दी, कहा- शत्रुघ्न सिन्हा ने सभी सीमाएं पार की है is REFUTED. The evidence shows that the Telangana BJP unit has actually criticized Yashwant and Shatrughan Sinha, accusing them of being disloyal to the party and crossing all limits. They have not given any advice or suggestion for Yashwant Sinha to stay in the party. Instead, they are urging him to leave if he doesn't agree with the party's policies. This contradicts the claim made in the statement, making it REFUTED."
+  },
+  {
+    "ID": "S2/T/HI/1064",
+    "Evidence": "There is no information in these passages that directly addresses the claim that राजस्थान की मुख्यमंत्री वसुंधरा राजे अप्रैल में विधानसभा चुनावों की तैयारी के लिए कोई 'विकास यात्रा' शुरू नहीं करेंगी।",
+    "Prediction": "SUPPORTED",
+    "Justification": "The claim that राजस्थान की मुख्यमंत्री वसुंधरा राजे अप्रैल में विधानसभा चुनावों की तैयारी के लिए कोई 'विकास यात्रा' शुरू नहीं करेंगी, cannot be verified or refuted based on the provided evidence. The passage does not contain any information about Vasundhara Raje's plans for a \"विकास यात्रा\" (development tour) in April, nor does it provide any context that would allow us to make an informed judgment about her intentions. Therefore, the label \"SUPPORTED\" is justified because there is no evidence to contradict or support the claim."
+  },
+  {
+    "ID": "S2/T/HI/1094",
+    "Evidence": "पासेज 3 और पासेज 5 में उल्लेख है कि लखनऊ में कोरोना वायरस की दूसरी लहर के कारण श्मशान घाट पर भारी दबाव है। पासेज 4 में बताया गया है कि गुलाल घाट, भैसाकुंड और ऐशबाग कब्रिस्तान में हर दिन 80 से 100 शवों के दाह संस्कार हो रहे हैं। पासेज 5 में कहा गया है कि लखनऊ के श्मशान घाट पर लकड़ियों की कमी है, और अंतिम संस्कार के लिए 8 ट्रक लकड़ी सीतापुर से मंगाई गई हैं।",
+    "Prediction": "REFUTED",
+    "Justification": "मेरी पूर्वानुमानित श्रेणी \"निरस्त\" (REFUTED) के लिए मैं निम्नलिखित तर्क देता हूं:\n\nपासेज 3 और 5 से पता चलता है कि लखनऊ में कोरोना वायरस की दूसरी लहर के कारण श्मशान घाट पर भारी दबाव है, जिससे अंतिम संस्कार के लिए लकड़ियों की कमी हो गई है। पासेज 4 में उल्लेख है कि तीन कब्रिस्तानों में हर दिन 80-100 शवों का दाह संस्कार होता है, जिससे यह पता चलता है कि सरकार ने लखनऊ के सबसे बड़े श्मशान घाट को खुला छोड़ दिया, ज"
+  },
+  {
+    "ID": "S2/T/HI/1107",
+    "Evidence": "अमिताभ बच्चन ने ट्विटर पर कांग्रेस के कई वरिष्ठ नेताओं को फॉलो करना शुरू किया है, जिनमें राहुल गांधी, पी चिदंबरम, कपिल सिब्बल, अहमद पटेल, अशोक गहलोत, अजय माकन, ज्योतिरादित्य सिंधिया, सचिन पायलट और सीपी जोशी शामिल हैं। इसके अलावा उन्होंने मनीष तिवारी, शकील अहमद, संजय निरूपम, रणदीप सुरजेवाला, प्रियंका चतुर्वेदी और संजय झा को भी ट्विटर पर फॉलो करना शुरू किया।",
+    "Prediction": "SUPPORTED",
+    "Justification": "अमिताभ बच्चन ने ट्विटर पर कई वरिष्ठ कांग्रेस नेताओं को फॉलो करना शुरू किया है, जिससे यह सुझाव मिलता है कि वह पार्टी के करीब आ रहे हैं। उनके द्वारा फॉलो किए गए लोगों की सूची में कई वरिष्ठ नेताओं के नाम शामिल हैं, जिनमें राहुल गांधी, पी चिदंबरम और अशोक गहलोत शामिल हैं। यह उनके द्वारा फॉलो करने वालों की सूची में एक बड़ी संख्या में नेताओं को शामिल करने से पता चलता है कि वह पार्टी के करीब आ रहे हैं।"
+  },
+  {
+    "ID": "S2/T/HI/1108",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nAccording to the passages, some villages that were adopted by central government ministers, including the Health Minister Dr. Harsh Vardhan, have struggled with inadequate healthcare services during the COVID-19 pandemic. In one village, Chousha, the PHC was established 37 years ago but is now on the verge of becoming a ruin due to lack of doctors. In another village, it is reported that there were no life-saving medicines available. This contrasts with the claim that these villages have been adopted by ministers and have new hospitals built, with adequate healthcare services.",
+    "Prediction": "SUPPORTED",
+    "Justification": "The passage presents evidence that contradicts the claim made in the title. It highlights the struggles faced by villages adopted by central government ministers during the COVID-19 pandemic, including inadequate healthcare services and lack of life-saving medicines. This suggests that the claim is not supported by the facts. The passage does not mention any new hospitals being built or adequate healthcare services being available in these villages. Therefore, the predicted label is NOT SUPPORTED, as the evidence presented does not support the claim made in the title."
+  },
+  {
+    "ID": "S2/T/HI/1142",
+    "Evidence": "सुप्रीम कोर्ट ने दिल्ली टैक्स बार और सेल्स टैक्स बार एसोसिएशन में महिला वकीलों के लिए कोई आरक्षण देने से इनकार नहीं किया। इसके बजाय, अदालत ने NGT दिल्ली बार एसोसिएशन में महिला आरक्षण बढ़ाया, और कहा कि NGT बार चुनावों में मतदान के लिए BCD नामांकन आवश्यक नहीं है। इसके अलावा, अदालत ने स्टेट बार काउंसिल में 30% महिला रिज़र्वेशन का आदेश दिया।",
+    "Prediction": "REFUTED",
+    "Justification": "सुप्रीम कोर्ट ने दिल्ली टैक्स बार और सेल्स टैक्स बार एसोसिएशन में महिला वकीलों के लिए कोई आरक्षण देने से इनकार नहीं किया, बल्कि इसके विपरीत, अदालत ने NGT दिल्ली बार एसोसिएशन में महिला आरक्षण बढ़ाया। इसके अलावा, अदालत ने स्टेट बार काउंसिल में 30% महिला रिज़र्वेशन का आदेश दिया। यह सब इस बात को दर्शाता है कि अदालत ने वास्तव में महिलाओं के लिए आरक्षण बढ़ाया, जिससे दावे को खारिज करने की आवश्यकता है।"
+  },
+  {
+    "ID": "S2/T/HI/1156",
+    "Evidence": "Here is the relevant information:\n\nRahul Gandhi said that PM Modi's Gujarat model is a \"lie\". This statement is mentioned in all four passages. In one passage, it is stated that Rahul Gandhi chaired the CWC meeting and made this comment about PM Modi's Gujarat model.",
+    "Prediction": "SUPPORTED",
+    "Justification": "The claim \"CWC की बैठक के बाद राहुल के निशाने पर PM मोदी, कहा- गुजरात मॉडल एक ‘झूठ’\" (After CWC meeting, Rahul targets PM Modi, says Gujarat model is a 'lie') is SUPPORTED. This is because the evidence provided shows that Rahul Gandhi indeed made this statement about PM Modi's Gujarat model during a CWC meeting. The passages mention Rahul Gandhi chairing the meeting and making this comment, which directly supports the claim. There is no contradictory information or alternative explanations in the provided evidence, making it clear that the claim is accurate based on the given information."
+  },
+  {
+    "ID": "S2/T/HI/1166",
+    "Evidence": "The relevant information to the claim is from the second passage:\n\nसपा सांसद और Doctor के बीच Hospital में ही छिड़ गई बहस, बात तूतू-मैंमै पर आई.\n\nThis passage mentions a conversation between an SP leader and a doctor in a hospital, but it does not provide any information about the prime minister making false statements.",
+    "Prediction": "REFUTED",
+    "Justification": "The claim is that the Prime Minister made false statements at a COVID hospital, but the provided evidence does not support this claim. The passage mentions a conversation between an SP leader and a doctor in a hospital, which does not relate to the Prime Minister's statements. Therefore, there is no evidence to substantiate the claim, making it incorrect or refuted. The label \"REFUTED\" is appropriate as it indicates that the claim cannot be verified based on the provided information."
+  },
+  {
+    "ID": "S2/T/HI/1176",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nBaba Ramdev was served a Rs 1000 cr defamation notice by IMA for his alleged derogatory comments about allopathy doctors. In response, Ramdev said that it's those who are asking for an apology who should be concerned about their reputation, not him. He added that he has done nothing wrong and doesn't need to apologize. When asked if he thinks the defamation notice was justified, Ramdev replied that it's IMA who should have filed a defamation case against him, not the other way around. This suggests that Ramdev believes IMA is at fault for bringing up the issue of defamation.",
+    "Prediction": "SUPPORTED",
+    "Justification": "The claim \"रामदेव ने कहा कि मानहानि का दावा आईएमए को करना चाहिए था, न कि मुझे।\" (Ramdev said that it's IMA who should have filed a defamation case against him, not the other way around) is SUPPORTED. The evidence shows that Ramdev indeed made this statement in response to being served a Rs 1000 cr defamation notice by IMA for his alleged derogatory comments about allopathy doctors. He expressed his belief that IMA was at fault for bringing up the issue of defamation, suggesting that he thinks it's their responsibility to file a case against him if they feel defamed. This aligns with the claim made in the statement."
+  },
+  {
+    "ID": "S2/T/HI/1188",
+    "Evidence": "अमित शाह ने केरल की एलडीएफ सरकार पर हमला बोला। उन्होंने कहा, \"भ्रष्ट है एलडीएफ सरकार, केरल में खूब हो रहे घोटाले।\" इसके अलावा, उन्होंने राजनीतिक हिंसा के लिए पूछा, \"राजनीतिक हिंसा के लिये क्या मुख्यमंत्री लेंगे नैतिक जिम्मेदारी।\"",
+    "Prediction": "REFUTED",
+    "Justification": "अमित शाह ने एलडीएफ सरकार पर हमला बोला, लेकिन उन्होंने विजयन को सीधे तौर पर हमला नहीं किया। उनकी टिप्पणियाँ सरकार और मुख्यमंत्री दोनों के खिलाफ थीं। यह बताता है कि अमित शाह ने विजयन पर हमला नहीं बोला, बल्कि उन्होंने एलडीएफ सरकार को सामूहिक रूप से घेरा। इसलिए, इस दावे की पुष्टि करने के लिए यह सबूत पर्याप्त नहीं है और इसका मूल्यांकन \"प्रतिष्ठित\" (REFUTED) किया जा सकता है।"
+  },
+  {
+    "ID": "S2/T/HI/1190",
+    "Evidence": "पासेज 3 और पासेज 4 से संबंधित जानकारी को संक्षेप में यहाँ दिया गया है:\n\nगुजरात में विधानसभा चुनाव से पहले AAP को झटका, निकाय चुनावों में एक भी नगर निगम नहीं जीत पाई।\nकर्नाटक के पूर्व CM सिद्धारमैया ने कहा कि वह 2028 का विधानसभा चुनाव नहीं लड़ेंगे, लेकिन सक्रिय राजनीति में बने रहेंगे।",
+    "Prediction": "SUPPORTED",
+    "Justification": "मुझे लगता है कि AAP को झटका लगा है, लेकिन यह पार्टी को चुनाव लड़ने से पीछे नहीं हटाने वाला है। गुजरात में निकाय चुनावों में एक भी नगर निगम जीतने में असफल रही, लेकिन यह कर्नाटक में चुनाव लड़ने की योजना से पीछे नहीं हट गई। इसके बजाय, पार्टी अपने लक्ष्यों और रणनीति पर ध्यान केंद्रित करने के लिए तैयार है।"
+  },
+  {
+    "ID": "S2/T/HI/1209",
+    "Evidence": "पासेज 1 से पता चलता है कि प्रदर्शनकारियों ने स्वास्थ्य मंत्री धर्मेंद्र प्रधान के इस्तीफे की मांग की, लेकिन यहाँ स्टेडियम की जगह अस्पताल बनाने की मांग का उल्लेख नहीं है।\n\nपासेज 2 और 3 से पता चलता है कि CJP ने शिक्षा मंत्री धर्मेंद्र प्रधान के इस्तीफे की मांग की, जो उनकी सबसे बड़ी शर्त थी।\n\nपासेज 4 से पता चलता है कि सोनम वांगचुक ने भी शिक्षा मंत्री धर्मेंद्र प्रधान के इस्तीफे की मांग की, और उन्होंने अपना आमरण अनशन खत्म करने की शर्त रखी।\n\nपासेज 5 से पता चलता है कि जंतर-मंतर",
+    "Prediction": "SUPPORTED",
+    "Justification": "स्टेडियम की जगह अस्पताल बनाने की मांग ट्विटर पर नहीं उठी; लोग सिर्फ स्वास्थ्य मंत्री के इस्तीफे की मांग कर रहे हैं। प्रदर्शनकारियों ने स्वास्थ्य मंत्री धर्मेंद्र प्रधान के इस्तीफे की मांग की, जो उनकी सबसे बड़ी शर्त थी। शिक्षा मंत्री धर्मेंद्र प्रधान के इस्तीफे की मांग भी की गई, जो सोनम वांगचुक और CJP द्वारा भी उठाई गई। यह सब से पता चलता है कि लोग सिर्फ स्वास्थ्य मंत्री के इस्तीफे की मांग कर रहे हैं, न कि स्टेडियम की जगह अस्पताल"
+  },
+  {
+    "ID": "S2/T/HI/1215",
+    "Evidence": "पासेज 1 और पासेज 3 में रजनीकांत को बद्रीनाथ-केदारनाथ की तीर्थ यात्रा पर जाने का उल्लेख है, लेकिन वैष्णो देवी मंदिर के दर्शन करने का कोई उल्लेख नहीं है। पासेज 2 में अक्षय कुमार को वैष्णो देवी धाम में दर्शन कर पूजा-अर्चना करने और आशीर्वाद लेने का उल्लेख है, लेकिन रजनीकांत का कोई उल्लेख नहीं है।",
+    "Prediction": "REFUTED",
+    "Justification": "मेरी पूर्वानुमानित श्रेणी \"निरस्त\" है, और यहाँ क्यों है:\n\nपासेज 1 और पासेज 3 में रजनीकांत को बद्रीनाथ-केदारनाथ की तीर्थ यात्रा पर जाने का उल्लेख है, लेकिन वैष्णो देवी मंदिर के दर्शन करने का कोई उल्लेख नहीं है। पासेज 2 में अक्षय कुमार को वैष्णो देवी धाम में दर्शन कर पूजा-अर्चना करने और आशीर्वाद लेने का उल्लेख है, लेकिन रजनीकांत का कोई उल्लेख नहीं है। यह स्पष्ट रूप से दर्शाता है कि दक्षिण भारत के सुपर स्टार रजनीकांत ने"
+  },
+  {
+    "ID": "S2/T/HI/1226",
+    "Evidence": "पासेज 2 और पासेज 3 में कोई जानकारी नहीं है जो यूपीः दारू के ठेकों पर लगे पोस्टर, बिना वैक्सिनेशन कराए भी मिलेगी शराब के दावे से संबंधित हो। लेकिन पासेज 1 और पासेज 2 में यह जानकारी है:\n\nउत्तरप्रदेश में टीकाकरण अभियान के प्रति लोगों को जागरूक करने के लिए शराब के ठेकों पर भी पोस्टर लगाए जा रहे हैं। इन पोस्टरों में लिखा गया है कि वैक्सीनेशन करवाने वाले को ही शराब मिलेगा।",
+    "Prediction": "SUPPORTED",
+    "Justification": "मुझे लगता है कि लेबल \"सUPPORTED\" सही है। पासेज 1 और पासेज 2 में जानकारी दी गई है कि उत्तरप्रदेश में शराब के ठेकों पर वैक्सीनेशन अभियान को बढ़ावा देने के लिए पोस्टर लगाए गए हैं। इन पोस्टरों में यह स्पष्ट रूप से कहा गया है कि वैक्सीनेशन करवाने वाले लोगों को ही शराब मिलेगी। यह जानकारी दावे को समर्थन देती है कि यूपीः दारू के ठेकों पर लगे पोस्टर, बिना वैक्सिनेशन कराए भी मिलेगी शराब।"
+  },
+  {
+    "ID": "S2/T/HI/1233",
+    "Evidence": "जस्टिन टड्रो से आज मिलेंगे मोदी, पीएम ने Tweet कर कहा-मिलने के लिए उत्सुक हूं। उन्होंने गुरुवार शाम ट्वीट करते हुए कहा, \"मैं प्रधानमंत्री जस्टिन टड्रो से मुलाकात करने और सभी क्षेत्रों में भारत-कनाडा के संबंधों को मजबूती प्रदान करने के लिए उत्सुक हूं।\" उन्होंने कहा, \"मैं दोनों देशों के संबंधों के प्रति उनकी प्रतिबद्धता की प्रशंसा करता हूं।\"",
+    "Prediction": "SUPPORTED",
+    "Justification": "जस्टिन टड्रो से मिलने के लिए प्रधानमंत्री नरेंद्र मोदी का इरादा है, जिसे उन्होंने अपने ट्वीट में बताया। उन्होंने कहा है कि वे दोनों देशों के संबंधों को मजबूत करने और सभी क्षेत्रों में सहयोग बढ़ाने के लिए उत्सुक हैं। यह ट्वीट उनके इरादे को दर्शाता है और इसीलिए इस परिस्थिति को SUPPORTED कहा जा सकता है।"
+  },
+  {
+    "ID": "S2/T/HI/1240",
+    "Evidence": "यहाँ सुप्रीम कोर्ट के निर्णयों का संक्षिप्त विवरण दिया गया है जो आवेदन दाखिल करने में देरी की अवधि सीमित होने पर उसे माफ करने के बारे में है:\n\nसुप्रीम कोर्ट ने कहा कि यदि आवेदन दाखिल करने में देरी को पर्याप्त रूप से स्पष्ट किए जाने पर, तो उसे माफ किया जाना चाहिए। इसके लिए देरी की अवधि की परवाह नहीं की जानी है, बल्कि देरी के कारण की जांच करनी होगी। यदि देरी का कारण \"पर्याप्त कारण\" के दायरे में आता है, तो उसे माफ किया जाना चाहिए।",
+    "Prediction": "SUPPORTED",
+    "Justification": "सुप्रीम कोर्ट ने आवेदन दाखिल करने में देरी को माफ करने के लिए एक स्पष्ट मार्गदर्शन प्रदान किया है। अदालत ने कहा है कि यदि देरी का कारण पर्याप्त कारणों से जुड़ा हुआ है, तो उसे माफ किया जाना चाहिए। यह निर्णय आवेदन दाखिल करने में देरी की अवधि को सीमित करने के बजाय, देरी के कारण की जांच पर ध्यान केंद्रित करता है। इससे यह स्पष्ट होता है कि अदालत ने आवेदन दाखिल करने में देरी को माफ करने के लिए एक तर्कसंगत और पारदर्शी मानक तैयार किया है, जिसस"
+  },
+  {
+    "ID": "S2/T/HI/1246",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nA central minister and BJP city president responded to questions about the shortage of Remdesivir, a COVID-19 treatment drug. The minister said that the situation with Remdesivir is under control. This response suggests that there was indeed a question raised about the availability of Remdesivir, which prompted the minister's statement.",
+    "Prediction": "SUPPORTED",
+    "Justification": "The claim \"MP: 'हाल नियंत्रण में है', रेमडेसिविर की कमी पर हुआ प्रश्न तो जवाब दिया मंत्री और BJP नगर अध्यक्ष ने\" (Translation: MP: \"The situation is under control\", Minister and BJP city president responded to the question about Remdesivir shortage) is SUPPORTED by the evidence. The minister's statement that the situation with Remdesivir is under control directly addresses a question raised about its availability, indicating that there was indeed a concern or query about the shortage of Remdesivir. This response suggests that the claim is accurate and based on real events."
+  },
+  {
+    "ID": "S2/T/HI/1277",
+    "Evidence": "पासेज 1: नवनीत कौर राणा ने अपना जाति प्रमाणपत्र रद्द करने के हाईकोर्ट के फैसले को सुप्रीम कोर्ट में चुनौती दी. \n\nपासेज 2: SC ने HC के फैसले को स्थगित कर दिया जिसमें नवनीत कौर राणा के जाति प्रमाण पत्र को रद्द किया गया था। \n\nपासेज 3: शिवसेना नेता आनंदराव अडसुल ने मुंबई डिप्टी कलेक्टर से जारी किए गए नवनीत राणा के जाति प्रमाण पत्र के खिलाफ मुंबई जिला जाति प्रमाणपत्र जांच समिति में शिकायत दर्ज की. उन्होंने कहा कि अगर लोकसभा चुनाव से पहले उन्हें दिया गया आश्वासन अगले 10-15",
+    "Prediction": "REFUTED",
+    "Justification": "सुप्रीम कोर्ट ने नवनीत कौर राणा के जाति प्रमाण पत्र मामले में तुरंत फैसला सुनाने का दावा नहीं किया है। इसके बजाय, यह बताया गया है कि SC ने HC के फैसले को स्थगित कर दिया, जिसमें नवनीत कौर राणा के जाति प्रमाण पत्र को रद्द किया गया था। इसके अलावा, शिवसेना नेता आनंदराव अडसुल ने मुंबई डिप्टी कलेक्टर से जारी किए गए नवनीत राणा के जाति प्रमाण पत्र के खिलाफ शिकायत दर्ज की, जिससे यह स्पष्ट होता है कि मामला अभी भी अदालतों में चल रहा है।"
   }
 ]

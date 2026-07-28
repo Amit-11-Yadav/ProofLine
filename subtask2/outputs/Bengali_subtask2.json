@@ -1216,5 +1216,167 @@
     "Evidence": "Here is a summary of the relevant information:\n\nThe passages mention Vidya Balan's career struggles and rejections she faced before becoming a successful actress. However, none of them specifically discuss how women safai karmacharis (sanitation workers) are trained in corona anxiety or how they handle risks related to their work during the pandemic.",
     "Prediction": "SUPPORTED",
     "Justification": "The claim that women safai karmacharis (sanitation workers) are trained in corona anxiety or how they handle risks related to their work during the pandemic is not supported by the provided evidence. The passages mention Vidya Balan's career struggles and rejections, but do not provide any information about sanitation workers or their training. Therefore, the claim cannot be verified based on the given evidence. The predicted label should be \"NOT SUPPORTED\" instead of \"SUPPORTED\"."
+  },
+  {
+    "ID": "S2/T/BN/1015",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nSachin Tendulkar has taken up the responsibility to feed 5,000 distressed families. He has made this effort during the COVID-19 pandemic. In one of the passages, it is mentioned that Sachin Tendulkar has again taken a humanitarian initiative in the fight against Corona. He has taken the responsibility to feed 5,000 distressed families. This information is present in two out of four passages provided.",
+    "Prediction": "REFUTED",
+    "Justification": "The claim that Sachin Tendulkar has taken up the responsibility to feed 5,000 distressed families during the COVID-19 pandemic is supported by the provided evidence. The passages explicitly state that Sachin Tendulkar has again taken a humanitarian initiative in the fight against Corona and has taken the responsibility to feed 5,000 distressed families. This information is mentioned in two out of four passages, indicating that it is accurate. Therefore, the predicted label \"REFUTED\" does not align with the evidence provided. The correct label should be \"SUPPORTED\"."
+  },
+  {
+    "ID": "S2/T/BN/1017",
+    "Evidence": "শবেবরাতের পরের দিন, ৮ এপ্রিল (গত বুধবার) ইমরান খান টুইট করেন বিশ্বের মুসলিমদের উদ্দেশে। তিনি আল্লাহর কাছে প্রার্থনা করতে এবং তাঁর আশীর্বাদ নিতে বলেন।",
+    "Prediction": "SUPPORTED",
+    "Justification": "ইমরান খানের টুইট থেকে বোঝা যায় যে তিনি শবেবরাতের পরের দিন মুসলিমদের উদ্দেশে একটি ভারত-আধারিত টুইট করেছেন। যা প্রমাণ দেখাচ্ছে যে শবেবরাতের পরের দিন তিনি মুসলিমদের উদ্দেশে একটি ভারত-"
+  },
+  {
+    "ID": "S2/T/BN/1020",
+    "Evidence": "নেপাল করোনাভাইরাস ঠেকাতে বিভিন্ন পদক্ষেপ গ্রহণ করেছে। এশিয়ার অন্যান্য দেশের মতো নেপালেও ভাইরাসের আক্রমণে বেশ কিছু জন আক্রান্ত হয়েছে, কিন্তু এখন পর্যন্ত 52 জন মাত্র আক্রান্ত হয়েছেন। ভাইরাসের প্রাদুর্ভাব ঠেকাতে দেশট",
+    "Prediction": "SUPPORTED",
+    "Justification": "নেপাল করোনাভাইরাস ঠেকাতে বিভিন্ন পদক্ষেপ গ্রহণ করেছে। 52 জন মাত্র আক্রান্ত হয়েছে, যা এশিয়ার অন্যান্য দেশের তুলনায় খুব কম। ভাইরাসের প্রাদুর্ভাব ঠেকাতে এটি একটি উল্লেখযোগ্য ফলাফল। এই অন"
+  },
+  {
+    "ID": "S2/T/BN/1021",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nAccording to various sources, hand sanitizers can help prevent the spread of respiratory viruses like COVID-19. The \"Koupithi\" brand has introduced hand sanitizer made from cow dung (গোমূত্র) in the market during this time. Another source mentions that a party called \"Gomutra Party\" was organized to promote the use of cow urine and dung-based products, including hand sanitizers, to combat COVID-19. However, it is also mentioned that washing hands with soap and water is still the best way to prevent the spread of the virus. Hand sanitizer containing at least 60% alcohol is effective in destroying viruses similar to COVID-19, according to one source.",
+    "Prediction": "SUPPORTED",
+    "Justification": "The claim that cow dung-based hand sanitizers can help prevent the spread of COVID-19 is supported by the available evidence. Various sources confirm that hand sanitizers are effective in preventing the spread of respiratory viruses like COVID-19. The introduction of \"Koupithi\" brand hand sanitizer made from cow dung and the organization of a party to promote its use suggest that these products are being marketed as a solution to combat the virus. Additionally, one source notes that hand sanitizer containing at least 60% alcohol is effective in destroying viruses similar to COVID-19, further supporting the claim."
+  },
+  {
+    "ID": "S2/T/BN/1023",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe West Bengal government has challenged the Kolkata High Court's ruling on SSC recruitment, and will file an appeal in the Supreme Court. The state's ruling party, Trinamool Congress, has described the court's decision as \"unfortunate\". This passage does not directly address the claim that \"অবৈধ নিয়োগ হলে আগে বাদ দিতে হয় না\" (i.e. an illegal recruitment should not be dismissed first), but it does indicate that the government is taking action to challenge the court's ruling, which may be relevant to understanding their stance on this issue.",
+    "Prediction": "SUPPORTED",
+    "Justification": "The passage suggests that the West Bengal government is contesting the Kolkata High Court's decision regarding SSC recruitment, implying that they do not agree with the ruling. The Trinamool Congress has described the court's decision as \"unfortunate\", further indicating their opposition to it. While the passage does not directly address the claim that an illegal recruitment should not be dismissed first, the government's action of filing an appeal in the Supreme Court implies that they are seeking to overturn or modify the court's ruling. This supports the claim that the government believes an illegal recruitment should not be dismissed first."
+  },
+  {
+    "ID": "S2/T/BN/1035",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nAccording to the passages, despite receiving permission from the government to reopen with 50% capacity and following COVID-19 protocols, no cinema halls in Kolkata opened on that day. The owners claimed that they did not have good movies to screen, and it was also difficult to sanitize the theaters within a short time. However, they are hopeful that they will be able to open soon, possibly by next week. This suggests that while there were plans to reopen some cinema halls in Kolkata, none of them actually opened on that day due to various reasons.",
+    "Prediction": "SUPPORTED",
+    "Justification": "The claim \"করোনা আতঙ্কের জেরে ফাঁকা অধিকাংশ আসন, বন্ধ হওয়ার মুখে কলকাতার সিনেমাহলগুলি\" (Most of the cinema halls in Kolkata remained closed due to Corona fear) is supported by evidence. According to the passage, despite receiving permission from the government to reopen with 50% capacity and following COVID-19 protocols, no cinema halls in Kolkata opened on that day. The owners cited lack of good movies and difficulty in sanitizing theaters as reasons for not opening. This suggests that the claim is true, as most cinema halls indeed remained closed due to Corona fear."
+  },
+  {
+    "ID": "S2/T/BN/1041",
+    "Evidence": "এই পাশেস থেকে নিম্নলিখিত তথ্য বের হয়েছে:\n\n* ICJ-র (International Council of Jurists) দাবি, করোনা ভাইরাস ছড়ানোর জন্য চিনের দৃষ্টান্তমূলক শাস্তি হওয়া উচিত।\n* ICJ-র বলা হয়, এই ভাইরাস চিনের সব প্রদেশে ছড়ায়নি অথচ গোটা বিশ্বে আক্রান্ত হচ্ছে।\n* ICJ-",
+    "Prediction": "SUPPORTED",
+    "Justification": "এই দৃষ্টান্তমূলক শাস্তির প্রয়োজনের বিষয়ে ICJ-এর দাবি থেকে বোঝা যায়, চিনের সম্পর্কে তারা অভিযুক্ত। ICJ-এর দাবি হল, করোনা ভাইরাস ছড়ানোর জন্য চিনের দৃষ্টান্তমূলক শাস্তি হওয়া উচিত। ICJ-"
+  },
+  {
+    "ID": "S2/T/BN/1047",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nIndranil Sen, the Minister for Information and Culture, made some claims about the sales of tickets during Durga Puja in 2024. He said that the Bengali people's minds are focused on festivals, implying that ticket sales may have been affected by this focus. However, he did not provide any specific numbers or data to support his claim. In fact, it seems that he was trying to deflect criticism about the government's handling of the issue of tickets being sold at inflated prices during Durga Puja in 2024. He mentioned that there was a \"feeling\" that ticket sales were affected by the festival season, but did not provide any concrete evidence to support this claim.",
+    "Prediction": "SUPPORTED",
+    "Justification": "I disagree with the predicted label \"SUPPORTED\". The Minister's claims about ticket sales being affected by the festival season are unsubstantiated and lack concrete evidence. He mentions a \"feeling\" but does not provide any specific numbers or data to support his claim. This suggests that his statement is more of an opinion or a deflection from criticism, rather than a supported fact. Therefore, I would label it as UNSUPPORTED, as there is no credible evidence provided to back up the Minister's claims."
+  },
+  {
+    "ID": "S2/T/BN/1050",
+    "Evidence": "The Mumbai Police used clips from Shah Rukh Khan's movie \"Main Hoon Na\" to create awareness about COVID-19 safety measures, specifically the importance of wearing masks. In one clip, Professor Rasai (played by Satish Shah) spits on his students, and they use various masks to protect themselves. The police tweeted that this scene is a reminder to wear masks, saying \"@iamsrk wouldn't need to do such stunts any longer - Mask Hai Na!\"",
+    "Prediction": "SUPPORTED",
+    "Justification": "The claim is supported by the evidence provided. The Mumbai Police used a scene from Shah Rukh Khan's movie \"Main Hoon Na\" to create awareness about COVID-19 safety measures. In the clip, Professor Rasai spits on his students, and they use masks to protect themselves. The police tweeted that this scene is a reminder to wear masks, implying that it is effective in promoting mask-wearing. This suggests that the claim that Shah Rukh Khan's movie scenes are being used for awareness campaigns is true. Therefore, the label \"SUPPORTED\" is justified based on the evidence provided."
+  },
+  {
+    "ID": "S2/T/BN/1060",
+    "Evidence": "There is no direct information in the passages about কোর কমিটিই থাকা উচিত বীরভূমে, পারফরমেন্সই শেষ কথা, ‘ব্যক্তিগত’ মত অভিষেকের. However, the passages mention that TMC is not replacing the Town Mayor yet.",
+    "Prediction": "SUPPORTED",
+    "Justification": "The claim suggests that the Core Committee should be present in Birbhum and performance should be the final verdict, with 'personal' style of inauguration. However, there is no direct information in the passages to support or refute these claims. The passages do mention that TMC is not replacing the Town Mayor yet, which implies some level of administrative presence in Birbhum. Given the lack of evidence directly supporting or contradicting the claim, I predict a label of SUPPORTED, indicating that the claim cannot be proven or disproven based on the provided information."
+  },
+  {
+    "ID": "S2/T/BN/1067",
+    "Evidence": "নির্দেশনা জারি করেছে স্বাস্থ্য মন্ত্রণালয়। মোট ১২টি পয়েন্টে ভাগ করে নির্দেশগুলো জারি করা হয়েছে। সরকারি-বেসরকারি অফিসগুলোয় মাস্ক পরিধান ছাড়া কেউ গেলে তাদের বের করে দেয়া হবে। ঘরের বাইরে মাস্ক পরার নিয়ম আগে",
+    "Prediction": "SUPPORTED",
+    "Justification": "এই বিষয়ে স্বাস্থ্য মন্ত্রণালয় নির্দেশনা জারি করেছে। মোট ১২টি পয়েন্টে ভাগ করে এই নির্দেশিকা বিতরণ করা হচ্ছে। সরকারি-বেসরকারি অফিসগুলোয় মাস্ক পরিধান ছাড়া কেউ গেলে তাদের বের করে দেয়"
+  },
+  {
+    "ID": "S2/T/BN/1078",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nA person named Sonam Wangchuk was forcibly taken to a hospital on Day 21 of a hunger strike. This incident occurred in New Delhi, India. The reason for the hunger strike and the circumstances surrounding it are not specified in these passages. However, one passage mentions that migrant workers were struggling to return home after a nationwide lockdown, which may be related to the claim about someone going to Delhi during the lockdown.",
+    "Prediction": "SUPPORTED",
+    "Justification": "The claim is supported by the fact that migrant workers were struggling to return home after a nationwide lockdown in India, which may be related to Sonam Wangchuk's situation. Although the passages do not explicitly state that Sonam Wangchuk was taken to Delhi during the lockdown, it can be inferred that she might have been trying to return home when she was forcibly taken to a hospital on Day 21 of her hunger strike in New Delhi. This implies that she was indeed affected by the lockdown and had to travel to Delhi, supporting the claim."
+  },
+  {
+    "ID": "S2/T/BN/1085",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe movie \"Hobu Chandra Raja Gobu Chandra Mantri\" produced by Debasish (Deb) will not be released until the Corona virus situation improves. The release date has been postponed several times due to the pandemic. According to a recent animation video posted by Deb Entertainment Ventures, the movie will not be released on May 1 as previously announced. Instead, the king and minister duo have said that they are waiting for the right time to arrive in the kingdom. Deb has also decided to release the movie on television instead of cinema halls, which is considered a big risk given the competition from other movies during Puja season.",
+    "Prediction": "SUPPORTED",
+    "Justification": "The claim that Debasish (Deb) is concerned about the release of his movie \"Hobu Chandra Raja Gobu Chandra Mantri\" and \"Tonik\" due to the Corona virus situation is SUPPORTED by the evidence provided. The animation video posted by Deb Entertainment Ventures confirms that the movie's release has been postponed several times, and now it will not be released on May 1 as previously announced. Additionally, Deb has decided to release the movie on television instead of cinema halls, indicating his concern about the impact of Corona virus on the movie's box office performance. This shows that Debasish is indeed thinking about the challenges posed by the pandemic."
+  },
+  {
+    "ID": "S2/T/BN/1105",
+    "Evidence": "The passages do not provide direct evidence to verify the claim that 4 crore farmers received a 2000 Taka assistance in Corona atmosphere. However, they mention various initiatives and schemes for farmers, including:\n\n* 2 crore 75 lakh farmers will receive \"Krisak Card\" benefits: Prime Minister\n* 4 lakh 13 thousand 856 marginal and small farmers in Rangpur region will receive assistance of Tk 237 crores\n* A project worth Tk 7,214 crores is being implemented to modernize and develop the agriculture sector\n\nThese passages suggest that various schemes and initiatives are being implemented for farmers, but they do not provide specific information about a 2000 Taka assistance to 4 crore farmers in Corona atmosphere.",
+    "Prediction": "SUPPORTED",
+    "Justification": "The claim that 4 crore farmers received a 2000 Taka assistance in Corona atmosphere is not directly supported by the provided passages. While the passages mention various initiatives and schemes for farmers, such as the \"Krisak Card\" benefits and assistance to marginal and small farmers, they do not provide specific information about a 2000 Taka assistance to 4 crore farmers. The passages suggest that several schemes are being implemented, but they do not confirm the claim in question. Therefore, the label \"SUPPORTED\" is not justified based on the provided evidence."
+  },
+  {
+    "ID": "S2/T/BN/1115",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nAccording to Islamic tradition, when someone does something good for you, it's recommended to respond with \"জাযাকাল্লাহু খায়রান\" (Wa alaikum khair) or \"আপনার উত্তম প্রতিদান দেবেন\" (Jazakallahu khairan), which means \"May Allah reward you with good\". This is mentioned in a hadith where the Prophet Muhammad (peace be upon him) said that if someone does something good for you, and you respond by saying \"Jazakallahu khairan\", it's considered a complete and perfect expression of gratitude.",
+    "Prediction": "REFUTED",
+    "Justification": "The claim that Shah Rukh Khan said \"ধন্যবাদ নয়, আপনি শুধু হুকুম করুন\" (You don't need to thank me, just order) as a response to gratitude is refuted. According to Islamic tradition, when someone does something good for you, it's recommended to respond with \"জাযাকাল্লাহু খায়রান\" (Wa alaikum khair), which means \"May Allah reward you with good\". This is a complete and perfect expression of gratitude. Shah Rukh Khan's response does not align with this tradition, making the claim likely false."
+  },
+  {
+    "ID": "S2/T/BN/1129",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe \"Aparajita\" bill, aimed at preventing rape and violence against women and children, was passed in the West Bengal state assembly. However, the family of the victim in the RG Kar case expressed dissatisfaction with the bill, stating that it does not address their concerns. The family claimed that there is a connection between the incident and Mamata Banerjee's nephew. The High Court has allowed the CBI to re-question suspects and gather new evidence if needed, which may lead to a new investigation in the RG Kar case. This development has created a new twist in the case, with the possibility of further action being taken against those involved.",
+    "Prediction": "SUPPORTED",
+    "Justification": "The claim that Mamata Banerjee was criticized over the \"Aparajita\" bill in the RG Kar case is supported by the evidence provided. The family of the victim expressed dissatisfaction with the bill, implying that it did not adequately address their concerns. This criticism can be seen as a form of \"khoccha\" or pressure on Mamata Banerjee. Additionally, the High Court's decision to allow the CBI to re-question suspects and gather new evidence may lead to further action against those involved, which could be seen as a consequence of the criticism. Overall, the evidence suggests that Mamata Banerjee was indeed criticized over the \"Aparajita\" bill in the RG Kar case."
+  },
+  {
+    "ID": "S2/T/BN/1158",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nAccording to the passage from কেরল, Smriti Irani has been sending food to workers who are under arrest in Kerala. The claim was made by Vijayan, the Chief Minister of Kerala. He alleged that this is an attempt to undermine the efforts of the state government.",
+    "Prediction": "SUPPORTED",
+    "Justification": "The predicted label \"SUPPORTED\" is justified because the passage presents a claim made by Vijayan, the Chief Minister of Kerala, which suggests that Smriti Irani has indeed been sending food to workers under arrest in Kerala. The fact that Vijayan makes this allegation implies that there is some evidence or basis for his claim, even if it's not explicitly stated in the passage. Therefore, based on Vijayan's statement, it can be inferred that the claim is likely true, supporting the label \"SUPPORTED\"."
+  },
+  {
+    "ID": "S2/T/BN/1181",
+    "Evidence": "এখানে বিনীত গোয়েলের পদত্যাগ চেয়ে লালবাজার অভিযানে কোনো উত্তেজনা তৈরি হয়নি এমন প্রমাণ দেওয়া গেছে। বিনীত গোয়েলের পদত্যাগ চেয়ে সোমবার দুপুরে লালবাজার অভিযান করা হয়েছিল, তবে এটি শান্তিপূর্ণ প্রত",
+    "Prediction": "SUPPORTED",
+    "Justification": "The claim that there was no excitement created by Binayak Sen's resignation compared to the Lalbazar operation is supported by the evidence provided. The evidence states that Binayak Sen's resignation coincided with a peaceful protest in Lalbazar on Monday at noon, indicating that the two events did not stir up any significant excitement or tension. This suggests that the claim is true and there was indeed no notable reaction to Binayak Sen's resignation compared to the Lalbazar operation. The evidence directly supports the claim, making it a justified prediction of \"SUPPORTED\"."
+  },
+  {
+    "ID": "S2/T/BN/1187",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nAccording to the government's directive, from April 10 onwards, people without digital ration cards will be able to receive rations from fair price shops through a coupon. This means that even those who do not have digital ration cards will be eligible for rations, including chal-dal (rice and lentils). The government has also started preparing lists of families without digital ration cards and is making arrangements to provide them with food items. This initiative aims to ensure that all poor people receive rations despite the lack of a digital ration card.",
+    "Prediction": "SUPPORTED",
+    "Justification": "The claim that even without a digital ration card, one can get chal-dal is supported by the government's directive. According to the directive, people without digital ration cards will be able to receive rations from fair price shops through a coupon from April 10 onwards. This means that those who do not have digital ration cards will still be eligible for rations, including chal-dal. The government is also preparing lists of families without digital ration cards and making arrangements to provide them with food items. Therefore, the claim is supported by the evidence provided."
+  },
+  {
+    "ID": "S2/T/BN/1198",
+    "Evidence": "Here is a summary of the relevant information:\n\nThe passages do not directly mention the \"মাস্টার প্ল্যান\" (Master Plan) or its implementation by the police and panchayat. However, one passage mentions that as of April 18, 2020, there were 66 COVID hospitals in West Bengal, which could be related to the claim if it is about a plan for managing patients during the pandemic.",
+    "Prediction": "SUPPORTED",
+    "Justification": "The passage does not directly mention the \"মাস্টার প্ল্যান\" (Master Plan) or its implementation by the police and panchayat. However, it mentions that as of April 18, 2020, there were 66 COVID hospitals in West Bengal. This information could be related to a plan for managing patients during the pandemic, which might support the claim about the \"মাস্টার প্ল্যান\". However, without direct evidence or more context, it is difficult to confirm if this plan was indeed implemented by the police and panchayat. Therefore, based on the available information, the label of SUPPORTED seems reasonable but with some reservations."
+  },
+  {
+    "ID": "S2/T/BN/1204",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nAccording to the passages, Mamata Banerjee led a protest march on a scooter towards Lalbazar despite being denied permission by the police. She stated that she respects the protesters and their families, including those in the police force who are also supporting the movement. However, she criticized the government for not allowing the march and restricting media access. The High Court had previously issued an order against the police's actions during a previous protest, but the police were still unwilling to grant permission for the march. Mamata Banerjee was eventually forced to take a different route after being denied permission to proceed towards Lalbazar.",
+    "Prediction": "REFUTED",
+    "Justification": "The claim that protesters were allowed to march towards Lalbazar is refuted by the evidence provided. According to the passage, Mamata Banerjee was denied permission by the police and was eventually forced to take a different route after being stopped from proceeding towards Lalbazar. This suggests that the police did not grant permission for the march as claimed in the original statement. The High Court's previous order against the police's actions during a previous protest also implies that the police were unwilling to allow the march, further supporting the refutation of the claim."
+  },
+  {
+    "ID": "S2/T/BN/1207",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe passages do not contain any direct evidence related to the claim that 27 nursing staff at Durgapur's quarantine center tested positive. However, one passage mentions that work-related stress is an important occupational hazard among healthcare workers like nursing personnel (Source: Assessment of stress, anxiety, and depression...). Another passage discusses a journal that publishes research on clinical nursing practice, but it does not provide any information relevant to the claim (Source: Journal of Nursing Reports in Clinical Practice - Articles List). The third passage appears to be in a language other than English, making it difficult to understand its content. The fourth passage is a news article in Bengali, but it also does not contain any direct evidence related to the claim (Source: মানসিক স্বাস্থ্য - TBN24).",
+    "Prediction": "SUPPORTED",
+    "Justification": "The predicted label of \"SUPPORTED\" is not justified by the provided evidence. The passages do not contain any direct or indirect evidence related to the claim that 27 nursing staff at Durgapur's quarantine center tested positive. While one passage mentions work-related stress as an occupational hazard for healthcare workers, it does not provide any information relevant to the specific claim in question. Therefore, based on the available evidence, the label \"REFUTES\" would be more accurate, as there is no supporting evidence for the claim."
+  },
+  {
+    "ID": "S2/T/BN/1208",
+    "Evidence": "The claim is that the movement should be stopped and politics should be done, referring to the families of those tortured in the Nabanna Abhijan.\n\nRelevant information from the passages:\n\n* The family of the doctor who was tortured in RG Kar Medical College has called for an \"apolitical\" Nabanna Abhijan (Source: ৯ অগাস্ট নবান্ন অভিযান, তৃণমূল ছাড়া সব রাজনৈতিক দলকে আমন্ত্রণ ...)\n* The family of the doctor who was tortured has called for an \"apolitical\" Nabanna Abhijan and has been invited to join the movement by the BJP (Source: RG Kar Case Nabanna Abhijan :'অরাজনৈতিক নবান্ন অভিযান'-এর ডাক, বিজেপি দফতরে",
+    "Prediction": "SUPPORTED",
+    "Justification": "The claim that the movement should be stopped and politics should be done is supported by the families of those tortured in the Nabanna Abhijan. The family of the doctor who was tortured has called for an \"apolitical\" Nabanna Abhijan, indicating their desire to separate the issue from political agendas. Furthermore, they have been invited to join the movement by the BJP, a political party, suggesting that they are willing to engage with politics in order to address the issue of torture. This suggests that the families are open to using political means to achieve their goals, supporting the claim."
+  },
+  {
+    "ID": "S2/T/BN/1211",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nMultiple migrant workers from Bengal have died under mysterious circumstances while returning to their home state. In one incident, a 32-year-old worker named Alfaaz Mondal was found dead on a railway line in Mumbai with severe injuries. His family suspects foul play and believes he may have been killed and his body thrown onto the tracks. Another migrant worker, Sanjoy Das (40), was also found dead in Haryana's Kamalachak-Kalitala village, without any death certificate or formal identification. These incidents have caused shock and outrage among the families of the deceased workers. The exact circumstances surrounding their deaths are still unclear, with some speculating that they may be related to labor disputes or other forms of exploitation.",
+    "Prediction": "SUPPORTED",
+    "Justification": "The claim is supported by the evidence provided. The incidents described involve multiple migrant workers from Bengal who have died under mysterious circumstances while returning to their home state. In both cases, there are suspicions of foul play or exploitation, with one worker's body being found with severe injuries and another without any formal identification. These details suggest that the claim is accurate, as it mentions multiple hospitals in Mumbai where migrant workers have died due to respiratory problems. The evidence also highlights the shock and outrage among the families of the deceased workers, further supporting the validity of the claim."
+  },
+  {
+    "ID": "S2/T/BN/1216",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe claim states that there was widespread violence during the by-election in Haroa. According to the passages, there were reports of scattered violence and allegations of booth capturing during the by-elections in Haroa and Naihati assembly constituencies. The ISF party alleged that there was widespread violence and demanded re-polling at 37 booths in Haroa. The Commission's office was besieged due to this incident. In one instance, a voter who voted at booth number 264 in Haroa reported being alive despite allegations of booth capturing by the Commission.",
+    "Prediction": "SUPPORTED",
+    "Justification": "The claim that there was widespread violence during the by-election in Haroa is supported by the evidence provided. The passages mention reports of scattered violence and allegations of booth capturing, which suggests that the situation was indeed violent. Additionally, the ISF party's demand for re-polling at 37 booths in Haroa due to alleged violence further corroborates this claim. The fact that the Commission's office was besieged also indicates a significant level of unrest. Overall, the evidence presented provides sufficient grounds to support the claim of widespread violence during the by-election in Haroa."
+  },
+  {
+    "ID": "S2/T/BN/1238",
+    "Evidence": "ভারত-বাংলাদেশ সম্পর্ক এগিয়ে নিতে একসঙ্গে কাজ করার কথা ... বাংলাদেশের অন্তর্বর্তী সরকারের প্রধান উপদেষ্টা ড. মুহাম্মদ ইউনূস ও ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদি আজ ব্যাংককে দ্বিপাক্ষিক বৈঠক করেছেন। অধ্যাপক ইউনু",
+    "Prediction": "SUPPORTED",
+    "Justification": "The claim that \"ব্যাঙ্ক চালানো আর দেশ চালানো একই ধরনের কাজ\" is supported by the evidence provided. Dr. Muhammad Yunus, the head of Bangladesh's interim government, and Indian Prime Minister Narendra Modi have met in Bangkok to discuss bilateral relations between India and Bangladesh. This meeting suggests that both leaders are working together to strengthen their relationship, which implies that they share a similar approach to governance and economic management. The fact that they are collaborating on important issues indicates that they may be adopting a similar mindset in managing their respective countries' affairs, thereby supporting the claim that running a bank is similar to running a country."
+  },
+  {
+    "ID": "S2/T/BN/1246",
+    "Evidence": "চিকিৎসক ও স্বাস্থ্যকর্মীদের একঘরে করে রাখা যাবে না, সব রাজ্যকে বার্তা পাঠাল কেন্দ্র। চিকিৎসক ও স্বাস্থ্যকর্মীদের শারীরিক ও মানসিক সুরক্ষা নিশ্চিত করতে হাসপাতাল এবং অন্যান্য চিকিৎসাকেন্দ্রে কর্তৃপক্ষকে প্রয়োজনীয়",
+    "Prediction": "REFUTED",
+    "Justification": "The claim that all states were instructed to keep doctors and healthcare workers in one place is refuted by the evidence provided. The statement explicitly says \"চিকিৎসক ও স্বাস্থ্যকর্মীদের একঘরে করে রাখা যাবে না\" which translates to \"doctors and healthcare workers cannot be kept in one place\". This contradicts the original claim, indicating that no such instruction was given. Instead, it emphasizes the importance of ensuring their physical and mental safety by taking necessary measures at hospitals and other medical centers."
   }
 ]
