@@ -57,7 +57,7 @@ claim ──▶ [search: fact-check sites, news outlets, Wikipedia]
         [classifier: SUPPORTS / REFUTES] + [LLM: justification]
 ```
 
-- **Retrieval:** Domain-restricted search queries (prioritizing Indian fact-checking sites and reputable news outlets) plus the Wikipedia API pull in raw candidate passages. Near-duplicate passages are filtered out using embedding similarity.
+- **Retrieval:** Search queries via [Serper.dev](https://serper.dev) (Google Search API), restricted to a per-language allow-list of trusted fact-checking and news domains (e.g. BOOM Live, Alt News, PIB Fact Check, The Hindu, Anandabazar Patrika, Aaj Tak — a different list per language), plus the language-appropriate Wikipedia API. Near-duplicate passages are filtered out using the same fine-tuned LaBSE embedding model from the closed-domain pipeline (cosine similarity, not a word-overlap heuristic).
 - **Summarization & justification:** **Llama 4 Scout** (via Groq's API) is prompted to *only* summarize and justify from the retrieved passages — it isn't allowed to introduce facts that aren't grounded in what was actually retrieved.
 - **Classification:** The same fine-tuned mDeBERTa classifier used in the closed-domain pipeline makes the final call.
 
@@ -73,7 +73,7 @@ This mode is what you'd use for real-world, ad hoc fact-checking, where there's 
 | Vector search | FAISS (`faiss-cpu`), inner-product / cosine similarity |
 | Veracity classifier | `mDeBERTa-v3-base-mnli-xnli`, fine-tuned on labeled train data |
 | Evidence summarization & justification (open-domain) | Llama 4 Scout via Groq's API |
-| Web/Wikipedia retrieval | Search API (Google Custom Search / Bing / Serper) + Wikipedia API |
+| Web/Wikipedia retrieval | Serper.dev (Google Search API), domain-allow-listed per language + Wikipedia API |
 | Core framework | Python, PyTorch, HuggingFace Transformers |
 
 Everything is built on **pretrained** models, fine-tuned on the task's training data — nothing is trained from scratch, which keeps the setup accessible on a single free-tier GPU (e.g. Google Colab).
@@ -107,13 +107,13 @@ pip install -r requirements.txt
 
 You'll also need:
 - A free **Groq API key** ([console.groq.com](https://console.groq.com)) — for open-domain summarization/justification
-- A **search API key** (Google Custom Search, Bing, or Serper) — for open-domain web retrieval
+- A free **Serper API key** ([serper.dev](https://serper.dev)) — for open-domain web search (swappable for Bing/Google CSE by editing `search_web()` in `subtask2/retrieval.py`, as long as it returns the same `{"url", "title", "snippet"}` shape)
 - A **HuggingFace token** — to download the mDeBERTa model
 
-Set these as environment variables:
+Set these as environment variables (Windows `cmd`: use `set NAME=value` instead of `export`):
 ```bash
 export GROQ_API_KEY=your_key
-export SEARCH_API_KEY=your_key
+export SERPER_API_KEY=your_key
 export HF_TOKEN=your_token
 ```
 
@@ -123,17 +123,44 @@ A GPU is only needed for the fine-tuning steps (a free Colab GPU is enough). Eve
 
 ```bash
 cd subtask1
-python build_faiss_index.py          # build the vector index over your evidence pool
 python finetune_retriever.py         # fine-tune LaBSE on your labeled claim/evidence pairs
 python finetune_classifier.py        # fine-tune the mDeBERTa veracity classifier
-python generate_subtask1_submission.py   # run the full pipeline on new claims
+
+python build_faiss_index.py \
+    --evidence_pool "path/to/your_evidence_pool.json" \
+    --output_prefix indices/test_finetuned \
+    --model finetuned_labse_retriever
+
+python generate_subtask1_submission.py \
+    --test_claims "path/to/your_claims.json" \
+    --index_prefix indices/test_finetuned \
+    --retriever_model finetuned_labse_retriever \
+    --classifier_model finetuned_mdeberta_classifier \
+    --output English_output.json
 ```
 
 ### Using the open-domain pipeline
 
+Run from the repo root (it needs `SERPER_API_KEY` and `GROQ_API_KEY` set):
+
 ```bash
-cd subtask2
-python generate_submission.py        # search → retrieve → summarize → classify → justify
+python -m subtask2.generate_submission \
+    --test_claims "path/to/your_claims.json" \
+    --language english \
+    --output subtask2/outputs/English_output.json
+```
+
+### Validating your output
+
+```bash
+python subtask1/validate_submission.py --subtask 1 \
+    --submission subtask1/English_output.json \
+    --test_claims "path/to/your_claims.json" \
+    --evidence_pool "path/to/your_evidence_pool.json"
+
+python subtask1/validate_submission.py --subtask 2 \
+    --submission subtask2/outputs/English_output.json \
+    --test_claims "path/to/your_claims.json"
 ```
 
 Each script is modular, so you can swap in your own evidence pool, your own claims, or your own fine-tuning data — the pipeline isn't hard-wired to the original shared task's dataset.
@@ -149,6 +176,8 @@ IndicClaimVer/
 ├── requirements.txt
 │
 ├── subtask1/                       # closed-domain: evidence-pool retrieval + classification
+│   ├── data_loader.py               # loads/normalizes all claim & evidence-pool files
+│   ├── validate_submission.py       # validates both Subtask 1 & 2 output files pre-submission
 │   ├── build_faiss_index.py
 │   ├── retriever.py
 │   ├── finetune_retriever.py
@@ -158,8 +187,10 @@ IndicClaimVer/
 │   └── generate_subtask1_submission.py
 │
 ├── subtask2/                       # open-domain: live web retrieval + verification
-│   ├── retrieval.py
-│   └── generate_submission.py
+│   ├── retrieval.py                 # Serper search + Wikipedia + LaBSE-based dedup
+│   ├── summarize.py                 # Groq/Llama 4 Scout evidence summary + justification
+│   ├── classify.py                  # reuses the Subtask 1 mDeBERTa classifier
+│   └── generate_submission.py       # orchestrates the full pipeline end-to-end
 │
 └── tests/
     └── test_subtask2_utils.py
