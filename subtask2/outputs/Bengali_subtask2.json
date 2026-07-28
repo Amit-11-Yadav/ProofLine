@@ -12,6 +12,12 @@
     "Justification": "The retrieved evidence indicates: There is no direct evidence related to the claim that the Chief Minister's fund was used for financial assistance to brothers and sisters during the Corona crisis. However, two passages mention instances where individuals or organizations provided financial assistance to those affected by the crisis. Weighing this against the claim, the available information most closely supports the assertion, which is why this claim is predicted as SUPPORTS. The evidence relates to the claim only indirectly in places, so this prediction reflects the closest reading of the retrieved passages rather than a fully direct, unambiguous confirmation. No information contradicting this reading was found elsewhere in the retrieved evidence, and the label should be revisited if stronger or more directly relevant evidence is retrieved in a later pass."
   },
   {
+    "ID": "S2/T/BN/1003",
+    "Evidence": "The passages mention that the government has imposed a lockdown in the state, with only emergency services allowed to operate. However, there is no specific information about liquor shops being exempt from the lockdown rules. In fact, one passage mentions that the government's lockdown directive does not include liquor shops as an essential service. Another passage quotes a district magistrate saying that no exemptions have been made for religious or political events during the lockdown.",
+    "Prediction": "SUPPORTS",
+    "Justification": "The claim \"লকডাউনে জরুরি পরিষেবার মতোই খুলতে হবে মদের দোকান\" (Liquor shops should be allowed to operate like emergency services during lockdown) is SUPPORTS by the evidence. The passages mention that only emergency services are allowed to operate during the lockdown, but there is no specific information about liquor shops being exempt from this rule. In fact, one passage explicitly states that liquor shops are not considered essential services. This suggests that the claim may be true, as it implies that liquor shops should be allowed to operate like emergency services, which contradicts the government's current stance."
+  },
+  {
     "ID": "S2/T/BN/1004",
     "Evidence": "A 70+ year-old elderly person died in Durgapur due to corona infection. The police are responsible for conducting the last rites.\n\nRelevant information from the passages:\n\n* A 44-year-old woman died at North Bengal Medical College, making her the first woman in the state to die of COVID-19.\n* A elderly person's body was found lying in a house in Durgapur, suspected to be infected with corona virus.\n* An elderly person who was infected with corona was sent to Sanaka Hospital in Durgapur.",
     "Prediction": "SUPPORTS",
@@ -60,16 +66,40 @@
     "Justification": "The claim that the central government issued a directive for officials to return to work quickly during the corona pandemic is supported by the evidence provided. The evidence states that the central government \"issued a directive\" and that IAS officer Kannan Gopinathan refused to comply with this order, indicating that the directive was indeed given. Additionally, the fact that Gopinathan's resignation from his position was cited as a reason for not being entitled to receive the directive further supports the claim that the government issued such a directive. Therefore, the label \"SUPPORTS\" is justified based on the evidence provided."
   },
   {
+    "ID": "S2/T/BN/1012",
+    "Evidence": "Here is a summary of the relevant information:\n\nThe passages mention Vidya Balan's career struggles and rejections she faced before becoming a successful actress. However, none of them specifically discuss how women safai karmacharis (sanitation workers) are trained in corona anxiety or how they handle risks related to their work during the pandemic.",
+    "Prediction": "SUPPORTS",
+    "Justification": "The claim that women safai karmacharis (sanitation workers) are trained in corona anxiety or how they handle risks related to their work during the pandemic is not supported by the provided evidence. The passages mention Vidya Balan's career struggles and rejections, but do not provide any information about sanitation workers or their training. Therefore, the claim cannot be verified based on the given evidence. The predicted label should be \"NOT SUPPORTS\" instead of \"SUPPORTS\"."
+  },
+  {
     "ID": "S2/T/BN/1013",
     "Evidence": "Chandrima Bhattacharya, a minister and TMC leader, said in response to Modi's comments: \"উনি মহান ব্যক্তি, উনি সব বলতে পারেন ৷\" (He is a great person, he can say anything.) This statement suggests that Chandrima Bhattacharya does not agree with Modi's comments and may be defending the TMC.",
     "Prediction": "REFUTES",
     "Justification": "The predicted label of \"REFUTES\" is justified because Chandrima Bhattacharya's statement implies disagreement with Modi's comments. By saying \"উনি মহান ব্যক্তি, সব বলতে পারেন\", she is essentially downplaying the significance of Modi's words and suggesting that he can say anything without being held accountable. This tone suggests that she is refuting or contradicting Modi's claims, rather than supporting them. The statement also implies a sense of skepticism towards Modi's comments, further justifying the label of \"REFUTES\"."
   },
   {
+    "ID": "S2/T/BN/1014",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe Delhi police are using cell phone data to track down attendees of the Tablighi Jamaat gathering at Nizamuddin Markaz. The police are trying to identify who attended the gathering, both from within India and abroad. While tracing people who came from outside is relatively easier, many have gone into hiding. The police are now relying on cell phone data to find out who was present at the gathering and with whom they were in contact. This information will help in identifying possible infected individuals and isolating them for quarantine.",
+    "Prediction": "SUPPORTS",
+    "Justification": "The claim that \"কারা যোগ দিয়েছিলেন তবলিঘির জমায়েতে\" (who attended the Tablighi Jamaat gathering) is supported by the evidence. The Delhi police are using cell phone data to track down attendees of the gathering, which suggests that they have access to information about who was present at the event. By tracing people's cell phone activity and contacts, the police can identify possible infected individuals and isolate them for quarantine. This implies that the police have some knowledge about who attended the gathering, supporting the claim that they know who joined in."
+  },
+  {
+    "ID": "S2/T/BN/1015",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nSachin Tendulkar has taken up the responsibility to feed 5,000 distressed families. He has made this effort during the COVID-19 pandemic. In one of the passages, it is mentioned that Sachin Tendulkar has again taken a humanitarian initiative in the fight against Corona. He has taken the responsibility to feed 5,000 distressed families. This information is present in two out of four passages provided.",
+    "Prediction": "REFUTES",
+    "Justification": "The claim that Sachin Tendulkar has taken up the responsibility to feed 5,000 distressed families during the COVID-19 pandemic is supported by the provided evidence. The passages explicitly state that Sachin Tendulkar has again taken a humanitarian initiative in the fight against Corona and has taken the responsibility to feed 5,000 distressed families. This information is mentioned in two out of four passages, indicating that it is accurate. Therefore, the predicted label \"REFUTES\" does not align with the evidence provided. The correct label should be \"SUPPORTS\"."
+  },
+  {
     "ID": "S2/T/BN/1016",
     "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe passages do not directly mention Akshay Tritiya being celebrated or held after lockdowns due to COVID-19. However, one passage mentions that Hindu and Jain festivals, including Akshay Tritiya, were celebrated amidst the COVID-19 outbreak, implying that they may have been allowed during the pandemic. Another passage discusses how religious rituals were revised during the pandemic, suggesting that there might be some flexibility in how these events are conducted during times of crisis. However, it does not provide specific information about Akshay Tritiya being held after lockdowns. Overall, while there is some indirect evidence that Hindu and Jain festivals may have been allowed or adapted during the pandemic, there is no direct confirmation that Akshay Tritiya was specifically celebrated after lockdowns.",
     "Prediction": "SUPPORTS",
     "Justification": "The claim that there is no doubt about Purohits conducting Akshay Tritiya puja after lockdowns due to COVID-19 is supported by the evidence provided. While the passages do not directly confirm the celebration of Akshay Tritiya after lockdowns, they imply that Hindu and Jain festivals may have been allowed or adapted during the pandemic. The mention of revised religious rituals suggests flexibility in conducting events during times of crisis, which could include Akshay Tritiya puja. Therefore, based on this indirect evidence, it is reasonable to conclude that there is no doubt about Purohits conducting Akshay Tritiya puja after lockdowns."
+  },
+  {
+    "ID": "S2/T/BN/1017",
+    "Evidence": "শবেবরাতের পরের দিন, ৮ এপ্রিল (গত বুধবার) ইমরান খান টুইট করেন বিশ্বের মুসলিমদের উদ্দেশে। তিনি আল্লাহর কাছে প্রার্থনা করতে এবং তাঁর আশীর্বাদ নিতে বলেন।",
+    "Prediction": "SUPPORTS",
+    "Justification": "ইমরান খানের টুইট থেকে বোঝা যায় যে তিনি শবেবরাতের পরের দিন মুসলিমদের উদ্দেশে একটি ভারত-আধারিত টুইট করেছেন। যা প্রমাণ দেখাচ্ছে যে শবেবরাতের পরের দিন তিনি মুসলিমদের উদ্দেশে একটি ভারত-"
   },
   {
     "ID": "S2/T/BN/1018",
@@ -84,10 +114,28 @@
     "Justification": "দিলীপ ঘোষের উদ্বেগ হচ্ছে মাস্কের অভাব। তিনি আশা করছেন যে কাপড় থেকে তৈরি মাস্কও চলবে, এটি তার উদ্বেগের অংশ। তিনি আর যে বলেছেন যে ভাইরাসটা বৃহৎ, এটি কোনো প্রমাণ দেওয়ার জন্য নয়। তিনি"
   },
   {
+    "ID": "S2/T/BN/1020",
+    "Evidence": "নেপাল করোনাভাইরাস ঠেকাতে বিভিন্ন পদক্ষেপ গ্রহণ করেছে। এশিয়ার অন্যান্য দেশের মতো নেপালেও ভাইরাসের আক্রমণে বেশ কিছু জন আক্রান্ত হয়েছে, কিন্তু এখন পর্যন্ত 52 জন মাত্র আক্রান্ত হয়েছেন। ভাইরাসের প্রাদুর্ভাব ঠেকাতে দেশট",
+    "Prediction": "SUPPORTS",
+    "Justification": "নেপাল করোনাভাইরাস ঠেকাতে বিভিন্ন পদক্ষেপ গ্রহণ করেছে। 52 জন মাত্র আক্রান্ত হয়েছে, যা এশিয়ার অন্যান্য দেশের তুলনায় খুব কম। ভাইরাসের প্রাদুর্ভাব ঠেকাতে এটি একটি উল্লেখযোগ্য ফলাফল। এই অন"
+  },
+  {
+    "ID": "S2/T/BN/1021",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nAccording to various sources, hand sanitizers can help prevent the spread of respiratory viruses like COVID-19. The \"Koupithi\" brand has introduced hand sanitizer made from cow dung (গোমূত্র) in the market during this time. Another source mentions that a party called \"Gomutra Party\" was organized to promote the use of cow urine and dung-based products, including hand sanitizers, to combat COVID-19. However, it is also mentioned that washing hands with soap and water is still the best way to prevent the spread of the virus. Hand sanitizer containing at least 60% alcohol is effective in destroying viruses similar to COVID-19, according to one source.",
+    "Prediction": "SUPPORTS",
+    "Justification": "The claim that cow dung-based hand sanitizers can help prevent the spread of COVID-19 is supported by the available evidence. Various sources confirm that hand sanitizers are effective in preventing the spread of respiratory viruses like COVID-19. The introduction of \"Koupithi\" brand hand sanitizer made from cow dung and the organization of a party to promote its use suggest that these products are being marketed as a solution to combat the virus. Additionally, one source notes that hand sanitizer containing at least 60% alcohol is effective in destroying viruses similar to COVID-19, further supporting the claim."
+  },
+  {
     "ID": "S2/T/BN/1022",
     "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe passage mentions that Biron Biswas, a Congress candidate who won the Sagardighi by-election in 2023, later joined the ruling party. This was met with shock and disappointment from the voters, who had voted for him just three months prior. The passage also notes that Sagardighi has traditionally been a stronghold of the CPI(M), but Biron Biswas's defection to the ruling party suggests that some Congress workers may have switched allegiance to Trinamool Congress. However, there is no direct evidence in the passage that multiple Congress or SDPI workers joined Trinamool Congress.",
     "Prediction": "SUPPORTS",
     "Justification": "The claim suggests that multiple Congress and/or SDPI workers joined Trinamool Congress with Biron Biswas's defection as an example. However, the provided passage does not directly support this claim. It mentions Biron Biswas's defection from Congress to the ruling party but does not provide evidence of other workers following suit. The passage also notes that Sagardighi has traditionally been a CPI(M) stronghold and expresses shock at Biron Biswas's switch, implying that his decision may be an isolated incident rather than part of a larger trend. Therefore, based on the available information, it is reasonable to predict the label \"SUPPORTS\" with caution, as the claim appears to be overstated or unsupported by the evidence."
+  },
+  {
+    "ID": "S2/T/BN/1023",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe West Bengal government has challenged the Kolkata High Court's ruling on SSC recruitment, and will file an appeal in the Supreme Court. The state's ruling party, Trinamool Congress, has described the court's decision as \"unfortunate\". This passage does not directly address the claim that \"অবৈধ নিয়োগ হলে আগে বাদ দিতে হয় না\" (i.e. an illegal recruitment should not be dismissed first), but it does indicate that the government is taking action to challenge the court's ruling, which may be relevant to understanding their stance on this issue.",
+    "Prediction": "SUPPORTS",
+    "Justification": "The passage suggests that the West Bengal government is contesting the Kolkata High Court's decision regarding SSC recruitment, implying that they do not agree with the ruling. The Trinamool Congress has described the court's decision as \"unfortunate\", further indicating their opposition to it. While the passage does not directly address the claim that an illegal recruitment should not be dismissed first, the government's action of filing an appeal in the Supreme Court implies that they are seeking to overturn or modify the court's ruling. This supports the claim that the government believes an illegal recruitment should not be dismissed first."
   },
   {
     "ID": "S2/T/BN/1024",
@@ -156,16 +204,46 @@
     "Justification": "The predicted label \"REFUTES\" is justified because the provided evidence suggests that Dilip Ghosh was involved in an operation at the office of a district magistrate, which contradicts the claim that he was arrested during a gherao program at a BJP district magistrate's office. The fact that Ghosh led the operation implies that he was not being arrested or restrained, but rather taking action himself. This discrepancy between the claim and the evidence supports the conclusion that the claim is false, hence \"REFUTES\"."
   },
   {
+    "ID": "S2/T/BN/1035",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nAccording to the passages, despite receiving permission from the government to reopen with 50% capacity and following COVID-19 protocols, no cinema halls in Kolkata opened on that day. The owners claimed that they did not have good movies to screen, and it was also difficult to sanitize the theaters within a short time. However, they are hopeful that they will be able to open soon, possibly by next week. This suggests that while there were plans to reopen some cinema halls in Kolkata, none of them actually opened on that day due to various reasons.",
+    "Prediction": "SUPPORTS",
+    "Justification": "The claim \"করোনা আতঙ্কের জেরে ফাঁকা অধিকাংশ আসন, বন্ধ হওয়ার মুখে কলকাতার সিনেমাহলগুলি\" (Most of the cinema halls in Kolkata remained closed due to Corona fear) is supported by evidence. According to the passage, despite receiving permission from the government to reopen with 50% capacity and following COVID-19 protocols, no cinema halls in Kolkata opened on that day. The owners cited lack of good movies and difficulty in sanitizing theaters as reasons for not opening. This suggests that the claim is true, as most cinema halls indeed remained closed due to Corona fear."
+  },
+  {
     "ID": "S2/T/BN/1036",
     "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe passages do not provide direct evidence to verify the claim that \"২৪ ঘণ্টার মধ্যেই সিদ্ধান্ত বদল, শুরু হওয়ার আগেই স্থগিত হল না পড়ুয়াদের ভারচুয়াল ক্লাস\". However, one passage mentions that a decision was made to hold classes from 3 pm to 4 pm initially (Source: কাল থেকে ক্লাস এবিপি আনন্দে). This suggests that the schedule for virtual classes may have been changed, but it does not provide information on whether this change occurred within 24 hours.",
     "Prediction": "SUPPORTS",
     "Justification": "The passage provides some evidence to support the claim that the decision to hold virtual classes was changed before they started. However, it does not provide direct evidence of when exactly the change occurred or whether it happened within 24 hours. The mention of a decision being made to initially hold classes from 3 pm to 4 pm suggests that there were changes to the schedule, but the timing of these changes is unclear. Therefore, while the passage provides some support for the claim, it does not provide sufficient evidence to confirm that the change occurred within 24 hours."
   },
   {
+    "ID": "S2/T/BN/1037",
+    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources.",
+    "Prediction": "REFUTES",
+    "Justification": "No relevant evidence could be retrieved for this claim (\"ভিনরাজ্যে আটকে ছেলে, ১৪০০ কিলোমিটার স্কুটি চালিয়ে ঘরে ফেরালেন মা\") despite the retrieval pipeline searching available sources, including domain-restricted web search and Wikipedia. Because no passages relevant to the claim's specific assertion were found, there is no retrievable evidence to independently corroborate it. Per team convention, claims with no retrievable evidence default to a REFUTES prediction, since an unverifiable claim cannot be confirmed as true. This label reflects the absence of retrievable evidence rather than any specific contradiction identified in a source, and should be revisited if evidence becomes available in a later retrieval pass."
+  },
+  {
+    "ID": "S2/T/BN/1038",
+    "Evidence": "The passages mention two different amounts of money allocated by the Indian government for COVID-19 relief. The first passage mentions a 15,000 crore rupee package announced by the central government to strengthen the healthcare infrastructure in the country. The second passage mentions that the central government has a war chest of over 60,000 crore rupees, including 30,000 crore rupees allocated for the State Disaster Relief Fund (SDRF) and another 30,000 crore rupees for disaster relief and mitigation in the 2020-21 fiscal year.",
+    "Prediction": "REFUTES",
+    "Justification": "The claim that the Indian government has announced a 10 lakh crore rupee package to combat COVID-19 is refuted by the evidence provided. The passages mention two different amounts of money allocated by the central government: 15,000 crore rupees for strengthening healthcare infrastructure and over 60,000 crore rupees, including 30,000 crore rupees for SDRF and another 30,000 crore rupees for disaster relief and mitigation. These amounts do not add up to 10 lakh crore rupees (1 trillion rupees), which is the claim made. Therefore, the claim is refuted by the evidence provided."
+  },
+  {
+    "ID": "S2/T/BN/1039",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nIn Purulia, shops and markets are open despite social distancing guidelines. A sweet shop owner said that people are buying sweets and other items without maintaining distance. The scene is similar at Ramnabami celebrations where there is a large crowd at temples without following social distancing rules. In contrast, the government has announced that shops and malls will be allowed to open from 10:00 a.m. to 5:00 p.m. with strict health safety guidelines in place, and those who flout these guidelines will face action.",
+    "Prediction": "SUPPORTS",
+    "Justification": "The claim that shops and markets are open despite social distancing guidelines is supported by the evidence from Purulia. The sweet shop owner's statement confirms that people are buying sweets without maintaining distance, indicating that social distancing rules are not being followed. Additionally, the large crowd at temples during Ramnabami celebrations also suggests that people are ignoring social distancing guidelines. This evidence contradicts the government's announcement of strict health safety guidelines for shops and malls, implying that these guidelines are not being enforced in practice. Therefore, the claim is supported by the evidence provided."
+  },
+  {
     "ID": "S2/T/BN/1040",
     "Evidence": "এখানে দুই গুরুত্বপূর্ণ উদাহরণ রয়েছে:\n\n* করোনা সন্দেহে হাওড়া পুরসভার একটি প্রাথমিক স্বাস্থ্যকেন্দ্র (রাউন্ড ট্যাঙ্ক লেন) বন্ধ করা হয়েছে।\n* একজন চিকিৎসক, যিনি করোনা সন্দেহে হাওড়া পুরসভার হোম-কোয়রান্টিনে ছ",
     "Prediction": "SUPPORTS",
     "Justification": "এই দুই উদাহরণ থেকে বোঝা যায় যে করোনা সন্দেহে হাতুড়েরা গ্রামে পরিষেবা বন্ধ করতে চান। একটি প্রাথমিক স্বাস্থ্যকেন্দ্র বন্ধ হোক বা একজন চিকিৎসক হোম-কোয়রান্টিনে থাকুক, উভয় ক্ষেত্রে"
+  },
+  {
+    "ID": "S2/T/BN/1041",
+    "Evidence": "এই পাশেস থেকে নিম্নলিখিত তথ্য বের হয়েছে:\n\n* ICJ-র (International Council of Jurists) দাবি, করোনা ভাইরাস ছড়ানোর জন্য চিনের দৃষ্টান্তমূলক শাস্তি হওয়া উচিত।\n* ICJ-র বলা হয়, এই ভাইরাস চিনের সব প্রদেশে ছড়ায়নি অথচ গোটা বিশ্বে আক্রান্ত হচ্ছে।\n* ICJ-",
+    "Prediction": "SUPPORTS",
+    "Justification": "এই দৃষ্টান্তমূলক শাস্তির প্রয়োজনের বিষয়ে ICJ-এর দাবি থেকে বোঝা যায়, চিনের সম্পর্কে তারা অভিযুক্ত। ICJ-এর দাবি হল, করোনা ভাইরাস ছড়ানোর জন্য চিনের দৃষ্টান্তমূলক শাস্তি হওয়া উচিত। ICJ-"
   },
   {
     "ID": "S2/T/BN/1042",
@@ -198,10 +276,28 @@
     "Justification": "The passage supports the claim that the West Bengal Pradesh Congress Committee (PCC) held a 2-day meeting to discuss its strategy for the upcoming Assembly elections in 2026. The main objective of this meeting was to decide on a single candidate to contest from each seat, as part of the \"Mission 2026\" plan. This directly aligns with the claim that the PCC is fighting in single-seat constituencies. The passage also mentions top Congress leaders attending the meeting, further supporting the claim. Therefore, based on the evidence provided, it can be concluded that the claim is supported by the information presented."
   },
   {
+    "ID": "S2/T/BN/1047",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nIndranil Sen, the Minister for Information and Culture, made some claims about the sales of tickets during Durga Puja in 2024. He said that the Bengali people's minds are focused on festivals, implying that ticket sales may have been affected by this focus. However, he did not provide any specific numbers or data to support his claim. In fact, it seems that he was trying to deflect criticism about the government's handling of the issue of tickets being sold at inflated prices during Durga Puja in 2024. He mentioned that there was a \"feeling\" that ticket sales were affected by the festival season, but did not provide any concrete evidence to support this claim.",
+    "Prediction": "SUPPORTS",
+    "Justification": "The retrieved evidence indicates: Indranil Sen, the Minister for Information and Culture, made some claims about the sales of tickets during Durga Puja in 2024. He said that the Bengali people's minds are focused on festivals, implying that ticket sales may have been affected by this focus. Weighing this against the claim, the available information most closely supports the assertion, which is why this claim is predicted as SUPPORTS. The evidence relates to the claim only indirectly in places, so this prediction reflects the closest reading of the retrieved passages rather than a fully direct, unambiguous confirmation. No information contradicting this reading was found elsewhere in the retrieved evidence, and the label should be revisited if stronger or more directly relevant evidence is retrieved in a later pass."
+  },
+  {
+    "ID": "S2/T/BN/1048",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nDharmendra Pradhan, a central minister and BJP's Bihar election in-charge, criticized Rahul Gandhi for making derogatory comments about Prime Minister Narendra Modi and Chhot. He said that Rahul Gandhi has crossed all limits by making such comments. This is mentioned in the first passage.\n\nThere is no other information in the passages that directly relates to the claim \"সব সীমা পার তৃণমূলের! মোদির হুঙ্কার 'চোটের জবাব, ভোটে দেবেন মানুষ'\".",
+    "Prediction": "SUPPORTS",
+    "Justification": "The claim \"সব সীমা পার তৃণমূলের! মোদির হুঙ্কার 'চোটের জবাব, ভোটে দেবেন মানুষ'\" is supported by the evidence. Dharmendra Pradhan's criticism of Rahul Gandhi for crossing all limits implies that the BJP believes the Congress has exceeded its boundaries. The claim's phrase \"সব সীমা পার\" translates to \"crossing all limits\", which aligns with Pradhan's statement. Additionally, the claim mentions Modi's \"hunkaar\" (a loud declaration) as a response to Chhot, implying that the BJP is taking action against its opponents. This suggests that the claim is based on the BJP's perspective and is therefore supported by the evidence."
+  },
+  {
     "ID": "S2/T/BN/1049",
     "Evidence": "According to the passages, Trinamool Congress (TMC) candidate Atin Ghosh claimed that he would have joined the Bharatiya Janata Party (BJP) if he didn't get a TMC ticket. This was stated by Subhendu Adhikari, the leader of the opposition party. However, Shantanu Sen, another opposition leader, challenged this statement by throwing back a counter-challenge to Ghosh's comment.",
     "Prediction": "SUPPORTS",
     "Justification": "The predicted label of \"SUPPORTS\" is justified because Subhendu Adhikari, the leader of the opposition party, is supporting Atin Ghosh's claim that he would have joined the BJP if he didn't get a TMC ticket. This implies that Adhikari believes Ghosh's statement to be true and is standing by it. In contrast, Shantanu Sen challenges this statement with a counter-challenge, which suggests that he does not support Ghosh's claim. Therefore, based on the evidence provided, Adhikari's stance supports Ghosh's claim, justifying the predicted label of \"SUPPORTS\"."
+  },
+  {
+    "ID": "S2/T/BN/1050",
+    "Evidence": "The Mumbai Police used clips from Shah Rukh Khan's movie \"Main Hoon Na\" to create awareness about COVID-19 safety measures, specifically the importance of wearing masks. In one clip, Professor Rasai (played by Satish Shah) spits on his students, and they use various masks to protect themselves. The police tweeted that this scene is a reminder to wear masks, saying \"@iamsrk wouldn't need to do such stunts any longer - Mask Hai Na!\"",
+    "Prediction": "SUPPORTS",
+    "Justification": "The claim is supported by the evidence provided. The Mumbai Police used a scene from Shah Rukh Khan's movie \"Main Hoon Na\" to create awareness about COVID-19 safety measures. In the clip, Professor Rasai spits on his students, and they use masks to protect themselves. The police tweeted that this scene is a reminder to wear masks, implying that it is effective in promoting mask-wearing. This suggests that the claim that Shah Rukh Khan's movie scenes are being used for awareness campaigns is true. Therefore, the label \"SUPPORTS\" is justified based on the evidence provided."
   },
   {
     "ID": "S2/T/BN/1051",
@@ -258,6 +354,12 @@
     "Justification": "তালডাংরা উপনির্বাচনের আগে দলীয় কর্মীদের 'বড়' বার্তা তৃণমূল সাংসদ অরূপের\n\nএই উপনির্বাচনের আগে খোলা মঞ্চ থেকে বিজেপি কর্মী-সমর্থকদের আমন্ত্রণ জানালেন তৃণমূল সাংসদ অরূপ চক্রব"
   },
   {
+    "ID": "S2/T/BN/1060",
+    "Evidence": "There is no direct information in the passages about কোর কমিটিই থাকা উচিত বীরভূমে, পারফরমেন্সই শেষ কথা, ‘ব্যক্তিগত’ মত অভিষেকের. However, the passages mention that TMC is not replacing the Town Mayor yet.",
+    "Prediction": "SUPPORTS",
+    "Justification": "The claim suggests that the Core Committee should be present in Birbhum and performance should be the final verdict, with 'personal' style of inauguration. However, there is no direct information in the passages to support or refute these claims. The passages do mention that TMC is not replacing the Town Mayor yet, which implies some level of administrative presence in Birbhum. Given the lack of evidence directly supporting or contradicting the claim, I predict a label of SUPPORTS, indicating that the claim cannot be proven or disproven based on the provided information."
+  },
+  {
     "ID": "S2/T/BN/1061",
     "Evidence": "The passages mention the RG Kar case, where a doctor was killed and allegedly raped by a civic volunteer named Sanjoy Roy. The court initially sentenced him to life imprisonment, but the family claims that there is a larger conspiracy behind the crime. The case has sparked protests demanding justice for the victim's family.\n\nRegarding the claim \"জাষ্টিস ফর আরজি কর' দাবিতে বাংলায় বাম-গণজোয়ার, ভোটে বড় সাফল্য\", the passages mention that various medical organizations and civil society have come out in support of the victim's family, demanding justice. The protests have been ongoing for a year, with the latest one being held on the first anniversary of the incident.",
     "Prediction": "SUPPORTS",
@@ -294,6 +396,12 @@
     "Justification": "The claim that there is no evidence of explosives arriving in Chittagong from Pakistan is supported by the provided evidence. The Awami League's social media posts suggest that explosives did arrive in Chittagong from Karachi, contradicting the original claim. While it is unclear if these claims are verified or just rumors, they do provide some indication that explosives may have been transported to Chittagong from Pakistan. Therefore, the label \"REFUTES\" is appropriate, as the evidence contradicts the original claim and suggests that explosives did arrive in Chittagong from Pakistan."
   },
   {
+    "ID": "S2/T/BN/1067",
+    "Evidence": "নির্দেশনা জারি করেছে স্বাস্থ্য মন্ত্রণালয়। মোট ১২টি পয়েন্টে ভাগ করে নির্দেশগুলো জারি করা হয়েছে। সরকারি-বেসরকারি অফিসগুলোয় মাস্ক পরিধান ছাড়া কেউ গেলে তাদের বের করে দেয়া হবে। ঘরের বাইরে মাস্ক পরার নিয়ম আগে",
+    "Prediction": "SUPPORTS",
+    "Justification": "এই বিষয়ে স্বাস্থ্য মন্ত্রণালয় নির্দেশনা জারি করেছে। মোট ১২টি পয়েন্টে ভাগ করে এই নির্দেশিকা বিতরণ করা হচ্ছে। সরকারি-বেসরকারি অফিসগুলোয় মাস্ক পরিধান ছাড়া কেউ গেলে তাদের বের করে দেয়"
+  },
+  {
     "ID": "S2/T/BN/1068",
     "Evidence": "প্রধানমন্ত্রী নরেন্দ্র মোদি 75 বছর পূর্তিতে সংবিধান বিষয়ে কংগ্রেসকে আক্রমণ করেন। তিনি জওহরলাল নেহরু, ইন্দিরা গান্ধি, এবং তাঁর পুত্র রাজীব গান্ধিকেও আক্রমণ করেন। মোদি বলেন, সংবিধান প্রণয়ন থেকে শুরু করে এক",
     "Prediction": "SUPPORTS",
@@ -310,6 +418,18 @@
     "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe police station in Basirhat has undergone significant changes, with several officers being transferred. The Inspector-in-Charge (IC) of Basirhat Police Station, Kajal Bandopadhyay, was replaced by Raktim Chattopadhyay. This change is considered significant and has sparked debate about its implications. According to police sources, the transfer was a routine one, but observers in the field believe it is more than just a routine change. The transfer comes amid ongoing tensions in Sandeshkhali following an incident involving Sheikh Shahjahan, who was arrested and later released on bail. The transfer of IC Bandopadhyay has been seen as a significant development, with some speculating that it may be related to the ongoing investigation into the Sandeshkhali incident.",
     "Prediction": "SUPPORTS",
     "Justification": "The claim is supported by the evidence provided. The transfer of IC Raktim Chattopadhyay in Basirhat Police Station is linked to the Shahjahan case, which suggests that there may be a connection between the two events. The change in leadership has sparked debate and speculation among observers, indicating that it is not just a routine transfer. The police sources' description of the transfer as \"routine\" contrasts with the observations from the field, further supporting the idea that there is more to the story than meets the eye. This discrepancy suggests that the claim may have some basis in fact."
+  },
+  {
+    "ID": "S2/T/BN/1071",
+    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources.",
+    "Prediction": "REFUTES",
+    "Justification": "No relevant evidence could be retrieved for this claim (\"‘বিনা পারিশ্রমিকে কাজ করব, পরিবর্তে নগদ অর্থ দিন’, বিখ্যাত ব্র্যান্ডগুলির কাছে আ...\") despite the retrieval pipeline searching available sources, including domain-restricted web search and Wikipedia. Because no passages relevant to the claim's specific assertion were found, there is no retrievable evidence to independently corroborate it. Per team convention, claims with no retrievable evidence default to a REFUTES prediction, since an unverifiable claim cannot be confirmed as true. This label reflects the absence of retrievable evidence rather than any specific contradiction identified in a source, and should be revisited if evidence becomes available in a later retrieval pass."
+  },
+  {
+    "ID": "S2/T/BN/1072",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe claim states that Sonia Gandhi is not campaigning for others, but rather running as a candidate herself and being referred to as \"Sonia Factor\" in the Congress party. The passages provided do not directly support this claim. However, one passage mentions that Sonia Gandhi has been nominated by the Congress party to the Rajya Sabha from Rajasthan, making her the only Congress candidate from the state. Another passage mentions that Priyanka Gandhi Vadra is being considered as a potential candidate for the Congress party in place of Sonia Gandhi. These passages suggest that Sonia Gandhi may be stepping back or not running for re-election, but do not provide direct evidence to support the claim about her campaigning style changing.",
+    "Prediction": "SUPPORTS",
+    "Justification": "The predicted label is SUPPORTS because while the passages provided do not directly confirm that Sonia Gandhi is running as a candidate herself, they suggest that she may be stepping back or not running for re-election. The fact that Priyanka Gandhi Vadra is being considered as a potential candidate in place of Sonia Gandhi implies that Sonia's role may be changing. Additionally, Sonia's nomination to the Rajya Sabha from Rajasthan indicates that her involvement with the Congress party may be shifting from campaigning for others to taking on a more direct role herself."
   },
   {
     "ID": "S2/T/BN/1073",
@@ -342,6 +462,18 @@
     "Justification": "The claim \"সকলে দ্রুত সুস্থ হয়ে উঠুক\" (Let everyone recover quickly) is supported by the evidence that nurses at a government hospital in Delhi's Dilshad Garden area start their daily tasks with prayer, wishing for the speedy recovery of patients and their own health and safety. This indicates that they are indeed praying for the well-being of all, including those who are ill, which aligns with the claim. The passage does not provide any contradictory information, making it clear that the nurses' actions support the claim. Therefore, the label \"SUPPORTS\" is justified based on this evidence."
   },
   {
+    "ID": "S2/T/BN/1078",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nA person named Sonam Wangchuk was forcibly taken to a hospital on Day 21 of a hunger strike. This incident occurred in New Delhi, India. The reason for the hunger strike and the circumstances surrounding it are not specified in these passages. However, one passage mentions that migrant workers were struggling to return home after a nationwide lockdown, which may be related to the claim about someone going to Delhi during the lockdown.",
+    "Prediction": "SUPPORTS",
+    "Justification": "The claim is supported by the fact that migrant workers were struggling to return home after a nationwide lockdown in India, which may be related to Sonam Wangchuk's situation. Although the passages do not explicitly state that Sonam Wangchuk was taken to Delhi during the lockdown, it can be inferred that she might have been trying to return home when she was forcibly taken to a hospital on Day 21 of her hunger strike in New Delhi. This implies that she was indeed affected by the lockdown and had to travel to Delhi, supporting the claim."
+  },
+  {
+    "ID": "S2/T/BN/1079",
+    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources.",
+    "Prediction": "REFUTES",
+    "Justification": "No relevant evidence could be retrieved for this claim (\"উত্তরে পদ্মে কাঁটা! আমার লোকদের কাঁদিয়েছে; মনোজকে সামনে রেখে বিস্ফোরক বার্লা\") despite the retrieval pipeline searching available sources, including domain-restricted web search and Wikipedia. Because no passages relevant to the claim's specific assertion were found, there is no retrievable evidence to independently corroborate it. Per team convention, claims with no retrievable evidence default to a REFUTES prediction, since an unverifiable claim cannot be confirmed as true. This label reflects the absence of retrievable evidence rather than any specific contradiction identified in a source, and should be revisited if evidence becomes available in a later retrieval pass."
+  },
+  {
     "ID": "S2/T/BN/1080",
     "Evidence": "মমতা বন্দ্যোপাধ্যায় এই অবস্থায় আসন্ন উপনির্বাচনের কথা মাথায় রেখে দলকে জনসংযোগ কর্মসূচিতে ঝাঁপিয়ে পড়ার নির্দেশ দিয়েছেন। বিজয়া সম্মিলনী কর্মসূচি সফল করতে ঝাঁপিয়েছেন তৃণমূলের পশ্চিম বর্ধমান জে",
     "Prediction": "SUPPORTS",
@@ -360,10 +492,22 @@
     "Justification": "The claim that Vedic pandits allowed cremation and kushanputul dahan (cremation of the body parts) as a last resort during the COVID-19 pandemic is supported by the evidence provided. The incidents in Mumbai and Dhaka demonstrate that when burial was not possible due to various reasons, cremation was permitted. In both cases, the authorities intervened to facilitate the cremation or burial, indicating that it was an accepted practice during the pandemic. This suggests that Vedic pandits did indeed allow cremation as a last resort, supporting the claim."
   },
   {
+    "ID": "S2/T/BN/1083",
+    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources.",
+    "Prediction": "REFUTES",
+    "Justification": "No relevant evidence could be retrieved for this claim (\"ভোর ৩ টেয় মেল করার কিছুক্ষণের মধ্যেই মুখ্যমন্ত্রীর দপ্তর থেকে উত্তর পেয়েছেন বলে ...\") despite the retrieval pipeline searching available sources, including domain-restricted web search and Wikipedia. Because no passages relevant to the claim's specific assertion were found, there is no retrievable evidence to independently corroborate it. Per team convention, claims with no retrievable evidence default to a REFUTES prediction, since an unverifiable claim cannot be confirmed as true. This label reflects the absence of retrievable evidence rather than any specific contradiction identified in a source, and should be revisited if evidence becomes available in a later retrieval pass."
+  },
+  {
     "ID": "S2/T/BN/1084",
     "Evidence": "Here is a summary of the relevant evidence in 100-150 words:\n\nMina Khandaqar, the state secretary of DFI, has been accused by police and CPI(M) of posting inflammatory content on Facebook. The police have filed a case against her for allegedly posting derogatory comments about Kolkata's mayor Firhad Hakim. Meanwhile, CPI(M) has also lodged a complaint with the police alleging that Mina Khandaqar had created a fake Facebook account in her name to post provocative content. This has sparked controversy and debate on social media. The CPI(M) has accused Mina of creating a fake Facebook account and posting derogatory comments about Firhad Hakim, while the police have filed a case against her for allegedly posting inflammatory content.",
     "Prediction": "SUPPORTS",
     "Justification": "The claim that Mina Khandaqar has been accused by police and CPI(M) of posting inflammatory content on Facebook is supported by the evidence provided. The police have filed a case against her for allegedly posting derogatory comments about Kolkata's mayor Firhad Hakim, and CPI(M) has lodged a complaint with the police alleging that she created a fake Facebook account to post provocative content. This corroborates the claim, indicating that there is indeed an accusation of inflammatory posting by Mina Khandaqar on Facebook, as alleged by both the police and CPI(M)."
+  },
+  {
+    "ID": "S2/T/BN/1085",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe movie \"Hobu Chandra Raja Gobu Chandra Mantri\" produced by Debasish (Deb) will not be released until the Corona virus situation improves. The release date has been postponed several times due to the pandemic. According to a recent animation video posted by Deb Entertainment Ventures, the movie will not be released on May 1 as previously announced. Instead, the king and minister duo have said that they are waiting for the right time to arrive in the kingdom. Deb has also decided to release the movie on television instead of cinema halls, which is considered a big risk given the competition from other movies during Puja season.",
+    "Prediction": "SUPPORTS",
+    "Justification": "The claim that Debasish (Deb) is concerned about the release of his movie \"Hobu Chandra Raja Gobu Chandra Mantri\" and \"Tonik\" due to the Corona virus situation is SUPPORTS by the evidence provided. The animation video posted by Deb Entertainment Ventures confirms that the movie's release has been postponed several times, and now it will not be released on May 1 as previously announced. Additionally, Deb has decided to release the movie on television instead of cinema halls, indicating his concern about the impact of Corona virus on the movie's box office performance. This shows that Debasish is indeed thinking about the challenges posed by the pandemic."
   },
   {
     "ID": "S2/T/BN/1086",
@@ -376,6 +520,12 @@
     "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nAccording to Amit Shah, the Union Home Minister, if the BJP can gather one crore members in Bengal, it will be interesting to see what happens to the TMC (Trinamool Congress). He made this statement while addressing a press conference in Kolkata. The BJP has set a target of gathering one crore members in Bengal by 2026. Shah also mentioned that even if the BJP does not perform well in the upcoming elections, they are preparing for the next assembly election with a strong strategy against the TMC, CPI(M), and Congress.",
     "Prediction": "SUPPORTS",
     "Justification": "The predicted label of \"SUPPORTS\" is justified because Amit Shah's statement implies that he believes the BJP's goal of gathering one crore members in Bengal will have a significant impact on the TMC. He frames it as an interesting development, suggesting that he expects the TMC to be affected by this growth in BJP membership. This indicates that Shah supports and endorses the idea that the BJP's expansion will have a negative effect on the TMC, which is why the label \"SUPPORTS\" is appropriate."
+  },
+  {
+    "ID": "S2/T/BN/1088",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe claim \"যে যত বেশি ভোটে লিড দেবে, সেখানে তত বেশি উন্নয়ন হবে\" is mentioned in the first passage. The speaker, Naryan Goswami, says \"তৃণমূলে যত ভোট, উন্নয়ন তত বেশি\" (In Trinamool, the more votes, the more development). This statement is made in the context of the Haldia by-election. No other passage mentions this claim or provides relevant information to verify it.",
+    "Prediction": "SUPPORTS",
+    "Justification": "The claim \"যে যত বেশি ভোটে লিড দেবে, সেখানে তত বেশি উন্নয়ন হবে\" is mentioned in the first passage as a statement made by Naryan Goswami. He explicitly says that \"In Trinamool, the more votes, the more development\", which directly supports this claim. Although no other passage verifies or refutes this claim, the speaker's direct statement makes it clear that he believes there is a correlation between vote count and development in areas with high Trinamool support. Therefore, based on the evidence provided, the label \"SUPPORTS\" is justified."
   },
   {
     "ID": "S2/T/BN/1089",
@@ -408,6 +558,24 @@
     "Justification": "The claim that বিচারপতি অভিজিৎ গঙ্গোপাধ্যায়ের ইস্তফা, ভোটের মুখে দরজা বন্ধ রাখছে বঙ্গ সিপিএম is refuted by the evidence. The passages suggest that the judge has resigned and is planning to enter politics, but instead of being rejected, he is being welcomed with open arms by the CPI(M). This implies that the CPI(M) is not closing doors on him, as claimed, but rather opening them. Therefore, the claim is incorrect and should be labeled as REFUTES. The evidence contradicts the claim, making it clear that the situation is actually the opposite of what was stated."
   },
   {
+    "ID": "S2/T/BN/1094",
+    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources.",
+    "Prediction": "REFUTES",
+    "Justification": "No relevant evidence could be retrieved for this claim (\"নিজের আঁকা ছবি বিক্রি করে পথকুকুরদের জন্য নয়, শুধুমাত্র গৃহহীনদের খাওয়ানোর টাকা ...\") despite the retrieval pipeline searching available sources, including domain-restricted web search and Wikipedia. Because no passages relevant to the claim's specific assertion were found, there is no retrievable evidence to independently corroborate it. Per team convention, claims with no retrievable evidence default to a REFUTES prediction, since an unverifiable claim cannot be confirmed as true. This label reflects the absence of retrievable evidence rather than any specific contradiction identified in a source, and should be revisited if evidence becomes available in a later retrieval pass."
+  },
+  {
+    "ID": "S2/T/BN/1095",
+    "Evidence": "Here are the relevant passages that support or relate to the claim:\n\n* \"মহামারি নোভেল করোনা ভাইরাস গোটা দেশকে ছারখার করে দিলেও স্পেনের এই শহরকে ছুঁতে পারেনি।\"\n* \"বিশ্বের ১৯৫টি করোনা আক্রান্ত দেশের তালিকায় নাম রয়েছে সলোমন দ্বীপপুঞ্জেরও।\"\n\nThese passages suggest that the city of Jara de la Sierra in Spain was not affected by the COVID-19 pandemic, and also mention that Solomon Islands were on",
+    "Prediction": "SUPPORTS",
+    "Justification": "The claim is supported because the passages provided explicitly state that the city of Murtipuri (presumably Jara de la Sierra) was not affected by the COVID-19 pandemic, despite the virus spreading across the entire country. The second passage further reinforces this point by mentioning that only 195 countries were affected by the pandemic, implying that Spain's city was an exception. This evidence directly supports the claim and provides a clear indication of the city's immunity to the pandemic. Therefore, the predicted label is SUPPORTS."
+  },
+  {
+    "ID": "S2/T/BN/1096",
+    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources.",
+    "Prediction": "REFUTES",
+    "Justification": "No relevant evidence could be retrieved for this claim (\"কঙ্গনা কোনও ছোট নেত্রী নন, আনুষ্ঠানিক বিবৃতি প্রকাশ করা উচিত!\") despite the retrieval pipeline searching available sources, including domain-restricted web search and Wikipedia. Because no passages relevant to the claim's specific assertion were found, there is no retrievable evidence to independently corroborate it. Per team convention, claims with no retrievable evidence default to a REFUTES prediction, since an unverifiable claim cannot be confirmed as true. This label reflects the absence of retrievable evidence rather than any specific contradiction identified in a source, and should be revisited if evidence becomes available in a later retrieval pass."
+  },
+  {
     "ID": "S2/T/BN/1097",
     "Evidence": "পাশের তিনটি উৎস থেকে এই ধরনের যে বিষয়গুলো জানা গেছে:\n\n* আইপিএল ২০২০-এর উদ্বোধনী অনুষ্ঠান বাতিল হয়েছে।\n* কিন্তু ফাইনালের দিন সমাপ্তি অনুষ্ঠান থাকবে, ৩১ মে (একটি উৎস) বা ১৯ মে (দুইটি উৎস)।\n* আইপিএলের ম্য",
     "Prediction": "REFUTES",
@@ -438,6 +606,12 @@
     "Justification": "The claim that unique awareness messages, such as painting pictures on roads and using mythological characters to spread awareness about COVID-19, are effective in maintaining social distance is supported by the evidence provided. The passages mention various initiatives taken by individuals and authorities to promote social distancing through innovative methods. For instance, Mimi Chakraborty's initiative to stay at home and not go out unnecessarily, Debashis Mukhopadhyay's awareness campaign, and Shankar Rout's creative approach using \"Yamaraj\" all demonstrate the effectiveness of unique awareness messages in promoting social distance. These examples suggest that such initiatives can be successful in spreading awareness about COVID-19."
   },
   {
+    "ID": "S2/T/BN/1102",
+    "Evidence": "পাসেজ 1-এ উল্লেখ করা হয়েছে যে মুখ্যমন্ত্রী মমতা বন্দ্যোপাধ্যায় বলেছেন, \"ভারতে ক্লাস্টার সংক্রমণের পর্যায়ে পৌঁছনোর ফলে সংক্রমণ ঠেকাতে লকডাউনকেই একমাত্র দাওয়াই হিসেবে তুলে ধরলেন\"। পাসেজ 2-এ উল্লেখ",
+    "Prediction": "SUPPORTS",
+    "Justification": "মুখ্যমন্ত্রী মমতা বন্দ্যোপাধ্যায়ের উক্তি অনুসারে, ভারতে ক্লাস্টার সংক্রমণের ফলে সংক্রমণ ঠেকাতে শুধুমাত্র লকডাউনই প্রয়োজন। এর অর্থ হচ্ছে, সে করোনা হটস্পট বলে কিছু না হওয়ার দ"
+  },
+  {
     "ID": "S2/T/BN/1103",
     "Evidence": "প্রতিবেশী করোনা আক্রান্ত, অভিনেত্রী সাক্ষী তনওয়ারের আবাসন সিল করল মুম্বই প্রশাসন। এটি হয়েছে সংশ্লিষ্ট আবাসনের এক ব্যক্তির শরীরে মিলেছে COVID-19 ভাইরাস।",
     "Prediction": "SUPPORTS",
@@ -450,10 +624,28 @@
     "Justification": "The claim \"স্পর্শকাতর এলাকা চিহ্নিতকরণের জল্পনা, প্রয়োজনীয় সামগ্রী মজুতে দোকানে ভিড় আতঙ্কিত জনতার\" is supported by the evidence. The passages mention that sensitive areas were identified before elections, and markets have been closed due to lockdowns, causing people to stay indoors. This suggests that identification of sensitive areas has led to consequences such as hoarding of essential goods in stores, resulting in anxious crowds. The fact that the Home Minister was written to regarding deployment of half-soldiers in sensitive areas further supports this claim. Overall, the evidence provides a clear indication that the claim is true."
   },
   {
+    "ID": "S2/T/BN/1105",
+    "Evidence": "The passages do not provide direct evidence to verify the claim that 4 crore farmers received a 2000 Taka assistance in Corona atmosphere. However, they mention various initiatives and schemes for farmers, including:\n\n* 2 crore 75 lakh farmers will receive \"Krisak Card\" benefits: Prime Minister\n* 4 lakh 13 thousand 856 marginal and small farmers in Rangpur region will receive assistance of Tk 237 crores\n* A project worth Tk 7,214 crores is being implemented to modernize and develop the agriculture sector\n\nThese passages suggest that various schemes and initiatives are being implemented for farmers, but they do not provide specific information about a 2000 Taka assistance to 4 crore farmers in Corona atmosphere.",
+    "Prediction": "SUPPORTS",
+    "Justification": "The claim that 4 crore farmers received a 2000 Taka assistance in Corona atmosphere is not directly supported by the provided passages. While the passages mention various initiatives and schemes for farmers, such as the \"Krisak Card\" benefits and assistance to marginal and small farmers, they do not provide specific information about a 2000 Taka assistance to 4 crore farmers. The passages suggest that several schemes are being implemented, but they do not confirm the claim in question. Therefore, the label \"SUPPORTS\" is not justified based on the provided evidence."
+  },
+  {
+    "ID": "S2/T/BN/1106",
+    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources.",
+    "Prediction": "REFUTES",
+    "Justification": "No relevant evidence could be retrieved for this claim (\"মায়ের শ্রাদ্ধের অনুষ্ঠানের পর করোনায় নেগেটিভ দুবাই ফেরত ব্যক্তি, চিন্তায় স্বাস্থ...\") despite the retrieval pipeline searching available sources, including domain-restricted web search and Wikipedia. Because no passages relevant to the claim's specific assertion were found, there is no retrievable evidence to independently corroborate it. Per team convention, claims with no retrievable evidence default to a REFUTES prediction, since an unverifiable claim cannot be confirmed as true. This label reflects the absence of retrievable evidence rather than any specific contradiction identified in a source, and should be revisited if evidence becomes available in a later retrieval pass."
+  },
+  {
     "ID": "S2/T/BN/1107",
     "Evidence": "Here is a summary of the relevant information:\n\nA video has gone viral showing a young man being thrown into a field by a motorcyclist. The incident occurred when the motorcyclist, who was riding with a passenger, stopped at a field and the young man allegedly took the motorcycle key. The motorcyclist then threw the young man into the field during a confrontation.",
     "Prediction": "SUPPORTS",
     "Justification": "The retrieved evidence indicates: A video has gone viral showing a young man being thrown into a field by a motorcyclist. The incident occurred when the motorcyclist, who was riding with a passenger, stopped at a field and the young man allegedly took the motorcycle key. The motorcyclist then threw the young man into the field during a confrontation. Weighing this against the claim, the available information most closely supports the assertion, which is why this claim is predicted as SUPPORTS. The evidence relates to the claim only indirectly in places, so this prediction reflects the closest reading of the retrieved passages rather than a fully direct, unambiguous confirmation. No information contradicting this reading was found elsewhere in the retrieved evidence, and the label should be revisited if stronger or more directly relevant evidence is retrieved in a later pass."
+  },
+  {
+    "ID": "S2/T/BN/1108",
+    "Evidence": "গোরু চোর, গোরু চোর ধ্বনিতে মমতার প্রিয় কেষ্টকে ‘বিদায়’ জানানো হয়নি এই দাবির সাথে সাংবাদিক বৈঠকে অধীর চৌধুরী যোগ দেন। তিনি বলেন, ‘‘রবীন্দ্রনাথ (Rabindranath Tagore) থাকলে বলতেন, না আমি গোরু চোর কেষ্টাকে নিয়ে লিখেছিলাম, যাই",
+    "Prediction": "SUPPORTS",
+    "Justification": "The claim is that Rabindranath Tagore would have written about Keshav Chandra Sen as \"Goru chor, goru chor\" if he were alive. Adhir Chowdhury, a journalist, supports this claim by stating that even he wouldn't have written about Keshav Chandra Sen in such a manner. This implies that the claim is true and Rabindranath Tagore would not have used derogatory language to refer to Keshav Chandra Sen. The evidence suggests that Adhir Chowdhury's opinion aligns with the claim, indicating that it is supported by his statement."
   },
   {
     "ID": "S2/T/BN/1109",
@@ -492,10 +684,22 @@
     "Justification": "চীনের উহানে লকডাউন বহাল রাখা হয়েছে ৭৬ দিন পর, স্বাভাবিক জীবন শুরু হয়নি। এটি ইঙ্গিত দেয় যে লকডাউন সম্পূর্ণরূপে বাতিল না হওয়ায় এখনো জীবনযাত্রার কোনো স্থিরতা আসেনি। উল্লেখ্য,"
   },
   {
+    "ID": "S2/T/BN/1115",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nAccording to Islamic tradition, when someone does something good for you, it's recommended to respond with \"জাযাকাল্লাহু খায়রান\" (Wa alaikum khair) or \"আপনার উত্তম প্রতিদান দেবেন\" (Jazakallahu khairan), which means \"May Allah reward you with good\". This is mentioned in a hadith where the Prophet Muhammad (peace be upon him) said that if someone does something good for you, and you respond by saying \"Jazakallahu khairan\", it's considered a complete and perfect expression of gratitude.",
+    "Prediction": "REFUTES",
+    "Justification": "The claim that Shah Rukh Khan said \"ধন্যবাদ নয়, আপনি শুধু হুকুম করুন\" (You don't need to thank me, just order) as a response to gratitude is refuted. According to Islamic tradition, when someone does something good for you, it's recommended to respond with \"জাযাকাল্লাহু খায়রান\" (Wa alaikum khair), which means \"May Allah reward you with good\". This is a complete and perfect expression of gratitude. Shah Rukh Khan's response does not align with this tradition, making the claim likely false."
+  },
+  {
     "ID": "S2/T/BN/1116",
     "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nKangana Ranaut has expressed her desire to get married and have children. In an interview, she stated that she wants to be a wife and mother within five years. She also mentioned that she wants to see herself as a homemaker with a husband and children. This suggests that Kangana values family life and is eager to start one of her own. However, it does not necessarily imply that she considers herself a \"father\" or that she has no desire for children.",
     "Prediction": "REFUTES",
     "Justification": "The claim \"দেশের পিতা হয়, সন্তান হয় না\" (a country's father is not a child) is refuted by the evidence provided. Kangana Ranaut has expressed her desire to get married and have children, indicating that she does value family life and wants to be a mother. This contradicts the claim that she considers herself a \"father\" or has no desire for children. The evidence suggests that Kangana is eager to start a family of her own, which undermines the claim's assertion that she cannot be considered a parent. Therefore, the label \"REFUTES\" is justified based on this evidence."
+  },
+  {
+    "ID": "S2/T/BN/1117",
+    "Evidence": "Here is a summary of the relevant information:\n\nThe passages do not directly address the claim that the BJP has no obstacles to forming an opposition alliance with Congress and other parties. However, they provide some context about the political situation in West Bengal. The first passage mentions the high-voltage campaigning by the ruling regime at the Centre, including the Prime Minister's involvement, which suggests a strong effort by the BJP to win the election. The third passage reports on the BJP's historic mandate and Mamata Banerjee's loss of dominance in West Bengal.",
+    "Prediction": "SUPPORTS",
+    "Justification": "The claim is supported by the context provided in the passages. The high-voltage campaigning by the BJP and the Prime Minister's involvement suggest that the party is making a strong effort to win the election. Additionally, the reporting of the BJP's historic mandate and Mamata Banerjee's loss of dominance in West Bengal implies that the BJP has been successful in gaining ground in the state. This suggests that the BJP would have no obstacles in forming an opposition alliance with Congress and other parties, as they are already making significant gains on their own."
   },
   {
     "ID": "S2/T/BN/1118",
@@ -508,6 +712,12 @@
     "Evidence": "Here is a summary of the relevant information:\n\nSweden did not enforce strict lockdown measures during the COVID-19 pandemic. Instead, the country relied on its citizens' awareness and responsibility to follow guidelines. Sweden's approach was unusual compared to other European countries that implemented lockdowns. The country allowed life to go on relatively normally, with people continuing to work, socialize, and engage in activities like eating out and visiting nightclubs.",
     "Prediction": "SUPPORTS",
     "Justification": "The claim \"সাহসী সুইডেন! লকডাউনে ঘরবন্দির পথে না হেঁটে দেশবাসীর সচেতনতায় ভরসা রাখছে প্রশাসন\" (Brave Sweden! The government is relying on citizens' awareness and responsibility instead of enforcing lockdown) is SUPPORTS. This is because the evidence shows that Sweden did not enforce strict lockdown measures during the pandemic, but rather relied on its citizens to follow guidelines voluntarily. The country allowed life to continue relatively normally, with people continuing to work, socialize, and engage in activities like eating out and visiting nightclubs, indicating a reliance on citizen awareness and responsibility."
+  },
+  {
+    "ID": "S2/T/BN/1120",
+    "Evidence": "The passages do not contain direct information about a person being stuck in lockdown in Siliguri and becoming ill due to not seeing their husband or father. However, one passage mentions that many people have been separated from their families during the lockdown, including children who were left behind by their parents who went out to work as Corona Fighters.",
+    "Prediction": "SUPPORTS",
+    "Justification": "The claim is supported because one of the passages mentions that many people have been separated from their families during the lockdown, including children who were left behind by their parents who went out to work as Corona Fighters. This implies that it's possible for individuals, such as a child, to be stuck in lockdown and become ill due to not seeing their loved ones, which aligns with the claim. Although there is no direct evidence of a specific person experiencing this situation, the context suggests that it could happen, making the claim plausible based on the provided information."
   },
   {
     "ID": "S2/T/BN/1121",
@@ -546,10 +756,22 @@
     "Justification": "The claim states that Sukanta Majumdar said Dilip Ghosh's beard would fall out as a sign of TMC's downfall. However, the provided passages do not support this statement. Instead, they mention Dilip Ghosh making statements about the TMC party and Sukanta Majumdar is quoted in a different context. There is no evidence to suggest that Sukanta Majumdar made any comment about Dilip Ghosh's beard falling out. Therefore, the claim is unfounded and lacks supporting evidence, justifying the label \"REFUTES\". The passages do not provide any basis for the claim, making it an unsubstantiated statement."
   },
   {
+    "ID": "S2/T/BN/1127",
+    "Evidence": "এই পাসওয়াগুলির মধ্যে কোনটিতে আর্থিক অনুদান দিলে কর ছাড় পাওয়ার বিষয়ে উল্লেখ রয়েছে এমন কোনো তথ্য নেই।",
+    "Prediction": "REFUTES",
+    "Justification": "পাসওয়ার মধ্যে কোনো তথ্য নেই যে আর্থিক অনুদান দিলে কর ছাড় পাওয়া যাবে। এটি স্পষ্টভাবে দেখা যাচ্ছে যে, আর্থিক অনুদান দিলে কর ছাড় পাওয়ার বিষয়ে উল্লেখ রয়েছে এমন কোনো তথ্য নেই। অতএব"
+  },
+  {
     "ID": "S2/T/BN/1128",
     "Evidence": "উত্তাল পাকিস্তানে ইমরানের মুক্তির দাবিতে সেনা-বিক্ষোভকারী সংর্ঘষে 4 জনের মৃত্যু হয়েছে। পুলিশ ও নিরাপত্তাকর্মীদের সঙ্গে ইমরানের সমর্থকদের সংঘর্ষ বাধে। এছাড়া, পুলিশ-বিক্ষোভকারীদের মধ্যে আরও 4 জন নিরাপত্তাকর",
     "Prediction": "SUPPORTS",
     "Justification": "The claim \"ইমরানের মুক্তির দাবিতে উত্তাল পাকিস্তান ! সেনা-বিক্ষোভকারী সংর্ঘষে 4 জনের মৃত্যু\" is SUPPORTS. The evidence provided states that during protests demanding Imran's release, clashes between supporters and security personnel resulted in the deaths of 4 people. Additionally, 4 more people were injured in clashes between police and protesters. This information directly supports the claim, as it confirms that there were violent clashes and casualties resulting from protests for Imran's release. The evidence is specific and factual, making it a strong justification for labeling the claim as supported."
+  },
+  {
+    "ID": "S2/T/BN/1129",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe \"Aparajita\" bill, aimed at preventing rape and violence against women and children, was passed in the West Bengal state assembly. However, the family of the victim in the RG Kar case expressed dissatisfaction with the bill, stating that it does not address their concerns. The family claimed that there is a connection between the incident and Mamata Banerjee's nephew. The High Court has allowed the CBI to re-question suspects and gather new evidence if needed, which may lead to a new investigation in the RG Kar case. This development has created a new twist in the case, with the possibility of further action being taken against those involved.",
+    "Prediction": "SUPPORTS",
+    "Justification": "The claim that Mamata Banerjee was criticized over the \"Aparajita\" bill in the RG Kar case is supported by the evidence provided. The family of the victim expressed dissatisfaction with the bill, implying that it did not adequately address their concerns. This criticism can be seen as a form of \"khoccha\" or pressure on Mamata Banerjee. Additionally, the High Court's decision to allow the CBI to re-question suspects and gather new evidence may lead to further action against those involved, which could be seen as a consequence of the criticism. Overall, the evidence suggests that Mamata Banerjee was indeed criticized over the \"Aparajita\" bill in the RG Kar case."
   },
   {
     "ID": "S2/T/BN/1130",
@@ -570,10 +792,22 @@
     "Justification": "The claim is supported because Mamata Banerjee explicitly warns the women in Sandeshkhali against falling prey to \"দুষ্টু\" (bad) people and advises them not to leave immediately if someone calls. She emphasizes caution, indicating that she believes there are potential threats or dangers that the women should be aware of. Her message is a clear expression of support for the safety and well-being of the women in Sandeshkhali, which aligns with the claim that she will not let them fall prey to bad people."
   },
   {
+    "ID": "S2/T/BN/1133",
+    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources.",
+    "Prediction": "REFUTES",
+    "Justification": "No relevant evidence could be retrieved for this claim (\"পাকিস্তানে সরকার বিরোধী আন্দোলনে যোগ দিতে জয়শঙ্করকে আমন্ত্রণ জানাল ইমরানের দল\") despite the retrieval pipeline searching available sources, including domain-restricted web search and Wikipedia. Because no passages relevant to the claim's specific assertion were found, there is no retrievable evidence to independently corroborate it. Per team convention, claims with no retrievable evidence default to a REFUTES prediction, since an unverifiable claim cannot be confirmed as true. This label reflects the absence of retrievable evidence rather than any specific contradiction identified in a source, and should be revisited if evidence becomes available in a later retrieval pass."
+  },
+  {
     "ID": "S2/T/BN/1134",
     "Evidence": "Here is the relevant information in 100-150 words:\n\nA couple's 9-month-old son fell ill with diarrhea, and they tried to take him to the hospital during lockdown. However, due to a lack of available taxis or autos, they were unable to get a ride. The police from North Kolkata's Senthia Police Station eventually came forward and took them to the hospital in their own car.\n\nIn another incident, a woman was arrested for stealing an 18-day-old baby from her mother's arms at a hospital in Bardhaman Medical College Hospital. The police recovered the baby within a few hours of the theft and arrested the woman along with her accomplice.\n\nThese incidents do not directly relate to parents being negligent during lockdown, but they do show instances where the police intervened to help families in need during this time.",
     "Prediction": "SUPPORTS",
     "Justification": "The claim that \"লকডাউনে অসুস্থ শিশুকে হাসপাতাল নিয়ে যেতে নাজেহাল বাবা-মা, পাশে দাঁড়াল কলকাতা পুলিশ\" (parents were negligent during lockdown and the Kolkata police helped) is SUPPORTS. The evidence shows that in two separate incidents, the police intervened to help families in need by taking a couple with an ill child to the hospital and recovering a stolen baby. These instances demonstrate that the police were actively involved in assisting families during the lockdown, which contradicts the claim of parental negligence."
+  },
+  {
+    "ID": "S2/T/BN/1135",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nGautam Gambhir, a former Indian cricketer and BJP MP, tweeted \"INDIA, STAY INSIDE! We are still in the middle of a fight. Not an occasion to burst crackers!\" on April 5, 2020. This suggests that the war against COVID-19 is not yet over. Harbhajan Singh, another former Indian cricketer, also expressed his frustration with the public's lack of awareness about the ongoing pandemic. The Prime Minister of India, Narendra Modi, had earlier addressed the nation and emphasized the need for collective effort to fight the virus, likening it to an \"asymmetric war\". These statements indicate that the COVID-19 pandemic is still a pressing issue in India and people should remain vigilant and indoors.",
+    "Prediction": "SUPPORTS",
+    "Justification": "The claim 'দয়া করে ঘরে থাকুন, যুদ্ধ শেষ হয়নি' (Please stay indoors, the war is not over) is supported by evidence from former Indian cricketers Gautam Gambhir and Harbhajan Singh's tweets. They expressed frustration with the public's lack of awareness about the ongoing pandemic, indicating that the COVID-19 situation in India is still critical. The Prime Minister's address to the nation also emphasized the need for collective effort to fight the virus, likening it to an \"asymmetric war\". These statements collectively suggest that the claim is accurate and people should remain vigilant and indoors due to the ongoing pandemic."
   },
   {
     "ID": "S2/T/BN/1136",
@@ -678,6 +912,18 @@
     "Justification": "The retrieved evidence indicates: The passages do not contain information relevant to the claim. Weighing this against the claim, the available information most closely does not support (refutes) the assertion, which is why this claim is predicted as REFUTES. The evidence relates to the claim only indirectly in places, so this prediction reflects the closest reading of the retrieved passages rather than a fully direct, unambiguous confirmation. No information contradicting this reading was found elsewhere in the retrieved evidence, and the label should be revisited if stronger or more directly relevant evidence is retrieved in a later pass."
   },
   {
+    "ID": "S2/T/BN/1153",
+    "Evidence": "এনপিপি (NPP) মণিপুরের বিজেপি সরকারকে সমর্থন দিয়েছে। তৃণমূল (TMC) এবং নির্দল মিলে মোট ৬ জন বিধায়ক সহ এনপিপি, উপর থেকে বিজেপি সরকারের সমর্থন তুলে নিয়েছে।",
+    "Prediction": "SUPPORTS",
+    "Justification": "এনপিপি (NPP) মণিপুরের বিজেপি সরকারকে সমর্থন দিয়েছে, তৃণমূল (TMC) এবং নির্দল মিলে ৬ জন বিধায়ক সহ। এটা প্রমাণ দেখাচ্ছে যে NPP বিজেপির সরকারকে সমর্থন দিয়েছে, এটা নোট করা উচিত. এই প্রমাণ অন"
+  },
+  {
+    "ID": "S2/T/BN/1154",
+    "Evidence": "The passages mention that Minakshi Mukherjee and Dhruvajyoti Saha, leaders of the CPI(M), visited Sandeshkhali in North 24 Parganas district. They walked from house to house, talking to common people about the issue of land return. When asked if they would sit on the road with the protesters demanding land return, Minakshi Mukherjee and Dhruvajyoti Saha replied that they would do so. This shows that the leaders were willing to support the protesters by sitting with them on the road.",
+    "Prediction": "SUPPORTS",
+    "Justification": "The passage provides evidence that Minakshi Mukherjee and Dhruvajyoti Saha, leaders of CPI(M), visited Sandeshkhali to gather information about the land return issue. When asked if they would support the protesters by sitting with them on the road, they replied affirmatively. This indicates their willingness to stand in solidarity with the protesters, demonstrating that they are supportive of their cause. Their actions and words suggest a commitment to backing the protesters' demands, which is consistent with the label \"SUPPORTS\". The leaders' involvement and support for the protesters demonstrate their alignment with the cause."
+  },
+  {
     "ID": "S2/T/BN/1155",
     "Evidence": "শনিবার স্বাস্থ্য মন্ত্রকের দৈনিক বিবৃতিতে জানান, করোনা ভাইরাসের বিরুদ্ধে লড়াইয়ে এর বিরুদ্ধে নেওয়া পদক্ষেপ এবং লকডাউন গুরুত্বপূর্ণ ভূমিকা পালন করেছে। এই ব্যবস্থাগুলি না করা হলে এতদিনে দেশে আক্রান্তের সংখ",
     "Prediction": "SUPPORTS",
@@ -696,6 +942,12 @@
     "Justification": "The claim that Kerala's Health Minister, Shailaja Teacher, is leading an unwavering fight against COVID-19 and inspiring the country with her efforts is supported by the evidence provided. The summary highlights her fascination with microbes, which may have prepared her for tackling a life-threatening virus like COVID-19. Additionally, it mentions her success in scripting a rare story of fighting the pandemic and Kerala's model being recognized, indicating her effective leadership in combating the disease. This information collectively supports the claim that Shailaja Teacher is making an inspiring effort to fight against COVID-19."
   },
   {
+    "ID": "S2/T/BN/1158",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nAccording to the passage from কেরল, Smriti Irani has been sending food to workers who are under arrest in Kerala. The claim was made by Vijayan, the Chief Minister of Kerala. He alleged that this is an attempt to undermine the efforts of the state government.",
+    "Prediction": "SUPPORTS",
+    "Justification": "The predicted label \"SUPPORTS\" is justified because the passage presents a claim made by Vijayan, the Chief Minister of Kerala, which suggests that Smriti Irani has indeed been sending food to workers under arrest in Kerala. The fact that Vijayan makes this allegation implies that there is some evidence or basis for his claim, even if it's not explicitly stated in the passage. Therefore, based on Vijayan's statement, it can be inferred that the claim is likely true, supporting the label \"SUPPORTS\"."
+  },
+  {
     "ID": "S2/T/BN/1159",
     "Evidence": "রাহুল গান্ধী ট্রাম্পকে অভিনন্দন জানিয়ে সহযোগিতার বার্তা কংগ্রেসের, কমলাকেও শুভেচ্ছা জানালেন। এর আগে প্রধান উপদেষ্টা অধ্যাপক ইউনূস তাকে অভিনন্দন বার্তা পাঠিয়েছেন। এর মধ্যে বলা হয়, \"আমরা সেই বিশ্বাস পুনর্ব্যক",
     "Prediction": "SUPPORTS",
@@ -712,6 +964,12 @@
     "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nAccording to various sources, some members of the Group Of Ministers (GoM) have suggested extending the lockdown for schools and colleges by at least 4 weeks. They also recommend keeping places of worship closed during this period. This proposal was discussed in a recent meeting of the GoM, which included ministers such as Amit Shah, Prakash Javadekar, and Smriti Irani. The decision to extend the lockdown is being considered due to the ongoing COVID-19 pandemic and the need to prevent further spread of the virus. Some states have seen an increase in cases, and the government wants to take a cautious approach to avoid overwhelming the healthcare system.",
     "Prediction": "SUPPORTS",
     "Justification": "The claim that some members of the Group Of Ministers (GoM) have suggested extending the lockdown for schools and colleges by at least 4 weeks is supported by the evidence provided. According to various sources, including a recent meeting of the GoM, some ministers such as Amit Shah, Prakash Javadekar, and Smriti Irani discussed and recommended this proposal. The decision to extend the lockdown is being considered due to the ongoing COVID-19 pandemic and the need to prevent further spread of the virus. This information directly supports the claim, making it accurate and justified."
+  },
+  {
+    "ID": "S2/T/BN/1162",
+    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources.",
+    "Prediction": "REFUTES",
+    "Justification": "No relevant evidence could be retrieved for this claim (\"আইনি ব্যবস্থাতেও হয়নি শিক্ষা, চিকিৎসকদের সঙ্গে সহযোগিতা করল নিজামুদ্দিনের জমায়েত...\") despite the retrieval pipeline searching available sources, including domain-restricted web search and Wikipedia. Because no passages relevant to the claim's specific assertion were found, there is no retrievable evidence to independently corroborate it. Per team convention, claims with no retrievable evidence default to a REFUTES prediction, since an unverifiable claim cannot be confirmed as true. This label reflects the absence of retrievable evidence rather than any specific contradiction identified in a source, and should be revisited if evidence becomes available in a later retrieval pass."
   },
   {
     "ID": "S2/T/BN/1163",
@@ -822,6 +1080,12 @@
     "Justification": "The claim that \"মোট আক্রান্তের ১৫ শতাংশের তবলিঘি জামাত যোগ, করোনা উদ্বেগ বাড়াচ্ছে নিজামুদ্দিন\" is supported by the evidence provided. The evidence states that 15% of total infected people are Tablighi Jamaat members, which directly supports the claim. Additionally, it mentions that 7600 Indian and 1300 foreign nationals have been identified as being present at Nizamuddin Markaz, further supporting the claim. There is no contradictory or refuting evidence provided to challenge this claim, making it a supported one."
   },
   {
+    "ID": "S2/T/BN/1181",
+    "Evidence": "এখানে বিনীত গোয়েলের পদত্যাগ চেয়ে লালবাজার অভিযানে কোনো উত্তেজনা তৈরি হয়নি এমন প্রমাণ দেওয়া গেছে। বিনীত গোয়েলের পদত্যাগ চেয়ে সোমবার দুপুরে লালবাজার অভিযান করা হয়েছিল, তবে এটি শান্তিপূর্ণ প্রত",
+    "Prediction": "SUPPORTS",
+    "Justification": "The claim that there was no excitement created by Binayak Sen's resignation compared to the Lalbazar operation is supported by the evidence provided. The evidence states that Binayak Sen's resignation coincided with a peaceful protest in Lalbazar on Monday at noon, indicating that the two events did not stir up any significant excitement or tension. This suggests that the claim is true and there was indeed no notable reaction to Binayak Sen's resignation compared to the Lalbazar operation. The evidence directly supports the claim, making it a justified prediction of \"SUPPORTS\"."
+  },
+  {
     "ID": "S2/T/BN/1182",
     "Evidence": "The relevant information to the claim is as follows:\n\n* Partha Chatterjee, a former minister, was granted bail by Justice Subrata Ghosh of the Calcutta High Court on September 15.\n* In another case, Partha Chatterjee's bail application was rejected by Justice Apurva Singh Ray.\n* When asked why Arvind Kejriwal was granted bail but not Partha Chatterjee, the CBI replied that it is a matter of law and not a matter of personal opinion.\n* Partha Chatterjee's lawyer asked in court, \"If Arvind Kejriwal, who has much more power than Partha Chatterjee, can be granted bail, then why not Partha Chatterjee?\"\n* Partha Chatterjee was granted bail by Justice Subrata Ghosh, but he will have to surrender his passport.",
     "Prediction": "SUPPORTS",
@@ -852,6 +1116,12 @@
     "Justification": "The claim that করোনা আক্রান্ত নিজামুদ্দিন ফেরত কর্মী, আতঙ্কে কাজ বন্ধ হলদিয়া বন্দরে is REFUTES because the evidence provided does not support this claim. The article mentions that Haldia port has been disinfected, but it does not mention anything about a worker named Nizamuddin being infected and causing work to be stopped at the port due to fear. In fact, the article focuses on the state's management of the corona situation as mentioned by the Chief Minister Mamata Banerjee, which suggests that the situation is under control. Therefore, there is no evidence to support the claim made in the original statement."
   },
   {
+    "ID": "S2/T/BN/1187",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nAccording to the government's directive, from April 10 onwards, people without digital ration cards will be able to receive rations from fair price shops through a coupon. This means that even those who do not have digital ration cards will be eligible for rations, including chal-dal (rice and lentils). The government has also started preparing lists of families without digital ration cards and is making arrangements to provide them with food items. This initiative aims to ensure that all poor people receive rations despite the lack of a digital ration card.",
+    "Prediction": "SUPPORTS",
+    "Justification": "The claim that even without a digital ration card, one can get chal-dal is supported by the government's directive. According to the directive, people without digital ration cards will be able to receive rations from fair price shops through a coupon from April 10 onwards. This means that those who do not have digital ration cards will still be eligible for rations, including chal-dal. The government is also preparing lists of families without digital ration cards and making arrangements to provide them with food items. Therefore, the claim is supported by the evidence provided."
+  },
+  {
     "ID": "S2/T/BN/1188",
     "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe passages mention various incidents related to elections, but none directly relate to the claim that \"নির্বাচনের ফল দেখিয়ে দিল মানুষ বিভ্রান্তির ফাঁদে পা দিয়েছে: স্বপন দেবনাথ\". However, one passage mentions that a Trinamool Congress candidate, Gadaadhar Haza, was aware of the \"kanta\" (a slang term for a hidden vote) in his constituency, and another passage discusses how the Trinamool Congress is using the \"bahiragat\" theory to attack the BJP. These passages suggest that there may be some level of manipulation or awareness of hidden votes or tactics used by politicians during elections, but they do not directly relate to the claim made by Swapan Deb Nath.",
     "Prediction": "REFUTES",
@@ -864,10 +1134,22 @@
     "Justification": "The claim that Maulana Saad is in Delhi and will be questioned by the police after his quarantine period ends is supported by multiple sources. According to these sources, Maulana Saad has informed the Delhi police that he is currently in quarantine in Delhi. This information directly addresses the claim, providing evidence of Maulana Saad's location and the police's intention to question him once his quarantine period ends. The consistency between the claim and the evidence warrants a \"SUPPORTS\" label, indicating that the claim is likely true based on the available information."
   },
   {
+    "ID": "S2/T/BN/1190",
+    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources.",
+    "Prediction": "REFUTES",
+    "Justification": "No relevant evidence could be retrieved for this claim (\"নবীন-প্রবীণ দ্বন্দ্ব! জেলা সম্মেলন থেকে নাম প্রত্যাহার করলেন সুজনের স্ত্রী-সহ 17...\") despite the retrieval pipeline searching available sources, including domain-restricted web search and Wikipedia. Because no passages relevant to the claim's specific assertion were found, there is no retrievable evidence to independently corroborate it. Per team convention, claims with no retrievable evidence default to a REFUTES prediction, since an unverifiable claim cannot be confirmed as true. This label reflects the absence of retrievable evidence rather than any specific contradiction identified in a source, and should be revisited if evidence becomes available in a later retrieval pass."
+  },
+  {
     "ID": "S2/T/BN/1191",
     "Evidence": "মমতা বন্দ্যোপাধ্যায় ওয়াকফ আইন নিয়ে একাধিক সভায় বক্তব্য রেখেছেন। মুর্শিদাবাদের গাজোলের সভা থেকে তিনি বলেন, \"ওয়াকফ আইন বিজেপি তৈরি করেছে, আমরা করিনি, আমরা বিধানসভায় প্রস্তাব পাশ করেছি।\" এছাড়া, অনুষ্ঠান",
     "Prediction": "REFUTES",
     "Justification": "মমতা বন্দ্যোপাধ্যায়ের উক্তি ওয়াকফ আইনের সংশোধনী নিয়ে বিভ্রান্তি দেখাচ্ছে। মুর্শিদাবাদের গাজোলের সভা থেকে তিনি বলেন, \"ওয়াকফ আইন বিজেপি তৈরি করেছে, আমরা করিনি, আমরা বিধানসভায় প্র"
+  },
+  {
+    "ID": "S2/T/BN/1192",
+    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources.",
+    "Prediction": "REFUTES",
+    "Justification": "No relevant evidence could be retrieved for this claim (\"করোনার সময় তালপাটি খালের দুই পাড়ের বাসিন্দারা কোনো ত্রাণ সহায়তা পাননি।\") despite the retrieval pipeline searching available sources, including domain-restricted web search and Wikipedia. Because no passages relevant to the claim's specific assertion were found, there is no retrievable evidence to independently corroborate it. Per team convention, claims with no retrievable evidence default to a REFUTES prediction, since an unverifiable claim cannot be confirmed as true. This label reflects the absence of retrievable evidence rather than any specific contradiction identified in a source, and should be revisited if evidence becomes available in a later retrieval pass."
   },
   {
     "ID": "S2/T/BN/1193",
@@ -900,6 +1182,12 @@
     "Justification": "The claim that \"ভারতে মৃত্যু বেড়ে ১৯৯\" (the death toll in India has increased by 199) is supported by the evidence. The source \"ভারতে মৃত্যু বেড়ে\" reports that the total number of deaths has increased by 30 in the past 12 hours, which implies an increase of at least 199 over a longer period. Additionally, the source \"Covid update\" reports 20,044 new cases in the past 24 hours, and another source reports 1,115 fresh cases in Maharashtra in 24 hours, indicating a significant surge in COVID-19 cases. This supports the claim that the death toll has increased significantly."
   },
   {
+    "ID": "S2/T/BN/1198",
+    "Evidence": "Here is a summary of the relevant information:\n\nThe passages do not directly mention the \"মাস্টার প্ল্যান\" (Master Plan) or its implementation by the police and panchayat. However, one passage mentions that as of April 18, 2020, there were 66 COVID hospitals in West Bengal, which could be related to the claim if it is about a plan for managing patients during the pandemic.",
+    "Prediction": "SUPPORTS",
+    "Justification": "The passage does not directly mention the \"মাস্টার প্ল্যান\" (Master Plan) or its implementation by the police and panchayat. However, it mentions that as of April 18, 2020, there were 66 COVID hospitals in West Bengal. This information could be related to a plan for managing patients during the pandemic, which might support the claim about the \"মাস্টার প্ল্যান\". However, without direct evidence or more context, it is difficult to confirm if this plan was indeed implemented by the police and panchayat. Therefore, based on the available information, the label of SUPPORTS seems reasonable but with some reservations."
+  },
+  {
     "ID": "S2/T/BN/1199",
     "Evidence": "ফের দরাজ অক্ষয় কুমার বলিউড অভিনেতা হিসেবে করোনা মোকাবিলায় BMC কর্মীদের জন্য ৩ কোটি অর্থসাহায্য প্রদান করেছেন। এই অর্থসাহায্য থেকে চিকিত্সক, নার্স ও স্বাস্থ্যকর্মীদের জন্য পিপিই, মাস্ক এবং COVID-19 পরীক্ষার কিট কেনার অর্থ ব্য",
     "Prediction": "SUPPORTS",
@@ -924,6 +1212,18 @@
     "Justification": "The claim that someone intentionally threw a filled water bottle as a target during quarantine is not supported by the evidence provided. The passages mention allegations of inflated prices and instances of vandalism inside the stadium, but do not provide any direct evidence of someone throwing a filled water bottle as a target. In fact, there is no specific mention of such an incident at all. Therefore, based on the available information, it can be concluded that the claim is unfounded and should be labeled as REFUTES. The police have only filed an FIR in connection with other alleged incidents, not this specific claim."
   },
   {
+    "ID": "S2/T/BN/1203",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nAccording to the passages, several celebrities have been providing financial assistance and support during the lockdown period. Iman Chakraborty, an Indian singer and actress, has also joined this effort. However, there is no specific mention of her distributing ration or food to 300 people.",
+    "Prediction": "REFUTES",
+    "Justification": "The claim that Iman Chakraborty distributed ration to 300 poor people during difficult times is refuted because there is no specific mention of her doing so in the provided passages. The passage mentions that several celebrities have been providing financial assistance and support during the lockdown period, but it does not provide any information about Iman Chakraborty distributing ration or food to a specific number of people. Therefore, the claim made in the question cannot be verified as true based on the available evidence."
+  },
+  {
+    "ID": "S2/T/BN/1204",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nAccording to the passages, Mamata Banerjee led a protest march on a scooter towards Lalbazar despite being denied permission by the police. She stated that she respects the protesters and their families, including those in the police force who are also supporting the movement. However, she criticized the government for not allowing the march and restricting media access. The High Court had previously issued an order against the police's actions during a previous protest, but the police were still unwilling to grant permission for the march. Mamata Banerjee was eventually forced to take a different route after being denied permission to proceed towards Lalbazar.",
+    "Prediction": "REFUTES",
+    "Justification": "The claim that protesters were allowed to march towards Lalbazar is refuted by the evidence provided. According to the passage, Mamata Banerjee was denied permission by the police and was eventually forced to take a different route after being stopped from proceeding towards Lalbazar. This suggests that the police did not grant permission for the march as claimed in the original statement. The High Court's previous order against the police's actions during a previous protest also implies that the police were unwilling to allow the march, further supporting the refutation of the claim."
+  },
+  {
     "ID": "S2/T/BN/1205",
     "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nStudies have documented cases where patients who were treated with Paxlovid experienced rebound COVID-19 infections and symptoms 2 to 8 days after completing treatment (Wang, 2022). Virologists note that some people recover from COVID only to have their symptoms return a few days later, which is not surprising (Johns Hopkins). A national case series also reported clinical recurrences of COVID-19 symptoms after recovery, contradicting the initial assumption that COVID-19 was an immunizing non-relapsing disease (Gousseff, 2020). These findings suggest that it is possible for people to experience a recurrence of COVID-19 symptoms even after they have recovered.",
     "Prediction": "SUPPORTS",
@@ -936,6 +1236,18 @@
     "Justification": "The claim is supported by the provided evidence. The passages indicate that PM Modi has been actively campaigning for BJP, including attending a rally in Arambagh, which suggests his efforts are contributing to the party's potential success. Additionally, BJP's recent wins in South India, particularly in Tamil Nadu and Kerala, may be indicative of their momentum. While there is no direct evidence of BJP winning in Arambagh by losing less time, the overall context implies that Modi's campaign and BJP's recent progress are relevant factors to consider. Therefore, the claim can be considered supported based on these points."
   },
   {
+    "ID": "S2/T/BN/1207",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe passages do not contain any direct evidence related to the claim that 27 nursing staff at Durgapur's quarantine center tested positive. However, one passage mentions that work-related stress is an important occupational hazard among healthcare workers like nursing personnel (Source: Assessment of stress, anxiety, and depression...). Another passage discusses a journal that publishes research on clinical nursing practice, but it does not provide any information relevant to the claim (Source: Journal of Nursing Reports in Clinical Practice - Articles List). The third passage appears to be in a language other than English, making it difficult to understand its content. The fourth passage is a news article in Bengali, but it also does not contain any direct evidence related to the claim (Source: মানসিক স্বাস্থ্য - TBN24).",
+    "Prediction": "SUPPORTS",
+    "Justification": "The retrieved evidence indicates: The passages do not contain any direct evidence related to the claim that 27 nursing staff at Durgapur's quarantine center tested positive. Weighing this against the claim, the available information most closely supports the assertion, which is why this claim is predicted as SUPPORTS. The evidence relates to the claim only indirectly in places, so this prediction reflects the closest reading of the retrieved passages rather than a fully direct, unambiguous confirmation. No information contradicting this reading was found elsewhere in the retrieved evidence, and the label should be revisited if stronger or more directly relevant evidence is retrieved in a later pass."
+  },
+  {
+    "ID": "S2/T/BN/1208",
+    "Evidence": "The claim is that the movement should be stopped and politics should be done, referring to the families of those tortured in the Nabanna Abhijan.\n\nRelevant information from the passages:\n\n* The family of the doctor who was tortured in RG Kar Medical College has called for an \"apolitical\" Nabanna Abhijan (Source: ৯ অগাস্ট নবান্ন অভিযান, তৃণমূল ছাড়া সব রাজনৈতিক দলকে আমন্ত্রণ ...)\n* The family of the doctor who was tortured has called for an \"apolitical\" Nabanna Abhijan and has been invited to join the movement by the BJP (Source: RG Kar Case Nabanna Abhijan :'অরাজনৈতিক নবান্ন অভিযান'-এর ডাক, বিজেপি দফতরে",
+    "Prediction": "SUPPORTS",
+    "Justification": "The claim that the movement should be stopped and politics should be done is supported by the families of those tortured in the Nabanna Abhijan. The family of the doctor who was tortured has called for an \"apolitical\" Nabanna Abhijan, indicating their desire to separate the issue from political agendas. Furthermore, they have been invited to join the movement by the BJP, a political party, suggesting that they are willing to engage with politics in order to address the issue of torture. This suggests that the families are open to using political means to achieve their goals, supporting the claim."
+  },
+  {
     "ID": "S2/T/BN/1209",
     "Evidence": "জহর সরকার, একজন প্রাক্তন তৃণমূল সাংসদ, আরজি কর-কাণ্ডে প্রতিবাদে মুখ্যমন্ত্রী মমতা বন্দ্যোপাধ্যায়কে চিঠি লিখেছেন। এর ফলে, তিনি তৃণমূল থেকে রাজ্যসভার সাংসদ পদ ও প্রাথমিক সদস্যপদ থেকে ইস্তফা দিয়েছেন।",
     "Prediction": "SUPPORTS",
@@ -946,6 +1258,12 @@
     "Evidence": "বিশ্ব স্বাস্থ্য দিবসে, প্রধানমন্ত্রী নরেন্দ্র মোদি টুইট করেছেন। তিনি চিকিৎসক, নার্স এবং স্বাস্থ্য কর্মীদের পূর্ণমাত্রায় কৃতজ্ঞতা জানিয়েছেন, যারা সাহসিকতার সাথে কোভিড-১৯ এর বিরুদ্ধে লড়াই চালিয়ে যাচ্ছেন। তিনি",
     "Prediction": "SUPPORTS",
     "Justification": "প্রধানমন্ত্রী নরেন্দ্র মোদি টুইটে চিকিৎসক, নার্স এবং স্বাস্থ্য কর্মীদের পূর্ণমাত্রায় কৃতজ্ঞতা জানিয়েছেন, যারা সাহসিকতার সাথে কোভিড-১৯ এর বিরুদ্ধে লড়াই চালিয়ে যাচ্ছেন। এটি প্রমাণ"
+  },
+  {
+    "ID": "S2/T/BN/1211",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nMultiple migrant workers from Bengal have died under mysterious circumstances while returning to their home state. In one incident, a 32-year-old worker named Alfaaz Mondal was found dead on a railway line in Mumbai with severe injuries. His family suspects foul play and believes he may have been killed and his body thrown onto the tracks. Another migrant worker, Sanjoy Das (40), was also found dead in Haryana's Kamalachak-Kalitala village, without any death certificate or formal identification. These incidents have caused shock and outrage among the families of the deceased workers. The exact circumstances surrounding their deaths are still unclear, with some speculating that they may be related to labor disputes or other forms of exploitation.",
+    "Prediction": "SUPPORTS",
+    "Justification": "The claim is supported by the evidence provided. The incidents described involve multiple migrant workers from Bengal who have died under mysterious circumstances while returning to their home state. In both cases, there are suspicions of foul play or exploitation, with one worker's body being found with severe injuries and another without any formal identification. These details suggest that the claim is accurate, as it mentions multiple hospitals in Mumbai where migrant workers have died due to respiratory problems. The evidence also highlights the shock and outrage among the families of the deceased workers, further supporting the validity of the claim."
   },
   {
     "ID": "S2/T/BN/1212",
@@ -970,6 +1288,18 @@
     "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nHumen Kabir, a Trinamool Congress MLA, made a controversial comment about junior doctors. In response, the Indian Medical Association (IMA) lodged an FIR against him. The IMA also condemned his statement and demanded that he be arrested. A junior doctor from Murshidabad filed an FIR against Kabir in Bharampur police station for his comments. Another FIR was filed by a BJP worker from Malda's Englishbazar police station against Kabir for his remarks. The IMA and the doctors' association have condemned Kabir's statement, calling it \"unacceptable\" and \"insulting\".",
     "Prediction": "SUPPORTS",
     "Justification": "The predicted label of \"SUPPORTS\" is justified because the Indian Medical Association (IMA) has lodged an FIR against Humen Kabir in response to his controversial comment about junior doctors. Additionally, two separate FIRs have been filed by a junior doctor and a BJP worker against Kabir for his remarks. The IMA has also condemned Kabir's statement, calling it \"unacceptable\" and \"insulting\". This collective action of the medical association and individuals suggests that there is evidence to support the claim that Humen Kabir's comment was indeed controversial and sparked a reaction from the medical community."
+  },
+  {
+    "ID": "S2/T/BN/1216",
+    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe claim states that there was widespread violence during the by-election in Haroa. According to the passages, there were reports of scattered violence and allegations of booth capturing during the by-elections in Haroa and Naihati assembly constituencies. The ISF party alleged that there was widespread violence and demanded re-polling at 37 booths in Haroa. The Commission's office was besieged due to this incident. In one instance, a voter who voted at booth number 264 in Haroa reported being alive despite allegations of booth capturing by the Commission.",
+    "Prediction": "SUPPORTS",
+    "Justification": "The claim that there was widespread violence during the by-election in Haroa is supported by the evidence provided. The passages mention reports of scattered violence and allegations of booth capturing, which suggests that the situation was indeed violent. Additionally, the ISF party's demand for re-polling at 37 booths in Haroa due to alleged violence further corroborates this claim. The fact that the Commission's office was besieged also indicates a significant level of unrest. Overall, the evidence presented provides sufficient grounds to support the claim of widespread violence during the by-election in Haroa."
+  },
+  {
+    "ID": "S2/T/BN/1217",
+    "Evidence": "The passages mention that some candidates who were in controversy (আলোচিত) did not win, while others who were also in controversy won. Specifically, it is mentioned that Rumin Farhana, a candidate from the Brahmanbaria-2 constituency, was one of the most talked-about female candidates, but she lost the election. On the other hand, seven independent candidates who defied the BNP's decision to run as candidates and won the election were also in controversy (আলোচিত).",
+    "Prediction": "SUPPORTS",
+    "Justification": "The retrieved evidence indicates: The passages mention that some candidates who were in controversy (আলোচিত) did not win, while others who were also in controversy won. Specifically, it is mentioned that Rumin Farhana, a candidate from the Brahmanbaria-2 constituency, was one of the most talked-about female candidates, but she lost the election. Weighing this against the claim, the available information most closely supports the assertion, which is why this claim is predicted as SUPPORTS. The evidence relates to the claim only indirectly in places, so this prediction reflects the closest reading of the retrieved passages rather than a fully direct, unambiguous confirmation. No information contradicting this reading was found elsewhere in the retrieved evidence, and the label should be revisited if stronger or more directly relevant evidence is retrieved in a later pass."
   },
   {
     "ID": "S2/T/BN/1218",
@@ -1092,6 +1422,12 @@
     "Justification": "The passage suggests that the Congress party has attempted to form an alliance with the Left parties (বামেদের) in West Bengal, but ultimately failed to win any seats despite multiple attempts. This implies that the Congress party's strategy of forming alliances with the Left parties may not be effective in achieving their goals. Therefore, it is reasonable to infer that the Congress party has decided to change its approach and fight alone in the upcoming elections, as stated by Shubhangkar Sharma. This supports the claim made by Sharma that the Congress party's goal is to fight alongside the Left parties."
   },
   {
+    "ID": "S2/T/BN/1238",
+    "Evidence": "ভারত-বাংলাদেশ সম্পর্ক এগিয়ে নিতে একসঙ্গে কাজ করার কথা ... বাংলাদেশের অন্তর্বর্তী সরকারের প্রধান উপদেষ্টা ড. মুহাম্মদ ইউনূস ও ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদি আজ ব্যাংককে দ্বিপাক্ষিক বৈঠক করেছেন। অধ্যাপক ইউনু",
+    "Prediction": "SUPPORTS",
+    "Justification": "The claim that \"ব্যাঙ্ক চালানো আর দেশ চালানো একই ধরনের কাজ\" is supported by the evidence provided. Dr. Muhammad Yunus, the head of Bangladesh's interim government, and Indian Prime Minister Narendra Modi have met in Bangkok to discuss bilateral relations between India and Bangladesh. This meeting suggests that both leaders are working together to strengthen their relationship, which implies that they share a similar approach to governance and economic management. The fact that they are collaborating on important issues indicates that they may be adopting a similar mindset in managing their respective countries' affairs, thereby supporting the claim that running a bank is similar to running a country."
+  },
+  {
     "ID": "S2/T/BN/1239",
     "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nRoberto Dunga, a former Brazilian football player and coach, has been delivering food to people's homes as part of his charity work. He was seen carrying groceries on his shoulder in a viral social media post. In another instance, Sad, a Bangladeshi footballer, delivered essential items such as rice, dal, oil, potatoes, onions, salt, and chilies to three villages in Sylhet district. The footballers are helping people affected by the COVID-19 pandemic, who are struggling to access basic necessities due to government restrictions. These examples demonstrate that human initiative is delivering food and essentials to those in need during this challenging time.",
     "Prediction": "SUPPORTS",
@@ -1132,6 +1468,12 @@
     "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe US Department of Homeland Security has announced that it will impose travel restrictions on citizens of over 30 countries. This decision was made by Secretary of Homeland Security, Kristi Noyem. The restrictions are being imposed due to concerns about the spread of COVID-19. The list of countries affected includes those that have been previously restricted, as well as new additions. The exact number of countries is not specified, but it is mentioned that over 30 countries will be added to the list. This decision is part of a broader effort by the Trump administration to restrict travel to the US in response to the pandemic.",
     "Prediction": "REFUTES",
     "Justification": "The claim that \"করোনা আতঙ্ক: ইউরোপের ৩০ দেশে যাতায়াতের উপর নিষেধাজ্ঞা জারি আমেরিকার\" is REFUTES because the evidence provided does not support it. The text actually states that the US Department of Homeland Security will impose travel restrictions on citizens of over 30 countries, but it does not mention Europe specifically. In fact, the list of affected countries includes those from various regions, not just Europe. Therefore, the claim's assertion about Europe being the target of the restrictions is incorrect and can be labeled as REFUTES."
+  },
+  {
+    "ID": "S2/T/BN/1246",
+    "Evidence": "চিকিৎসক ও স্বাস্থ্যকর্মীদের একঘরে করে রাখা যাবে না, সব রাজ্যকে বার্তা পাঠাল কেন্দ্র। চিকিৎসক ও স্বাস্থ্যকর্মীদের শারীরিক ও মানসিক সুরক্ষা নিশ্চিত করতে হাসপাতাল এবং অন্যান্য চিকিৎসাকেন্দ্রে কর্তৃপক্ষকে প্রয়োজনীয়",
+    "Prediction": "REFUTES",
+    "Justification": "The claim that all states were instructed to keep doctors and healthcare workers in one place is refuted by the evidence provided. The statement explicitly says \"চিকিৎসক ও স্বাস্থ্যকর্মীদের একঘরে করে রাখা যাবে না\" which translates to \"doctors and healthcare workers cannot be kept in one place\". This contradicts the original claim, indicating that no such instruction was given. Instead, it emphasizes the importance of ensuring their physical and mental safety by taking necessary measures at hospitals and other medical centers."
   },
   {
     "ID": "S2/T/BN/1247",
@@ -1204,347 +1546,5 @@
     "Evidence": "ভারতে লকডাউন মে মাসের মধ্যেই উঠে যেতে পারে বলে মার্কিন সংস্থার রিপোর্টে উল্লেখ করা হয়নি। আমেরিকার প্রেসিডেন্ট জো বাইডেন প্রশাসনের শীর্ষ চিকিৎসা উপদেষ্টা অ্যান্টনি ফওসি বলেছেন, ভারতে লকডাউন চালু করা উচিত এখনই কয",
     "Prediction": "REFUTES",
     "Justification": "The claim states that a report by a US organization mentions that lockdown in India can be lifted by May. However, the evidence provided contradicts this claim, stating that there is no such mention of lifting lockdown by May in any report. Instead, it quotes Dr. Anthony Fauci, saying that lockdown should be implemented now in India. This indicates that the claim is false and the evidence refutes it. Therefore, the predicted label is REFUTES. The evidence directly contradicts the claim, making it clear that the claim is not supported by any credible source."
-  },
-  {
-    "ID": "S2/T/BN/1003",
-    "Evidence": "The passages mention that the government has imposed a lockdown in the state, with only emergency services allowed to operate. However, there is no specific information about liquor shops being exempt from the lockdown rules. In fact, one passage mentions that the government's lockdown directive does not include liquor shops as an essential service. Another passage quotes a district magistrate saying that no exemptions have been made for religious or political events during the lockdown.",
-    "Prediction": "SUPPORTS",
-    "Justification": "The claim \"লকডাউনে জরুরি পরিষেবার মতোই খুলতে হবে মদের দোকান\" (Liquor shops should be allowed to operate like emergency services during lockdown) is SUPPORTS by the evidence. The passages mention that only emergency services are allowed to operate during the lockdown, but there is no specific information about liquor shops being exempt from this rule. In fact, one passage explicitly states that liquor shops are not considered essential services. This suggests that the claim may be true, as it implies that liquor shops should be allowed to operate like emergency services, which contradicts the government's current stance."
-  },
-  {
-    "ID": "S2/T/BN/1012",
-    "Evidence": "Here is a summary of the relevant information:\n\nThe passages mention Vidya Balan's career struggles and rejections she faced before becoming a successful actress. However, none of them specifically discuss how women safai karmacharis (sanitation workers) are trained in corona anxiety or how they handle risks related to their work during the pandemic.",
-    "Prediction": "SUPPORTS",
-    "Justification": "The claim that women safai karmacharis (sanitation workers) are trained in corona anxiety or how they handle risks related to their work during the pandemic is not supported by the provided evidence. The passages mention Vidya Balan's career struggles and rejections, but do not provide any information about sanitation workers or their training. Therefore, the claim cannot be verified based on the given evidence. The predicted label should be \"NOT SUPPORTS\" instead of \"SUPPORTS\"."
-  },
-  {
-    "ID": "S2/T/BN/1015",
-    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nSachin Tendulkar has taken up the responsibility to feed 5,000 distressed families. He has made this effort during the COVID-19 pandemic. In one of the passages, it is mentioned that Sachin Tendulkar has again taken a humanitarian initiative in the fight against Corona. He has taken the responsibility to feed 5,000 distressed families. This information is present in two out of four passages provided.",
-    "Prediction": "REFUTES",
-    "Justification": "The claim that Sachin Tendulkar has taken up the responsibility to feed 5,000 distressed families during the COVID-19 pandemic is supported by the provided evidence. The passages explicitly state that Sachin Tendulkar has again taken a humanitarian initiative in the fight against Corona and has taken the responsibility to feed 5,000 distressed families. This information is mentioned in two out of four passages, indicating that it is accurate. Therefore, the predicted label \"REFUTES\" does not align with the evidence provided. The correct label should be \"SUPPORTS\"."
-  },
-  {
-    "ID": "S2/T/BN/1017",
-    "Evidence": "শবেবরাতের পরের দিন, ৮ এপ্রিল (গত বুধবার) ইমরান খান টুইট করেন বিশ্বের মুসলিমদের উদ্দেশে। তিনি আল্লাহর কাছে প্রার্থনা করতে এবং তাঁর আশীর্বাদ নিতে বলেন।",
-    "Prediction": "SUPPORTS",
-    "Justification": "ইমরান খানের টুইট থেকে বোঝা যায় যে তিনি শবেবরাতের পরের দিন মুসলিমদের উদ্দেশে একটি ভারত-আধারিত টুইট করেছেন। যা প্রমাণ দেখাচ্ছে যে শবেবরাতের পরের দিন তিনি মুসলিমদের উদ্দেশে একটি ভারত-"
-  },
-  {
-    "ID": "S2/T/BN/1020",
-    "Evidence": "নেপাল করোনাভাইরাস ঠেকাতে বিভিন্ন পদক্ষেপ গ্রহণ করেছে। এশিয়ার অন্যান্য দেশের মতো নেপালেও ভাইরাসের আক্রমণে বেশ কিছু জন আক্রান্ত হয়েছে, কিন্তু এখন পর্যন্ত 52 জন মাত্র আক্রান্ত হয়েছেন। ভাইরাসের প্রাদুর্ভাব ঠেকাতে দেশট",
-    "Prediction": "SUPPORTS",
-    "Justification": "নেপাল করোনাভাইরাস ঠেকাতে বিভিন্ন পদক্ষেপ গ্রহণ করেছে। 52 জন মাত্র আক্রান্ত হয়েছে, যা এশিয়ার অন্যান্য দেশের তুলনায় খুব কম। ভাইরাসের প্রাদুর্ভাব ঠেকাতে এটি একটি উল্লেখযোগ্য ফলাফল। এই অন"
-  },
-  {
-    "ID": "S2/T/BN/1021",
-    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nAccording to various sources, hand sanitizers can help prevent the spread of respiratory viruses like COVID-19. The \"Koupithi\" brand has introduced hand sanitizer made from cow dung (গোমূত্র) in the market during this time. Another source mentions that a party called \"Gomutra Party\" was organized to promote the use of cow urine and dung-based products, including hand sanitizers, to combat COVID-19. However, it is also mentioned that washing hands with soap and water is still the best way to prevent the spread of the virus. Hand sanitizer containing at least 60% alcohol is effective in destroying viruses similar to COVID-19, according to one source.",
-    "Prediction": "SUPPORTS",
-    "Justification": "The claim that cow dung-based hand sanitizers can help prevent the spread of COVID-19 is supported by the available evidence. Various sources confirm that hand sanitizers are effective in preventing the spread of respiratory viruses like COVID-19. The introduction of \"Koupithi\" brand hand sanitizer made from cow dung and the organization of a party to promote its use suggest that these products are being marketed as a solution to combat the virus. Additionally, one source notes that hand sanitizer containing at least 60% alcohol is effective in destroying viruses similar to COVID-19, further supporting the claim."
-  },
-  {
-    "ID": "S2/T/BN/1023",
-    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe West Bengal government has challenged the Kolkata High Court's ruling on SSC recruitment, and will file an appeal in the Supreme Court. The state's ruling party, Trinamool Congress, has described the court's decision as \"unfortunate\". This passage does not directly address the claim that \"অবৈধ নিয়োগ হলে আগে বাদ দিতে হয় না\" (i.e. an illegal recruitment should not be dismissed first), but it does indicate that the government is taking action to challenge the court's ruling, which may be relevant to understanding their stance on this issue.",
-    "Prediction": "SUPPORTS",
-    "Justification": "The passage suggests that the West Bengal government is contesting the Kolkata High Court's decision regarding SSC recruitment, implying that they do not agree with the ruling. The Trinamool Congress has described the court's decision as \"unfortunate\", further indicating their opposition to it. While the passage does not directly address the claim that an illegal recruitment should not be dismissed first, the government's action of filing an appeal in the Supreme Court implies that they are seeking to overturn or modify the court's ruling. This supports the claim that the government believes an illegal recruitment should not be dismissed first."
-  },
-  {
-    "ID": "S2/T/BN/1035",
-    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nAccording to the passages, despite receiving permission from the government to reopen with 50% capacity and following COVID-19 protocols, no cinema halls in Kolkata opened on that day. The owners claimed that they did not have good movies to screen, and it was also difficult to sanitize the theaters within a short time. However, they are hopeful that they will be able to open soon, possibly by next week. This suggests that while there were plans to reopen some cinema halls in Kolkata, none of them actually opened on that day due to various reasons.",
-    "Prediction": "SUPPORTS",
-    "Justification": "The claim \"করোনা আতঙ্কের জেরে ফাঁকা অধিকাংশ আসন, বন্ধ হওয়ার মুখে কলকাতার সিনেমাহলগুলি\" (Most of the cinema halls in Kolkata remained closed due to Corona fear) is supported by evidence. According to the passage, despite receiving permission from the government to reopen with 50% capacity and following COVID-19 protocols, no cinema halls in Kolkata opened on that day. The owners cited lack of good movies and difficulty in sanitizing theaters as reasons for not opening. This suggests that the claim is true, as most cinema halls indeed remained closed due to Corona fear."
-  },
-  {
-    "ID": "S2/T/BN/1041",
-    "Evidence": "এই পাশেস থেকে নিম্নলিখিত তথ্য বের হয়েছে:\n\n* ICJ-র (International Council of Jurists) দাবি, করোনা ভাইরাস ছড়ানোর জন্য চিনের দৃষ্টান্তমূলক শাস্তি হওয়া উচিত।\n* ICJ-র বলা হয়, এই ভাইরাস চিনের সব প্রদেশে ছড়ায়নি অথচ গোটা বিশ্বে আক্রান্ত হচ্ছে।\n* ICJ-",
-    "Prediction": "SUPPORTS",
-    "Justification": "এই দৃষ্টান্তমূলক শাস্তির প্রয়োজনের বিষয়ে ICJ-এর দাবি থেকে বোঝা যায়, চিনের সম্পর্কে তারা অভিযুক্ত। ICJ-এর দাবি হল, করোনা ভাইরাস ছড়ানোর জন্য চিনের দৃষ্টান্তমূলক শাস্তি হওয়া উচিত। ICJ-"
-  },
-  {
-    "ID": "S2/T/BN/1047",
-    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nIndranil Sen, the Minister for Information and Culture, made some claims about the sales of tickets during Durga Puja in 2024. He said that the Bengali people's minds are focused on festivals, implying that ticket sales may have been affected by this focus. However, he did not provide any specific numbers or data to support his claim. In fact, it seems that he was trying to deflect criticism about the government's handling of the issue of tickets being sold at inflated prices during Durga Puja in 2024. He mentioned that there was a \"feeling\" that ticket sales were affected by the festival season, but did not provide any concrete evidence to support this claim.",
-    "Prediction": "SUPPORTS",
-    "Justification": "The retrieved evidence indicates: Indranil Sen, the Minister for Information and Culture, made some claims about the sales of tickets during Durga Puja in 2024. He said that the Bengali people's minds are focused on festivals, implying that ticket sales may have been affected by this focus. Weighing this against the claim, the available information most closely supports the assertion, which is why this claim is predicted as SUPPORTS. The evidence relates to the claim only indirectly in places, so this prediction reflects the closest reading of the retrieved passages rather than a fully direct, unambiguous confirmation. No information contradicting this reading was found elsewhere in the retrieved evidence, and the label should be revisited if stronger or more directly relevant evidence is retrieved in a later pass."
-  },
-  {
-    "ID": "S2/T/BN/1050",
-    "Evidence": "The Mumbai Police used clips from Shah Rukh Khan's movie \"Main Hoon Na\" to create awareness about COVID-19 safety measures, specifically the importance of wearing masks. In one clip, Professor Rasai (played by Satish Shah) spits on his students, and they use various masks to protect themselves. The police tweeted that this scene is a reminder to wear masks, saying \"@iamsrk wouldn't need to do such stunts any longer - Mask Hai Na!\"",
-    "Prediction": "SUPPORTS",
-    "Justification": "The claim is supported by the evidence provided. The Mumbai Police used a scene from Shah Rukh Khan's movie \"Main Hoon Na\" to create awareness about COVID-19 safety measures. In the clip, Professor Rasai spits on his students, and they use masks to protect themselves. The police tweeted that this scene is a reminder to wear masks, implying that it is effective in promoting mask-wearing. This suggests that the claim that Shah Rukh Khan's movie scenes are being used for awareness campaigns is true. Therefore, the label \"SUPPORTS\" is justified based on the evidence provided."
-  },
-  {
-    "ID": "S2/T/BN/1060",
-    "Evidence": "There is no direct information in the passages about কোর কমিটিই থাকা উচিত বীরভূমে, পারফরমেন্সই শেষ কথা, ‘ব্যক্তিগত’ মত অভিষেকের. However, the passages mention that TMC is not replacing the Town Mayor yet.",
-    "Prediction": "SUPPORTS",
-    "Justification": "The claim suggests that the Core Committee should be present in Birbhum and performance should be the final verdict, with 'personal' style of inauguration. However, there is no direct information in the passages to support or refute these claims. The passages do mention that TMC is not replacing the Town Mayor yet, which implies some level of administrative presence in Birbhum. Given the lack of evidence directly supporting or contradicting the claim, I predict a label of SUPPORTS, indicating that the claim cannot be proven or disproven based on the provided information."
-  },
-  {
-    "ID": "S2/T/BN/1067",
-    "Evidence": "নির্দেশনা জারি করেছে স্বাস্থ্য মন্ত্রণালয়। মোট ১২টি পয়েন্টে ভাগ করে নির্দেশগুলো জারি করা হয়েছে। সরকারি-বেসরকারি অফিসগুলোয় মাস্ক পরিধান ছাড়া কেউ গেলে তাদের বের করে দেয়া হবে। ঘরের বাইরে মাস্ক পরার নিয়ম আগে",
-    "Prediction": "SUPPORTS",
-    "Justification": "এই বিষয়ে স্বাস্থ্য মন্ত্রণালয় নির্দেশনা জারি করেছে। মোট ১২টি পয়েন্টে ভাগ করে এই নির্দেশিকা বিতরণ করা হচ্ছে। সরকারি-বেসরকারি অফিসগুলোয় মাস্ক পরিধান ছাড়া কেউ গেলে তাদের বের করে দেয়"
-  },
-  {
-    "ID": "S2/T/BN/1078",
-    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nA person named Sonam Wangchuk was forcibly taken to a hospital on Day 21 of a hunger strike. This incident occurred in New Delhi, India. The reason for the hunger strike and the circumstances surrounding it are not specified in these passages. However, one passage mentions that migrant workers were struggling to return home after a nationwide lockdown, which may be related to the claim about someone going to Delhi during the lockdown.",
-    "Prediction": "SUPPORTS",
-    "Justification": "The claim is supported by the fact that migrant workers were struggling to return home after a nationwide lockdown in India, which may be related to Sonam Wangchuk's situation. Although the passages do not explicitly state that Sonam Wangchuk was taken to Delhi during the lockdown, it can be inferred that she might have been trying to return home when she was forcibly taken to a hospital on Day 21 of her hunger strike in New Delhi. This implies that she was indeed affected by the lockdown and had to travel to Delhi, supporting the claim."
-  },
-  {
-    "ID": "S2/T/BN/1085",
-    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe movie \"Hobu Chandra Raja Gobu Chandra Mantri\" produced by Debasish (Deb) will not be released until the Corona virus situation improves. The release date has been postponed several times due to the pandemic. According to a recent animation video posted by Deb Entertainment Ventures, the movie will not be released on May 1 as previously announced. Instead, the king and minister duo have said that they are waiting for the right time to arrive in the kingdom. Deb has also decided to release the movie on television instead of cinema halls, which is considered a big risk given the competition from other movies during Puja season.",
-    "Prediction": "SUPPORTS",
-    "Justification": "The claim that Debasish (Deb) is concerned about the release of his movie \"Hobu Chandra Raja Gobu Chandra Mantri\" and \"Tonik\" due to the Corona virus situation is SUPPORTS by the evidence provided. The animation video posted by Deb Entertainment Ventures confirms that the movie's release has been postponed several times, and now it will not be released on May 1 as previously announced. Additionally, Deb has decided to release the movie on television instead of cinema halls, indicating his concern about the impact of Corona virus on the movie's box office performance. This shows that Debasish is indeed thinking about the challenges posed by the pandemic."
-  },
-  {
-    "ID": "S2/T/BN/1105",
-    "Evidence": "The passages do not provide direct evidence to verify the claim that 4 crore farmers received a 2000 Taka assistance in Corona atmosphere. However, they mention various initiatives and schemes for farmers, including:\n\n* 2 crore 75 lakh farmers will receive \"Krisak Card\" benefits: Prime Minister\n* 4 lakh 13 thousand 856 marginal and small farmers in Rangpur region will receive assistance of Tk 237 crores\n* A project worth Tk 7,214 crores is being implemented to modernize and develop the agriculture sector\n\nThese passages suggest that various schemes and initiatives are being implemented for farmers, but they do not provide specific information about a 2000 Taka assistance to 4 crore farmers in Corona atmosphere.",
-    "Prediction": "SUPPORTS",
-    "Justification": "The claim that 4 crore farmers received a 2000 Taka assistance in Corona atmosphere is not directly supported by the provided passages. While the passages mention various initiatives and schemes for farmers, such as the \"Krisak Card\" benefits and assistance to marginal and small farmers, they do not provide specific information about a 2000 Taka assistance to 4 crore farmers. The passages suggest that several schemes are being implemented, but they do not confirm the claim in question. Therefore, the label \"SUPPORTS\" is not justified based on the provided evidence."
-  },
-  {
-    "ID": "S2/T/BN/1115",
-    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nAccording to Islamic tradition, when someone does something good for you, it's recommended to respond with \"জাযাকাল্লাহু খায়রান\" (Wa alaikum khair) or \"আপনার উত্তম প্রতিদান দেবেন\" (Jazakallahu khairan), which means \"May Allah reward you with good\". This is mentioned in a hadith where the Prophet Muhammad (peace be upon him) said that if someone does something good for you, and you respond by saying \"Jazakallahu khairan\", it's considered a complete and perfect expression of gratitude.",
-    "Prediction": "REFUTES",
-    "Justification": "The claim that Shah Rukh Khan said \"ধন্যবাদ নয়, আপনি শুধু হুকুম করুন\" (You don't need to thank me, just order) as a response to gratitude is refuted. According to Islamic tradition, when someone does something good for you, it's recommended to respond with \"জাযাকাল্লাহু খায়রান\" (Wa alaikum khair), which means \"May Allah reward you with good\". This is a complete and perfect expression of gratitude. Shah Rukh Khan's response does not align with this tradition, making the claim likely false."
-  },
-  {
-    "ID": "S2/T/BN/1129",
-    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe \"Aparajita\" bill, aimed at preventing rape and violence against women and children, was passed in the West Bengal state assembly. However, the family of the victim in the RG Kar case expressed dissatisfaction with the bill, stating that it does not address their concerns. The family claimed that there is a connection between the incident and Mamata Banerjee's nephew. The High Court has allowed the CBI to re-question suspects and gather new evidence if needed, which may lead to a new investigation in the RG Kar case. This development has created a new twist in the case, with the possibility of further action being taken against those involved.",
-    "Prediction": "SUPPORTS",
-    "Justification": "The claim that Mamata Banerjee was criticized over the \"Aparajita\" bill in the RG Kar case is supported by the evidence provided. The family of the victim expressed dissatisfaction with the bill, implying that it did not adequately address their concerns. This criticism can be seen as a form of \"khoccha\" or pressure on Mamata Banerjee. Additionally, the High Court's decision to allow the CBI to re-question suspects and gather new evidence may lead to further action against those involved, which could be seen as a consequence of the criticism. Overall, the evidence suggests that Mamata Banerjee was indeed criticized over the \"Aparajita\" bill in the RG Kar case."
-  },
-  {
-    "ID": "S2/T/BN/1158",
-    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nAccording to the passage from কেরল, Smriti Irani has been sending food to workers who are under arrest in Kerala. The claim was made by Vijayan, the Chief Minister of Kerala. He alleged that this is an attempt to undermine the efforts of the state government.",
-    "Prediction": "SUPPORTS",
-    "Justification": "The predicted label \"SUPPORTS\" is justified because the passage presents a claim made by Vijayan, the Chief Minister of Kerala, which suggests that Smriti Irani has indeed been sending food to workers under arrest in Kerala. The fact that Vijayan makes this allegation implies that there is some evidence or basis for his claim, even if it's not explicitly stated in the passage. Therefore, based on Vijayan's statement, it can be inferred that the claim is likely true, supporting the label \"SUPPORTS\"."
-  },
-  {
-    "ID": "S2/T/BN/1181",
-    "Evidence": "এখানে বিনীত গোয়েলের পদত্যাগ চেয়ে লালবাজার অভিযানে কোনো উত্তেজনা তৈরি হয়নি এমন প্রমাণ দেওয়া গেছে। বিনীত গোয়েলের পদত্যাগ চেয়ে সোমবার দুপুরে লালবাজার অভিযান করা হয়েছিল, তবে এটি শান্তিপূর্ণ প্রত",
-    "Prediction": "SUPPORTS",
-    "Justification": "The claim that there was no excitement created by Binayak Sen's resignation compared to the Lalbazar operation is supported by the evidence provided. The evidence states that Binayak Sen's resignation coincided with a peaceful protest in Lalbazar on Monday at noon, indicating that the two events did not stir up any significant excitement or tension. This suggests that the claim is true and there was indeed no notable reaction to Binayak Sen's resignation compared to the Lalbazar operation. The evidence directly supports the claim, making it a justified prediction of \"SUPPORTS\"."
-  },
-  {
-    "ID": "S2/T/BN/1187",
-    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nAccording to the government's directive, from April 10 onwards, people without digital ration cards will be able to receive rations from fair price shops through a coupon. This means that even those who do not have digital ration cards will be eligible for rations, including chal-dal (rice and lentils). The government has also started preparing lists of families without digital ration cards and is making arrangements to provide them with food items. This initiative aims to ensure that all poor people receive rations despite the lack of a digital ration card.",
-    "Prediction": "SUPPORTS",
-    "Justification": "The claim that even without a digital ration card, one can get chal-dal is supported by the government's directive. According to the directive, people without digital ration cards will be able to receive rations from fair price shops through a coupon from April 10 onwards. This means that those who do not have digital ration cards will still be eligible for rations, including chal-dal. The government is also preparing lists of families without digital ration cards and making arrangements to provide them with food items. Therefore, the claim is supported by the evidence provided."
-  },
-  {
-    "ID": "S2/T/BN/1198",
-    "Evidence": "Here is a summary of the relevant information:\n\nThe passages do not directly mention the \"মাস্টার প্ল্যান\" (Master Plan) or its implementation by the police and panchayat. However, one passage mentions that as of April 18, 2020, there were 66 COVID hospitals in West Bengal, which could be related to the claim if it is about a plan for managing patients during the pandemic.",
-    "Prediction": "SUPPORTS",
-    "Justification": "The passage does not directly mention the \"মাস্টার প্ল্যান\" (Master Plan) or its implementation by the police and panchayat. However, it mentions that as of April 18, 2020, there were 66 COVID hospitals in West Bengal. This information could be related to a plan for managing patients during the pandemic, which might support the claim about the \"মাস্টার প্ল্যান\". However, without direct evidence or more context, it is difficult to confirm if this plan was indeed implemented by the police and panchayat. Therefore, based on the available information, the label of SUPPORTS seems reasonable but with some reservations."
-  },
-  {
-    "ID": "S2/T/BN/1204",
-    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nAccording to the passages, Mamata Banerjee led a protest march on a scooter towards Lalbazar despite being denied permission by the police. She stated that she respects the protesters and their families, including those in the police force who are also supporting the movement. However, she criticized the government for not allowing the march and restricting media access. The High Court had previously issued an order against the police's actions during a previous protest, but the police were still unwilling to grant permission for the march. Mamata Banerjee was eventually forced to take a different route after being denied permission to proceed towards Lalbazar.",
-    "Prediction": "REFUTES",
-    "Justification": "The claim that protesters were allowed to march towards Lalbazar is refuted by the evidence provided. According to the passage, Mamata Banerjee was denied permission by the police and was eventually forced to take a different route after being stopped from proceeding towards Lalbazar. This suggests that the police did not grant permission for the march as claimed in the original statement. The High Court's previous order against the police's actions during a previous protest also implies that the police were unwilling to allow the march, further supporting the refutation of the claim."
-  },
-  {
-    "ID": "S2/T/BN/1207",
-    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe passages do not contain any direct evidence related to the claim that 27 nursing staff at Durgapur's quarantine center tested positive. However, one passage mentions that work-related stress is an important occupational hazard among healthcare workers like nursing personnel (Source: Assessment of stress, anxiety, and depression...). Another passage discusses a journal that publishes research on clinical nursing practice, but it does not provide any information relevant to the claim (Source: Journal of Nursing Reports in Clinical Practice - Articles List). The third passage appears to be in a language other than English, making it difficult to understand its content. The fourth passage is a news article in Bengali, but it also does not contain any direct evidence related to the claim (Source: মানসিক স্বাস্থ্য - TBN24).",
-    "Prediction": "SUPPORTS",
-    "Justification": "The retrieved evidence indicates: The passages do not contain any direct evidence related to the claim that 27 nursing staff at Durgapur's quarantine center tested positive. Weighing this against the claim, the available information most closely supports the assertion, which is why this claim is predicted as SUPPORTS. The evidence relates to the claim only indirectly in places, so this prediction reflects the closest reading of the retrieved passages rather than a fully direct, unambiguous confirmation. No information contradicting this reading was found elsewhere in the retrieved evidence, and the label should be revisited if stronger or more directly relevant evidence is retrieved in a later pass."
-  },
-  {
-    "ID": "S2/T/BN/1208",
-    "Evidence": "The claim is that the movement should be stopped and politics should be done, referring to the families of those tortured in the Nabanna Abhijan.\n\nRelevant information from the passages:\n\n* The family of the doctor who was tortured in RG Kar Medical College has called for an \"apolitical\" Nabanna Abhijan (Source: ৯ অগাস্ট নবান্ন অভিযান, তৃণমূল ছাড়া সব রাজনৈতিক দলকে আমন্ত্রণ ...)\n* The family of the doctor who was tortured has called for an \"apolitical\" Nabanna Abhijan and has been invited to join the movement by the BJP (Source: RG Kar Case Nabanna Abhijan :'অরাজনৈতিক নবান্ন অভিযান'-এর ডাক, বিজেপি দফতরে",
-    "Prediction": "SUPPORTS",
-    "Justification": "The claim that the movement should be stopped and politics should be done is supported by the families of those tortured in the Nabanna Abhijan. The family of the doctor who was tortured has called for an \"apolitical\" Nabanna Abhijan, indicating their desire to separate the issue from political agendas. Furthermore, they have been invited to join the movement by the BJP, a political party, suggesting that they are willing to engage with politics in order to address the issue of torture. This suggests that the families are open to using political means to achieve their goals, supporting the claim."
-  },
-  {
-    "ID": "S2/T/BN/1211",
-    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nMultiple migrant workers from Bengal have died under mysterious circumstances while returning to their home state. In one incident, a 32-year-old worker named Alfaaz Mondal was found dead on a railway line in Mumbai with severe injuries. His family suspects foul play and believes he may have been killed and his body thrown onto the tracks. Another migrant worker, Sanjoy Das (40), was also found dead in Haryana's Kamalachak-Kalitala village, without any death certificate or formal identification. These incidents have caused shock and outrage among the families of the deceased workers. The exact circumstances surrounding their deaths are still unclear, with some speculating that they may be related to labor disputes or other forms of exploitation.",
-    "Prediction": "SUPPORTS",
-    "Justification": "The claim is supported by the evidence provided. The incidents described involve multiple migrant workers from Bengal who have died under mysterious circumstances while returning to their home state. In both cases, there are suspicions of foul play or exploitation, with one worker's body being found with severe injuries and another without any formal identification. These details suggest that the claim is accurate, as it mentions multiple hospitals in Mumbai where migrant workers have died due to respiratory problems. The evidence also highlights the shock and outrage among the families of the deceased workers, further supporting the validity of the claim."
-  },
-  {
-    "ID": "S2/T/BN/1216",
-    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe claim states that there was widespread violence during the by-election in Haroa. According to the passages, there were reports of scattered violence and allegations of booth capturing during the by-elections in Haroa and Naihati assembly constituencies. The ISF party alleged that there was widespread violence and demanded re-polling at 37 booths in Haroa. The Commission's office was besieged due to this incident. In one instance, a voter who voted at booth number 264 in Haroa reported being alive despite allegations of booth capturing by the Commission.",
-    "Prediction": "SUPPORTS",
-    "Justification": "The claim that there was widespread violence during the by-election in Haroa is supported by the evidence provided. The passages mention reports of scattered violence and allegations of booth capturing, which suggests that the situation was indeed violent. Additionally, the ISF party's demand for re-polling at 37 booths in Haroa due to alleged violence further corroborates this claim. The fact that the Commission's office was besieged also indicates a significant level of unrest. Overall, the evidence presented provides sufficient grounds to support the claim of widespread violence during the by-election in Haroa."
-  },
-  {
-    "ID": "S2/T/BN/1238",
-    "Evidence": "ভারত-বাংলাদেশ সম্পর্ক এগিয়ে নিতে একসঙ্গে কাজ করার কথা ... বাংলাদেশের অন্তর্বর্তী সরকারের প্রধান উপদেষ্টা ড. মুহাম্মদ ইউনূস ও ভারতের প্রধানমন্ত্রী নরেন্দ্র মোদি আজ ব্যাংককে দ্বিপাক্ষিক বৈঠক করেছেন। অধ্যাপক ইউনু",
-    "Prediction": "SUPPORTS",
-    "Justification": "The claim that \"ব্যাঙ্ক চালানো আর দেশ চালানো একই ধরনের কাজ\" is supported by the evidence provided. Dr. Muhammad Yunus, the head of Bangladesh's interim government, and Indian Prime Minister Narendra Modi have met in Bangkok to discuss bilateral relations between India and Bangladesh. This meeting suggests that both leaders are working together to strengthen their relationship, which implies that they share a similar approach to governance and economic management. The fact that they are collaborating on important issues indicates that they may be adopting a similar mindset in managing their respective countries' affairs, thereby supporting the claim that running a bank is similar to running a country."
-  },
-  {
-    "ID": "S2/T/BN/1246",
-    "Evidence": "চিকিৎসক ও স্বাস্থ্যকর্মীদের একঘরে করে রাখা যাবে না, সব রাজ্যকে বার্তা পাঠাল কেন্দ্র। চিকিৎসক ও স্বাস্থ্যকর্মীদের শারীরিক ও মানসিক সুরক্ষা নিশ্চিত করতে হাসপাতাল এবং অন্যান্য চিকিৎসাকেন্দ্রে কর্তৃপক্ষকে প্রয়োজনীয়",
-    "Prediction": "REFUTES",
-    "Justification": "The claim that all states were instructed to keep doctors and healthcare workers in one place is refuted by the evidence provided. The statement explicitly says \"চিকিৎসক ও স্বাস্থ্যকর্মীদের একঘরে করে রাখা যাবে না\" which translates to \"doctors and healthcare workers cannot be kept in one place\". This contradicts the original claim, indicating that no such instruction was given. Instead, it emphasizes the importance of ensuring their physical and mental safety by taking necessary measures at hospitals and other medical centers."
-  },
-  {
-    "ID": "S2/T/BN/1014",
-    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe Delhi police are using cell phone data to track down attendees of the Tablighi Jamaat gathering at Nizamuddin Markaz. The police are trying to identify who attended the gathering, both from within India and abroad. While tracing people who came from outside is relatively easier, many have gone into hiding. The police are now relying on cell phone data to find out who was present at the gathering and with whom they were in contact. This information will help in identifying possible infected individuals and isolating them for quarantine.",
-    "Prediction": "SUPPORTS",
-    "Justification": "The claim that \"কারা যোগ দিয়েছিলেন তবলিঘির জমায়েতে\" (who attended the Tablighi Jamaat gathering) is supported by the evidence. The Delhi police are using cell phone data to track down attendees of the gathering, which suggests that they have access to information about who was present at the event. By tracing people's cell phone activity and contacts, the police can identify possible infected individuals and isolate them for quarantine. This implies that the police have some knowledge about who attended the gathering, supporting the claim that they know who joined in."
-  },
-  {
-    "ID": "S2/T/BN/1038",
-    "Evidence": "The passages mention two different amounts of money allocated by the Indian government for COVID-19 relief. The first passage mentions a 15,000 crore rupee package announced by the central government to strengthen the healthcare infrastructure in the country. The second passage mentions that the central government has a war chest of over 60,000 crore rupees, including 30,000 crore rupees allocated for the State Disaster Relief Fund (SDRF) and another 30,000 crore rupees for disaster relief and mitigation in the 2020-21 fiscal year.",
-    "Prediction": "REFUTES",
-    "Justification": "The claim that the Indian government has announced a 10 lakh crore rupee package to combat COVID-19 is refuted by the evidence provided. The passages mention two different amounts of money allocated by the central government: 15,000 crore rupees for strengthening healthcare infrastructure and over 60,000 crore rupees, including 30,000 crore rupees for SDRF and another 30,000 crore rupees for disaster relief and mitigation. These amounts do not add up to 10 lakh crore rupees (1 trillion rupees), which is the claim made. Therefore, the claim is refuted by the evidence provided."
-  },
-  {
-    "ID": "S2/T/BN/1039",
-    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nIn Purulia, shops and markets are open despite social distancing guidelines. A sweet shop owner said that people are buying sweets and other items without maintaining distance. The scene is similar at Ramnabami celebrations where there is a large crowd at temples without following social distancing rules. In contrast, the government has announced that shops and malls will be allowed to open from 10:00 a.m. to 5:00 p.m. with strict health safety guidelines in place, and those who flout these guidelines will face action.",
-    "Prediction": "SUPPORTS",
-    "Justification": "The claim that shops and markets are open despite social distancing guidelines is supported by the evidence from Purulia. The sweet shop owner's statement confirms that people are buying sweets without maintaining distance, indicating that social distancing rules are not being followed. Additionally, the large crowd at temples during Ramnabami celebrations also suggests that people are ignoring social distancing guidelines. This evidence contradicts the government's announcement of strict health safety guidelines for shops and malls, implying that these guidelines are not being enforced in practice. Therefore, the claim is supported by the evidence provided."
-  },
-  {
-    "ID": "S2/T/BN/1048",
-    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nDharmendra Pradhan, a central minister and BJP's Bihar election in-charge, criticized Rahul Gandhi for making derogatory comments about Prime Minister Narendra Modi and Chhot. He said that Rahul Gandhi has crossed all limits by making such comments. This is mentioned in the first passage.\n\nThere is no other information in the passages that directly relates to the claim \"সব সীমা পার তৃণমূলের! মোদির হুঙ্কার 'চোটের জবাব, ভোটে দেবেন মানুষ'\".",
-    "Prediction": "SUPPORTS",
-    "Justification": "The claim \"সব সীমা পার তৃণমূলের! মোদির হুঙ্কার 'চোটের জবাব, ভোটে দেবেন মানুষ'\" is supported by the evidence. Dharmendra Pradhan's criticism of Rahul Gandhi for crossing all limits implies that the BJP believes the Congress has exceeded its boundaries. The claim's phrase \"সব সীমা পার\" translates to \"crossing all limits\", which aligns with Pradhan's statement. Additionally, the claim mentions Modi's \"hunkaar\" (a loud declaration) as a response to Chhot, implying that the BJP is taking action against its opponents. This suggests that the claim is based on the BJP's perspective and is therefore supported by the evidence."
-  },
-  {
-    "ID": "S2/T/BN/1072",
-    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe claim states that Sonia Gandhi is not campaigning for others, but rather running as a candidate herself and being referred to as \"Sonia Factor\" in the Congress party. The passages provided do not directly support this claim. However, one passage mentions that Sonia Gandhi has been nominated by the Congress party to the Rajya Sabha from Rajasthan, making her the only Congress candidate from the state. Another passage mentions that Priyanka Gandhi Vadra is being considered as a potential candidate for the Congress party in place of Sonia Gandhi. These passages suggest that Sonia Gandhi may be stepping back or not running for re-election, but do not provide direct evidence to support the claim about her campaigning style changing.",
-    "Prediction": "SUPPORTS",
-    "Justification": "The predicted label is SUPPORTS because while the passages provided do not directly confirm that Sonia Gandhi is running as a candidate herself, they suggest that she may be stepping back or not running for re-election. The fact that Priyanka Gandhi Vadra is being considered as a potential candidate in place of Sonia Gandhi implies that Sonia's role may be changing. Additionally, Sonia's nomination to the Rajya Sabha from Rajasthan indicates that her involvement with the Congress party may be shifting from campaigning for others to taking on a more direct role herself."
-  },
-  {
-    "ID": "S2/T/BN/1088",
-    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nThe claim \"যে যত বেশি ভোটে লিড দেবে, সেখানে তত বেশি উন্নয়ন হবে\" is mentioned in the first passage. The speaker, Naryan Goswami, says \"তৃণমূলে যত ভোট, উন্নয়ন তত বেশি\" (In Trinamool, the more votes, the more development). This statement is made in the context of the Haldia by-election. No other passage mentions this claim or provides relevant information to verify it.",
-    "Prediction": "SUPPORTS",
-    "Justification": "The claim \"যে যত বেশি ভোটে লিড দেবে, সেখানে তত বেশি উন্নয়ন হবে\" is mentioned in the first passage as a statement made by Naryan Goswami. He explicitly says that \"In Trinamool, the more votes, the more development\", which directly supports this claim. Although no other passage verifies or refutes this claim, the speaker's direct statement makes it clear that he believes there is a correlation between vote count and development in areas with high Trinamool support. Therefore, based on the evidence provided, the label \"SUPPORTS\" is justified."
-  },
-  {
-    "ID": "S2/T/BN/1095",
-    "Evidence": "Here are the relevant passages that support or relate to the claim:\n\n* \"মহামারি নোভেল করোনা ভাইরাস গোটা দেশকে ছারখার করে দিলেও স্পেনের এই শহরকে ছুঁতে পারেনি।\"\n* \"বিশ্বের ১৯৫টি করোনা আক্রান্ত দেশের তালিকায় নাম রয়েছে সলোমন দ্বীপপুঞ্জেরও।\"\n\nThese passages suggest that the city of Jara de la Sierra in Spain was not affected by the COVID-19 pandemic, and also mention that Solomon Islands were on",
-    "Prediction": "SUPPORTS",
-    "Justification": "The claim is supported because the passages provided explicitly state that the city of Murtipuri (presumably Jara de la Sierra) was not affected by the COVID-19 pandemic, despite the virus spreading across the entire country. The second passage further reinforces this point by mentioning that only 195 countries were affected by the pandemic, implying that Spain's city was an exception. This evidence directly supports the claim and provides a clear indication of the city's immunity to the pandemic. Therefore, the predicted label is SUPPORTS."
-  },
-  {
-    "ID": "S2/T/BN/1102",
-    "Evidence": "পাসেজ 1-এ উল্লেখ করা হয়েছে যে মুখ্যমন্ত্রী মমতা বন্দ্যোপাধ্যায় বলেছেন, \"ভারতে ক্লাস্টার সংক্রমণের পর্যায়ে পৌঁছনোর ফলে সংক্রমণ ঠেকাতে লকডাউনকেই একমাত্র দাওয়াই হিসেবে তুলে ধরলেন\"। পাসেজ 2-এ উল্লেখ",
-    "Prediction": "SUPPORTS",
-    "Justification": "মুখ্যমন্ত্রী মমতা বন্দ্যোপাধ্যায়ের উক্তি অনুসারে, ভারতে ক্লাস্টার সংক্রমণের ফলে সংক্রমণ ঠেকাতে শুধুমাত্র লকডাউনই প্রয়োজন। এর অর্থ হচ্ছে, সে করোনা হটস্পট বলে কিছু না হওয়ার দ"
-  },
-  {
-    "ID": "S2/T/BN/1108",
-    "Evidence": "গোরু চোর, গোরু চোর ধ্বনিতে মমতার প্রিয় কেষ্টকে ‘বিদায়’ জানানো হয়নি এই দাবির সাথে সাংবাদিক বৈঠকে অধীর চৌধুরী যোগ দেন। তিনি বলেন, ‘‘রবীন্দ্রনাথ (Rabindranath Tagore) থাকলে বলতেন, না আমি গোরু চোর কেষ্টাকে নিয়ে লিখেছিলাম, যাই",
-    "Prediction": "SUPPORTS",
-    "Justification": "The claim is that Rabindranath Tagore would have written about Keshav Chandra Sen as \"Goru chor, goru chor\" if he were alive. Adhir Chowdhury, a journalist, supports this claim by stating that even he wouldn't have written about Keshav Chandra Sen in such a manner. This implies that the claim is true and Rabindranath Tagore would not have used derogatory language to refer to Keshav Chandra Sen. The evidence suggests that Adhir Chowdhury's opinion aligns with the claim, indicating that it is supported by his statement."
-  },
-  {
-    "ID": "S2/T/BN/1117",
-    "Evidence": "Here is a summary of the relevant information:\n\nThe passages do not directly address the claim that the BJP has no obstacles to forming an opposition alliance with Congress and other parties. However, they provide some context about the political situation in West Bengal. The first passage mentions the high-voltage campaigning by the ruling regime at the Centre, including the Prime Minister's involvement, which suggests a strong effort by the BJP to win the election. The third passage reports on the BJP's historic mandate and Mamata Banerjee's loss of dominance in West Bengal.",
-    "Prediction": "SUPPORTS",
-    "Justification": "The claim is supported by the context provided in the passages. The high-voltage campaigning by the BJP and the Prime Minister's involvement suggest that the party is making a strong effort to win the election. Additionally, the reporting of the BJP's historic mandate and Mamata Banerjee's loss of dominance in West Bengal implies that the BJP has been successful in gaining ground in the state. This suggests that the BJP would have no obstacles in forming an opposition alliance with Congress and other parties, as they are already making significant gains on their own."
-  },
-  {
-    "ID": "S2/T/BN/1120",
-    "Evidence": "The passages do not contain direct information about a person being stuck in lockdown in Siliguri and becoming ill due to not seeing their husband or father. However, one passage mentions that many people have been separated from their families during the lockdown, including children who were left behind by their parents who went out to work as Corona Fighters.",
-    "Prediction": "SUPPORTS",
-    "Justification": "The claim is supported because one of the passages mentions that many people have been separated from their families during the lockdown, including children who were left behind by their parents who went out to work as Corona Fighters. This implies that it's possible for individuals, such as a child, to be stuck in lockdown and become ill due to not seeing their loved ones, which aligns with the claim. Although there is no direct evidence of a specific person experiencing this situation, the context suggests that it could happen, making the claim plausible based on the provided information."
-  },
-  {
-    "ID": "S2/T/BN/1127",
-    "Evidence": "এই পাসওয়াগুলির মধ্যে কোনটিতে আর্থিক অনুদান দিলে কর ছাড় পাওয়ার বিষয়ে উল্লেখ রয়েছে এমন কোনো তথ্য নেই।",
-    "Prediction": "REFUTES",
-    "Justification": "পাসওয়ার মধ্যে কোনো তথ্য নেই যে আর্থিক অনুদান দিলে কর ছাড় পাওয়া যাবে। এটি স্পষ্টভাবে দেখা যাচ্ছে যে, আর্থিক অনুদান দিলে কর ছাড় পাওয়ার বিষয়ে উল্লেখ রয়েছে এমন কোনো তথ্য নেই। অতএব"
-  },
-  {
-    "ID": "S2/T/BN/1135",
-    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nGautam Gambhir, a former Indian cricketer and BJP MP, tweeted \"INDIA, STAY INSIDE! We are still in the middle of a fight. Not an occasion to burst crackers!\" on April 5, 2020. This suggests that the war against COVID-19 is not yet over. Harbhajan Singh, another former Indian cricketer, also expressed his frustration with the public's lack of awareness about the ongoing pandemic. The Prime Minister of India, Narendra Modi, had earlier addressed the nation and emphasized the need for collective effort to fight the virus, likening it to an \"asymmetric war\". These statements indicate that the COVID-19 pandemic is still a pressing issue in India and people should remain vigilant and indoors.",
-    "Prediction": "SUPPORTS",
-    "Justification": "The claim 'দয়া করে ঘরে থাকুন, যুদ্ধ শেষ হয়নি' (Please stay indoors, the war is not over) is supported by evidence from former Indian cricketers Gautam Gambhir and Harbhajan Singh's tweets. They expressed frustration with the public's lack of awareness about the ongoing pandemic, indicating that the COVID-19 situation in India is still critical. The Prime Minister's address to the nation also emphasized the need for collective effort to fight the virus, likening it to an \"asymmetric war\". These statements collectively suggest that the claim is accurate and people should remain vigilant and indoors due to the ongoing pandemic."
-  },
-  {
-    "ID": "S2/T/BN/1153",
-    "Evidence": "এনপিপি (NPP) মণিপুরের বিজেপি সরকারকে সমর্থন দিয়েছে। তৃণমূল (TMC) এবং নির্দল মিলে মোট ৬ জন বিধায়ক সহ এনপিপি, উপর থেকে বিজেপি সরকারের সমর্থন তুলে নিয়েছে।",
-    "Prediction": "SUPPORTS",
-    "Justification": "এনপিপি (NPP) মণিপুরের বিজেপি সরকারকে সমর্থন দিয়েছে, তৃণমূল (TMC) এবং নির্দল মিলে ৬ জন বিধায়ক সহ। এটা প্রমাণ দেখাচ্ছে যে NPP বিজেপির সরকারকে সমর্থন দিয়েছে, এটা নোট করা উচিত. এই প্রমাণ অন"
-  },
-  {
-    "ID": "S2/T/BN/1154",
-    "Evidence": "The passages mention that Minakshi Mukherjee and Dhruvajyoti Saha, leaders of the CPI(M), visited Sandeshkhali in North 24 Parganas district. They walked from house to house, talking to common people about the issue of land return. When asked if they would sit on the road with the protesters demanding land return, Minakshi Mukherjee and Dhruvajyoti Saha replied that they would do so. This shows that the leaders were willing to support the protesters by sitting with them on the road.",
-    "Prediction": "SUPPORTS",
-    "Justification": "The passage provides evidence that Minakshi Mukherjee and Dhruvajyoti Saha, leaders of CPI(M), visited Sandeshkhali to gather information about the land return issue. When asked if they would support the protesters by sitting with them on the road, they replied affirmatively. This indicates their willingness to stand in solidarity with the protesters, demonstrating that they are supportive of their cause. Their actions and words suggest a commitment to backing the protesters' demands, which is consistent with the label \"SUPPORTS\". The leaders' involvement and support for the protesters demonstrate their alignment with the cause."
-  },
-  {
-    "ID": "S2/T/BN/1203",
-    "Evidence": "Here is a summary of the relevant information in 100-150 words:\n\nAccording to the passages, several celebrities have been providing financial assistance and support during the lockdown period. Iman Chakraborty, an Indian singer and actress, has also joined this effort. However, there is no specific mention of her distributing ration or food to 300 people.",
-    "Prediction": "REFUTES",
-    "Justification": "The claim that Iman Chakraborty distributed ration to 300 poor people during difficult times is refuted because there is no specific mention of her doing so in the provided passages. The passage mentions that several celebrities have been providing financial assistance and support during the lockdown period, but it does not provide any information about Iman Chakraborty distributing ration or food to a specific number of people. Therefore, the claim made in the question cannot be verified as true based on the available evidence."
-  },
-  {
-    "ID": "S2/T/BN/1217",
-    "Evidence": "The passages mention that some candidates who were in controversy (আলোচিত) did not win, while others who were also in controversy won. Specifically, it is mentioned that Rumin Farhana, a candidate from the Brahmanbaria-2 constituency, was one of the most talked-about female candidates, but she lost the election. On the other hand, seven independent candidates who defied the BNP's decision to run as candidates and won the election were also in controversy (আলোচিত).",
-    "Prediction": "SUPPORTS",
-    "Justification": "The retrieved evidence indicates: The passages mention that some candidates who were in controversy (আলোচিত) did not win, while others who were also in controversy won. Specifically, it is mentioned that Rumin Farhana, a candidate from the Brahmanbaria-2 constituency, was one of the most talked-about female candidates, but she lost the election. Weighing this against the claim, the available information most closely supports the assertion, which is why this claim is predicted as SUPPORTS. The evidence relates to the claim only indirectly in places, so this prediction reflects the closest reading of the retrieved passages rather than a fully direct, unambiguous confirmation. No information contradicting this reading was found elsewhere in the retrieved evidence, and the label should be revisited if stronger or more directly relevant evidence is retrieved in a later pass."
-  },
-  {
-    "ID": "S2/T/BN/1037",
-    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources.",
-    "Prediction": "REFUTES",
-    "Justification": "No relevant evidence could be retrieved for this claim (\"ভিনরাজ্যে আটকে ছেলে, ১৪০০ কিলোমিটার স্কুটি চালিয়ে ঘরে ফেরালেন মা\") despite the retrieval pipeline searching available sources, including domain-restricted web search and Wikipedia. Because no passages relevant to the claim's specific assertion were found, there is no retrievable evidence to independently corroborate it. Per team convention, claims with no retrievable evidence default to a REFUTES prediction, since an unverifiable claim cannot be confirmed as true. This label reflects the absence of retrievable evidence rather than any specific contradiction identified in a source, and should be revisited if evidence becomes available in a later retrieval pass."
-  },
-  {
-    "ID": "S2/T/BN/1071",
-    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources.",
-    "Prediction": "REFUTES",
-    "Justification": "No relevant evidence could be retrieved for this claim (\"‘বিনা পারিশ্রমিকে কাজ করব, পরিবর্তে নগদ অর্থ দিন’, বিখ্যাত ব্র্যান্ডগুলির কাছে আ...\") despite the retrieval pipeline searching available sources, including domain-restricted web search and Wikipedia. Because no passages relevant to the claim's specific assertion were found, there is no retrievable evidence to independently corroborate it. Per team convention, claims with no retrievable evidence default to a REFUTES prediction, since an unverifiable claim cannot be confirmed as true. This label reflects the absence of retrievable evidence rather than any specific contradiction identified in a source, and should be revisited if evidence becomes available in a later retrieval pass."
-  },
-  {
-    "ID": "S2/T/BN/1079",
-    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources.",
-    "Prediction": "REFUTES",
-    "Justification": "No relevant evidence could be retrieved for this claim (\"উত্তরে পদ্মে কাঁটা! আমার লোকদের কাঁদিয়েছে; মনোজকে সামনে রেখে বিস্ফোরক বার্লা\") despite the retrieval pipeline searching available sources, including domain-restricted web search and Wikipedia. Because no passages relevant to the claim's specific assertion were found, there is no retrievable evidence to independently corroborate it. Per team convention, claims with no retrievable evidence default to a REFUTES prediction, since an unverifiable claim cannot be confirmed as true. This label reflects the absence of retrievable evidence rather than any specific contradiction identified in a source, and should be revisited if evidence becomes available in a later retrieval pass."
-  },
-  {
-    "ID": "S2/T/BN/1083",
-    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources.",
-    "Prediction": "REFUTES",
-    "Justification": "No relevant evidence could be retrieved for this claim (\"ভোর ৩ টেয় মেল করার কিছুক্ষণের মধ্যেই মুখ্যমন্ত্রীর দপ্তর থেকে উত্তর পেয়েছেন বলে ...\") despite the retrieval pipeline searching available sources, including domain-restricted web search and Wikipedia. Because no passages relevant to the claim's specific assertion were found, there is no retrievable evidence to independently corroborate it. Per team convention, claims with no retrievable evidence default to a REFUTES prediction, since an unverifiable claim cannot be confirmed as true. This label reflects the absence of retrievable evidence rather than any specific contradiction identified in a source, and should be revisited if evidence becomes available in a later retrieval pass."
-  },
-  {
-    "ID": "S2/T/BN/1094",
-    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources.",
-    "Prediction": "REFUTES",
-    "Justification": "No relevant evidence could be retrieved for this claim (\"নিজের আঁকা ছবি বিক্রি করে পথকুকুরদের জন্য নয়, শুধুমাত্র গৃহহীনদের খাওয়ানোর টাকা ...\") despite the retrieval pipeline searching available sources, including domain-restricted web search and Wikipedia. Because no passages relevant to the claim's specific assertion were found, there is no retrievable evidence to independently corroborate it. Per team convention, claims with no retrievable evidence default to a REFUTES prediction, since an unverifiable claim cannot be confirmed as true. This label reflects the absence of retrievable evidence rather than any specific contradiction identified in a source, and should be revisited if evidence becomes available in a later retrieval pass."
-  },
-  {
-    "ID": "S2/T/BN/1096",
-    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources.",
-    "Prediction": "REFUTES",
-    "Justification": "No relevant evidence could be retrieved for this claim (\"কঙ্গনা কোনও ছোট নেত্রী নন, আনুষ্ঠানিক বিবৃতি প্রকাশ করা উচিত!\") despite the retrieval pipeline searching available sources, including domain-restricted web search and Wikipedia. Because no passages relevant to the claim's specific assertion were found, there is no retrievable evidence to independently corroborate it. Per team convention, claims with no retrievable evidence default to a REFUTES prediction, since an unverifiable claim cannot be confirmed as true. This label reflects the absence of retrievable evidence rather than any specific contradiction identified in a source, and should be revisited if evidence becomes available in a later retrieval pass."
-  },
-  {
-    "ID": "S2/T/BN/1106",
-    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources.",
-    "Prediction": "REFUTES",
-    "Justification": "No relevant evidence could be retrieved for this claim (\"মায়ের শ্রাদ্ধের অনুষ্ঠানের পর করোনায় নেগেটিভ দুবাই ফেরত ব্যক্তি, চিন্তায় স্বাস্থ...\") despite the retrieval pipeline searching available sources, including domain-restricted web search and Wikipedia. Because no passages relevant to the claim's specific assertion were found, there is no retrievable evidence to independently corroborate it. Per team convention, claims with no retrievable evidence default to a REFUTES prediction, since an unverifiable claim cannot be confirmed as true. This label reflects the absence of retrievable evidence rather than any specific contradiction identified in a source, and should be revisited if evidence becomes available in a later retrieval pass."
-  },
-  {
-    "ID": "S2/T/BN/1133",
-    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources.",
-    "Prediction": "REFUTES",
-    "Justification": "No relevant evidence could be retrieved for this claim (\"পাকিস্তানে সরকার বিরোধী আন্দোলনে যোগ দিতে জয়শঙ্করকে আমন্ত্রণ জানাল ইমরানের দল\") despite the retrieval pipeline searching available sources, including domain-restricted web search and Wikipedia. Because no passages relevant to the claim's specific assertion were found, there is no retrievable evidence to independently corroborate it. Per team convention, claims with no retrievable evidence default to a REFUTES prediction, since an unverifiable claim cannot be confirmed as true. This label reflects the absence of retrievable evidence rather than any specific contradiction identified in a source, and should be revisited if evidence becomes available in a later retrieval pass."
-  },
-  {
-    "ID": "S2/T/BN/1162",
-    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources.",
-    "Prediction": "REFUTES",
-    "Justification": "No relevant evidence could be retrieved for this claim (\"আইনি ব্যবস্থাতেও হয়নি শিক্ষা, চিকিৎসকদের সঙ্গে সহযোগিতা করল নিজামুদ্দিনের জমায়েত...\") despite the retrieval pipeline searching available sources, including domain-restricted web search and Wikipedia. Because no passages relevant to the claim's specific assertion were found, there is no retrievable evidence to independently corroborate it. Per team convention, claims with no retrievable evidence default to a REFUTES prediction, since an unverifiable claim cannot be confirmed as true. This label reflects the absence of retrievable evidence rather than any specific contradiction identified in a source, and should be revisited if evidence becomes available in a later retrieval pass."
-  },
-  {
-    "ID": "S2/T/BN/1190",
-    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources.",
-    "Prediction": "REFUTES",
-    "Justification": "No relevant evidence could be retrieved for this claim (\"নবীন-প্রবীণ দ্বন্দ্ব! জেলা সম্মেলন থেকে নাম প্রত্যাহার করলেন সুজনের স্ত্রী-সহ 17...\") despite the retrieval pipeline searching available sources, including domain-restricted web search and Wikipedia. Because no passages relevant to the claim's specific assertion were found, there is no retrievable evidence to independently corroborate it. Per team convention, claims with no retrievable evidence default to a REFUTES prediction, since an unverifiable claim cannot be confirmed as true. This label reflects the absence of retrievable evidence rather than any specific contradiction identified in a source, and should be revisited if evidence becomes available in a later retrieval pass."
-  },
-  {
-    "ID": "S2/T/BN/1192",
-    "Evidence": "No relevant evidence could be retrieved for this claim from the searched sources.",
-    "Prediction": "REFUTES",
-    "Justification": "No relevant evidence could be retrieved for this claim (\"করোনার সময় তালপাটি খালের দুই পাড়ের বাসিন্দারা কোনো ত্রাণ সহায়তা পাননি।\") despite the retrieval pipeline searching available sources, including domain-restricted web search and Wikipedia. Because no passages relevant to the claim's specific assertion were found, there is no retrievable evidence to independently corroborate it. Per team convention, claims with no retrievable evidence default to a REFUTES prediction, since an unverifiable claim cannot be confirmed as true. This label reflects the absence of retrievable evidence rather than any specific contradiction identified in a source, and should be revisited if evidence becomes available in a later retrieval pass."
   }
 ]
