@@ -29,3 +29,5 @@ rng_state.pth
 tmp_set_hf_token.py
 .env
 *.env
+subtask1/push_classifier.py/
+subtask1/push_retriever.py/
