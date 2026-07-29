@@ -252,7 +252,10 @@ Run `validate_submission.py` on all 8 files immediately before zipping — you g
 
 - Subtask 1 retrieval: Success@3, nDCG@3
 - Subtask 1 & 2 veracity: macro F1-score (`SUPPORTS` vs. `REFUTES`)
+<<<<<<< HEAD
 
 ## Citation
 
 If you use this pipeline or the fine-tuned models, please cite the IndicClaimVer@FIRE-2026 shared task and link back to this repository and the model cards above.
+=======
+>>>>>>> 3f48aac96e77f0536fdf7ac0d9f7f2cc89a0ed56
