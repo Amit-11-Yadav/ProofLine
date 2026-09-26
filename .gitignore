@@ -1,6 +1,9 @@
 # Dataset
 data/
 
+# Models
+models/
+
 # Model checkpoints
 subtask1/finetuned_labse_retriever/
 subtask1/finetuned_mdeberta_classifier/
@@ -17,10 +20,34 @@ subtask2/*.json
 __pycache__/
 **/__pycache__/
 
+# Frontend build artifacts
+**/node_modules/
+**/dist/
+**/*.tsbuildinfo
+frontend/.git/
+
 # Torch checkpoints
 *.pt
 *.pth
 *.safetensors
+*.ckpt
+*.bin
+*.onnx
+*.h5
+*.hdf5
+*.pb
+*.model
+*.npy
+*.npz
+*.parquet
+*.arrow
+*.feather
+*.csv
+*.jsonl
+*.zip
+*.tar
+*.gz
+*.7z
 training_args.bin
 optimizer.pt
 scheduler.pt

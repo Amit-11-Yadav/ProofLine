@@ -1,71 +1,169 @@
-# IndicClaimVer@FIRE-2026 — Multilingual Claim Verification Pipeline
+# Live Claim Verifier
 
-A complete pipeline for **IndicClaimVer@FIRE-2026**, a shared task on claim verification and evidence retrieval across **English, Hindi, Bengali, and CodeMix**. This repo covers both subtasks end-to-end — from raw organizer data to validated submission files — with fine-tuned retrieval and classification models released on Hugging Face.
+A multilingual fact-checking pipeline for checking one claim against current web evidence. The system searches the live web, fetches and ranks relevant passages, and sends those passages directly to the trained local classifier. Ollama is optional and is only used for an explicitly requested CLI justification.
 
-> No baseline system was provided by the organizers for either subtask. Everything here — retriever, classifier, and the open-web evidence pipeline — was built from scratch on top of pretrained multilingual models.
+## Why Proofline
 
-## Trained Models
+- **Evidence, not just a verdict:** Each check presents an evidence summary and links to the sources behind the decision, so users can inspect what informed the result.
+- **Built for multilingual India:** Verify claims in English, Hindi, Bengali, and English-Hindi code-mixed (Hinglish) text.
+- **Voice-first accessibility:** Speak a claim instead of typing it, then listen to the verification result. ElevenLabs speech-to-text and text-to-speech make voice interaction available to people who prefer speaking or have difficulty typing or reading.
 
-| Model | Purpose | Base model | Link |
-|---|---|---|---|
-| `indicclaimver-labse-retriever` | Subtask 1 evidence retrieval (fine-tuned on claim → gold evidence pairs) | `sentence-transformers/LaBSE` | [HF Hub](https://huggingface.co/harshdevjha/indicclaimver-labse-retriever) |
-| `indicclaimver-mdeberta-classifier` | SUPPORTS/REFUTES veracity classification (used in both subtasks) | `mDeBERTa-v3-base-mnli-xnli` | [HF Hub](https://huggingface.co/harshdevjha/indicclaimver-mdeberta-classifier) |
+## Verdicts
 
-Both can be loaded directly:
+The public result has exactly one of these verdicts:
 
-```python
-# Retriever
-from sentence_transformers import SentenceTransformer
-retriever = SentenceTransformer("harshdevjha/indicclaimver-labse-retriever")
+- `true`: evidence supports the claim and classifier confidence is above the threshold.
+- `false`: evidence contradicts the claim and classifier confidence is above the threshold.
+- `needs_review`: evidence is missing, irrelevant, the classifier is uncertain, or its label is unknown.
 
-# Classifier
-from transformers import pipeline
-classify = pipeline("text-classification", model="harshdevjha/indicclaimver-mdeberta-classifier")
+The local classifier uses its support score to choose `true`, `false`, or
+`needs_review`. The displayed confidence is the model score, not a calibrated
+probability.
+
+## Pipeline
+
+```text
+claim
+  -> query generation
+  -> Serper web search + Wikipedia
+  -> page extraction and snippet fallback
+  -> embedding deduplication and relevance ranking
+  -> trained claim/evidence classifier
+  -> true | false | needs_review
 ```
 
-## Task Overview
+The system never turns missing evidence into a confident verdict.
 
-| | Subtask 1 — Evidence Selection + Veracity (Closed Evidence) | Subtask 2 — End-to-End Verification (Open Evidence) |
+## Setup
+
+Create or activate the environment used by the project, then install the
+dependencies:
+
+```powershell
+conda activate indicclaimver
+pip install -r requirements.txt
+```
+
+Ollama is optional. Install it and pull a model only if you need the optional
+CLI justification:
+
+```powershell
+ollama pull llama3.1:8b
+```
+
+Copy `.env.example` to `.env` in the repository root and put the Serper key
+there. Predictions come from local retrieval and the trained classifier; the
+summary LLM is not called during normal verification. The `.env` file is
+ignored by Git. Never put real keys in `.env.example`.
+
+Ollama normally serves at `http://localhost:11434`. The following variables
+are optional:
+
+| Variable | Default | Purpose |
 |---|---|---|
-| **Input** | Claim + a fixed evidence pool | Claim only |
-| **Output** | Top-3 most relevant evidence texts + `SUPPORTS`/`REFUTES` | Structured evidence summary + `SUPPORTS`/`REFUTES` + justification |
-| **Evidence source** | Provided evidence pool (13,333 items dev / 28,618 items test) | Open web (Indian fact-check sites, news outlets, Wikipedia) |
+| `SERPER_API_KEY` | none | Serper live-search key |
+| `OLLAMA_MODEL` | `llama3.1:8b` | Optional model for CLI justifications |
+| `OLLAMA_HOST` | `http://localhost:11434` | Optional Ollama server URL |
+| `ELEVENLABS_API_KEY` | none | ElevenLabs API key for speech-to-text and text-to-speech |
+| `ELEVENLABS_TTS_VOICE_ID` | `JBFqnCBsd6RMkjVDRZzb` | Optional ElevenLabs voice ID for spoken results |
+| `FACTCHECK_CLASSIFIER_MODEL` | local trained classifier | Classifier directory or Hugging Face model |
+| `FACTCHECK_RERANK_MODEL` | local trained retriever when available | Passage ranking model |
 
-**Label spec:** confirmed directly against the organizers' ground-truth data — every labeled example uses exactly `SUPPORTS` / `REFUTES`. There is no third "not enough info" label in this task, which shapes how no-evidence cases are handled (see below).
+Voice features are optional and require `ELEVENLABS_API_KEY` in the backend
+environment. Keep this key server-side; never expose it in frontend code or a
+`VITE_` variable. The text-to-speech voice can be changed with
+`ELEVENLABS_TTS_VOICE_ID`.
 
-## About the Dataset (provided by organizers)
+The default local model paths are retained for compatibility with the trained
+artifacts in this repository. Set the two `FACTCHECK_*_MODEL` variables when
+moving the models to a new deployment directory.
 
-| File | Items | Fields | Used for |
-|---|---|---|---|
-| `SubTask 1/train_subtask1.json` | 4,536 | `ID`, `Text`, `Evidence`, `Label` | Fine-tuning the retriever and classifier |
-| `SubTask 1/dev_subtask1.json` | 1,134 | Same as above | Validation / reporting metrics |
-| `SubTask 1/evidence_pool.json` | 13,333 | `ID`, `Evidence` | Dev/train-time retrieval corpus |
-| `SubTask 2/dev_subtask2.json` | 631 | `ID`, `Text`, `Label` | Validation for the open-evidence pipeline |
-| `Test SubTask 1/subtask1_{english,hindi,bengali,codemix}_test.json` | — | `ID`, `Text` | Final Subtask 1 predictions |
-| `Test SubTask 1/evidence_pool_test.json` | 28,618 | `ID`, `evidence` | Test-time retrieval corpus |
-| `Test SubTask 2/subtask2_{english,hindi,bengali,codemix}_test.json` | — | `ID`, `Text` | Final Subtask 2 predictions |
+## Run One Claim
 
-**A quirk to know about:** the train/dev evidence pool uses the key `"Evidence"` (capital E), while the test evidence pool uses `"evidence"` (lowercase). `subtask1/data_loader.py` normalizes this automatically — you don't need to handle it yourself, but it's worth knowing if you write your own loading code.
+From the repository root:
 
-The `data/` folder itself is **not committed** to this repo (organizer-provided, and too large) — you'll need to request it from the shared task organizers and place it under `data/` following the structure below.
+```powershell
+python -m factcheck `
+  --claim "India won the 2024 T20 World Cup" `
+  --language english `
+  --output result.json
+```
 
-## How the Pipeline Works
+The command runs local retrieval and trained classifier inference directly on
+the retrieved source passages. It returns the local `verdict`, confidence,
+evidence, sources, and stage timings. `--output` saves the same JSON to a file
+while it is also printed to the console.
 
-**Subtask 1 (closed evidence):**
-1. Build a FAISS vector index over the evidence pool using LaBSE sentence embeddings.
-2. Fine-tune LaBSE on `(claim, gold evidence)` pairs from the training set to specialize it for this retrieval task.
-3. Fine-tune mDeBERTa on `(claim, gold evidence, label)` triples for veracity classification.
-4. At inference: embed the claim, retrieve top-3 evidence via FAISS, classify SUPPORTS/REFUTES.
+Add `--with-justification` only when you want an additional Ollama-generated
+prose explanation. Normal verification does not call Ollama.
 
-**Subtask 2 (open evidence):**
-1. Retrieve candidate evidence via domain-restricted search (Indian fact-check sites and news outlets) plus the Wikipedia API.
-2. Deduplicate retrieved passages by embedding similarity.
-3. Summarize/justify using a **local Ollama model** (`llama3.1:8b`) — constrained to only draw from retrieved passages, so there's no hosted API dependency or rate limit for this step.
-4. Classify SUPPORTS/REFUTES by reusing the fine-tuned Subtask 1 classifier.
+## Frontend and API
 
-All models are pretrained-then-fine-tuned; nothing is trained from scratch.
+The React/Vite frontend is in `frontend/`; the FastAPI backend entrypoint is
+`backend/main.py` and serves the verifier API implemented in
+`factcheck/api.py`. The UI submits to `/api/check-claim` with the claim,
+language, and optional explanation flag. The API also exposes `/api/verify`
+for direct clients and accepts either `with_justification` or
+`include_justification`.
 
-## Results (on organizer-provided dev data)
+For local development, copy `.env.example` to `.env` in the repository root and
+enter your Serper key there. In PowerShell:
+
+```powershell
+Copy-Item .env.example .env
+notepad .env
+```
+
+Fill `SERPER_API_KEY` in Notepad, save, and close it.
+Keep `FACTCHECK_API_KEY` blank locally. The backend loads `.env` at startup, so
+stop and restart Uvicorn after changing it. Keep `.env` private and never
+commit it. Because the API binds to localhost, no internal API key is needed:
+
+```powershell
+# Terminal 1: API
+conda run -n indicclaimver uvicorn backend.main:app --host 127.0.0.1 --port 8000
+
+# Terminal 2: frontend
+cd frontend
+npm ci
+npm run dev
+```
+
+For production, Docker Compose builds the frontend into Nginx, routes `/api/*`
+through Caddy to FastAPI, and injects the required `FACTCHECK_API_KEY`
+server-side. Ollama remains on the private container network. See
+[DEPLOY_VULTR.md](DEPLOY_VULTR.md) for GPU, DNS, TLS, and deployment steps.
+
+The command prints a result like:
+
+```json
+{
+  "claim": "India won the 2024 T20 World Cup",
+  "language": "english",
+  "verdict": "true",
+  "confidence": 0.93,
+  "evidence": "...",
+  "sources": [
+    {"title": "Source title", "url": "https://example.com/article"}
+  ],
+  "justification": "..."
+}
+```
+
+Supported languages are `english`, `hindi`, `bengali`, and `codemix`.
+
+A claim that does not meet the evidence or confidence requirements returns
+`"verdict": "needs_review"` and a `reason`, such as
+`no_relevant_evidence` or `confidence_below_threshold`.
+
+## Published Models and Dev Results
+The fine-tuned models are published on Hugging Face:
+| Model | Use in this project | Hugging Face repository |
+|---|---|---|
+| LaBSE retriever | Ranks and deduplicates retrieved evidence passages | [harshdevjha/indicclaimver-labse-retriever](https://huggingface.co/harshdevjha/indicclaimver-labse-retriever) |
+| mDeBERTa classifier | Classifies claim/evidence pairs as `SUPPORTS` or `REFUTES` | [harshdevjha/indicclaimver-mdeberta-classifier](https://huggingface.co/harshdevjha/indicclaimver-mdeberta-classifier) |
+
+Reported performance on the development data:
 
 | Metric | Off-the-shelf LaBSE | Fine-tuned LaBSE (this repo) |
 |---|---|---|
@@ -76,186 +174,89 @@ All models are pretrained-then-fine-tuned; nothing is trained from scratch.
 |---|---|---|---|
 | Fine-tuned mDeBERTa | **0.89** | 0.92 | 0.85 |
 
-## Repository Structure
+These are model development-set metrics, not live per-claim confidence or
+accuracy guarantees.
 
-```
-IndicClaim-FIRE/
-├── README.md
-├── IndicClaimVer_Final_Plan.md        # Detailed step-by-step implementation plan
-├── requirements.txt
-├── .gitignore
-│
-├── subtask1/                          # Closed-domain retrieval + veracity prediction
-│   ├── data_loader.py                 # Loads/normalizes all dataset files (Evidence/evidence key quirk handled here)
-│   ├── validate_submission.py         # Validator for both subtasks' submission JSON files
-│   ├── build_faiss_index.py           # Builds FAISS index from an evidence pool
-│   ├── retriever.py                   # EvidenceRetriever: search() / search_batch() over a FAISS index
-│   ├── finetune_retriever.py          # Fine-tunes LaBSE on (claim, gold evidence) pairs
-│   ├── evaluate_retrieval.py          # Success@3 / nDCG@3 on dev_subtask1.json
-│   ├── finetune_classifier.py         # Fine-tunes mDeBERTa on (claim, gold evidence, label) triples
-│   ├── evaluate_classifier.py         # Macro-F1 + per-class report on dev_subtask1.json
-│   ├── generate_subtask1_submission.py # Produces the 4 Subtask 1 submission files
-│   └── outputs/
-│       ├── English_subtask1.json
-│       ├── Hindi_subtask1.json
-│       ├── Bengali_subtask1.json
-│       └── CodeMix_subtask1.json
-│
-├── subtask2/                          # Open-domain retrieval + summarization + veracity
-│   ├── retrieval.py                   # Domain-restricted web search + Wikipedia + fetch + dedup
-│   ├── summarize.py                   # Ollama-based evidence summarization & justification
-│   ├── classify.py                    # Reuses the fine-tuned Subtask 1 classifier (SUPPORTS/REFUTES)
-│   ├── generate_submission.py         # Orchestrates retrieval → summarization → classification → justification
-│   ├── retry_flagged.py               # Retries claims sitting in a *_needs_review.json file
-│   ├── recover_lost_codemix.py        # Reconciles main + review files against the test set (finds truly missing IDs)
-│   ├── rebuild_review_files.py        # Rebuilds a *_needs_review.json file from scratch via diff, if it's ever lost
-│   └── outputs/
-│       ├── English_subtask2.json
-│       ├── Hindi_subtask2.json
-│       ├── Bengali_subtask2.json
-│       ├── Codemix_subtask2.json
-│       └── quality_flagged_for_requalify.json  # Audit trail: claims where the justifier disagreed/refused
-│
-├── diagnose_missing.py                 # Stage-by-stage diagnostic for why a claim has no evidence
-│                                        # (search → fetch → Wikipedia → dedup → summarizer)
-│
-├── data/                                # Dataset (provided by organizers, not committed — see "About the Dataset")
-│   ├── SubTask 1/
-│   ├── SubTask 2/
-│   ├── Test SubTask 1/
-│   └── Test SubTask 2/
-│
-└── tests/
-    └── test_subtask2_utils.py
+
+### Fetch and Use the Published Models
+
+The project loads local model folders by default. To use the published models instead, set the model variables in PowerShell before running the verifier:
+
+```powershell
+$env:FACTCHECK_CLASSIFIER_MODEL = "harshdevjha/indicclaimver-mdeberta-classifier"
+$env:FACTCHECK_RERANK_MODEL = "harshdevjha/indicclaimver-labse-retriever"
+
+python -m factcheck `
+  --claim "India won the 2024 T20 World Cup" `
+  --language english
 ```
 
-## Setup
+Transformers and Sentence Transformers fetch the repositories from Hugging Face on first use and cache them locally; subsequent runs load from that cache. The same repositories can be loaded directly from Python:
 
-```bash
-git clone https://github.com/harshdevjha/IndicClaim-FIRE.git
-cd IndicClaim-FIRE
-python -m venv venv
-source venv/bin/activate      # venv\Scripts\activate on Windows
-pip install -r requirements.txt
+```python
+from sentence_transformers import SentenceTransformer
+from transformers import AutoModelForSequenceClassification, AutoTokenizer
+
+retriever = SentenceTransformer(
+    "harshdevjha/indicclaimver-labse-retriever"
+)
+classifier_id = "harshdevjha/indicclaimver-mdeberta-classifier"
+tokenizer = AutoTokenizer.from_pretrained(classifier_id)
+classifier = AutoModelForSequenceClassification.from_pretrained(classifier_id)
 ```
 
-A GPU is required for the fine-tuning steps (a free Google Colab GPU is sufficient). CPU is fine for data loading, inference, and validation. If you just want to *use* the already fine-tuned models from Hugging Face, you can skip the fine-tuning steps entirely.
+Both models are public, so a Hugging Face token is not needed unless Hub access requirements change. The classifier is for claim/evidence pairs; the retriever produces embeddings for passage ranking, not verdict labels.
 
-You'll also need:
+## Python API
 
-- **Ollama installed locally** ([ollama.com/download](https://ollama.com/download)), with a model pulled: `ollama pull llama3.1:8b`. Ollama serves on `http://localhost:11434` automatically — nothing else to start. Override via the `OLLAMA_MODEL` / `OLLAMA_HOST` env vars.
-- A **search API key** (`SERPER_API_KEY`) for Subtask 2 open-web retrieval.
-- A **Hugging Face token** (`HF_TOKEN`) if you use gated models like mDeBERTa.
+The same verifier can be called from a web server, browser extension, or UI:
 
-## Quick Start
+```python
+from factcheck import check_claim
 
-### 0. Sanity Check
-
-```bash
-cd subtask1
-python data_loader.py --data_root "../data"
+result = check_claim(
+    "India won the 2024 T20 World Cup",
+    language="english",
+)
+print(result["verdict"])
 ```
 
-### Option A — Use the pretrained models from Hugging Face (recommended for most users)
+## Retrieval Design
 
-Skip straight to building the test-time index and generating predictions:
+Search uses language-specific trusted-source allow-lists first, including
+fact-check, official, news, and sports sources, then an
+unrestricted Serper fallback for claims that are not covered by those sites.
+Wikipedia is queried in the selected language. Pages are extracted when
+possible, with search snippets as a fallback. Duplicate passages are removed
+with embedding similarity and remaining passages are ranked against the claim.
 
-```bash
-cd subtask1
-python build_faiss_index.py --evidence_pool "../data/Test SubTask 1/evidence_pool_test.json" \
-  --output_prefix indices/test_finetuned --model harshdevjha/indicclaimver-labse-retriever
-python generate_subtask1_submission.py --test_claims "../data/Test SubTask 1/subtask1_english_test.json" \
-  --index_prefix indices/test_finetuned --model harshdevjha/indicclaimver-mdeberta-classifier \
-  --output outputs/English_subtask1.json
-# repeat for hindi/bengali/codemix
+Only two generated query variants are searched. Each query is capped at three
+allow-list batches, page extraction runs concurrently, and embedding models
+load lazily. These limits keep one live check from multiplying into dozens of
+serial network and model operations.
+
+## Project Layout
+
+```text
+factcheck/
+  __main__.py       # python -m factcheck
+  cli.py            # command-line interface
+  verifier.py       # public true/false/needs_review API
+  retrieval.py      # live search, page extraction, ranking
+  summarize.py      # grounded Ollama calls
+  classifier.py     # trained classifier adapter
+
+models/
+  retriever/        # trained passage-ranking model
+  classifier/       # trained claim/evidence classifier
 ```
 
-### Option B — Reproduce fine-tuning from scratch
+The project contains only the live verification runtime and the trained model
+artifacts it needs. New application code should import `factcheck`.
 
-```bash
-cd subtask1
-python build_faiss_index.py --evidence_pool "../data/SubTask 1/evidence_pool.json" --output_prefix indices/devtrain
-python evaluate_retrieval.py --dev_file "../data/SubTask 1/dev_subtask1.json" --index_prefix indices/devtrain
-python finetune_retriever.py --train_file "../data/SubTask 1/train_subtask1.json"
-python finetune_classifier.py --train_file "../data/SubTask 1/train_subtask1.json" --dev_file "../data/SubTask 1/dev_subtask1.json"
-python evaluate_classifier.py --dev_file "../data/SubTask 1/dev_subtask1.json" --model_dir finetuned_mdeberta_classifier
-python build_faiss_index.py --evidence_pool "../data/Test SubTask 1/evidence_pool_test.json" --output_prefix indices/test_finetuned --model finetuned_labse_retriever
-python generate_subtask1_submission.py --test_claims "../data/Test SubTask 1/subtask1_english_test.json" --index_prefix indices/test_finetuned --output outputs/English_subtask1.json
-# repeat generate_subtask1_submission.py for hindi/bengali/codemix
-```
+## Limitations
 
-### Subtask 2
-
-```bash
-cd subtask2
-export SERPER_API_KEY=your_key_here
-python -m subtask2.generate_submission --test_claims "../data/Test SubTask 2/subtask2_english_test.json" --language english --output outputs/English_subtask2.json
-# repeat for hindi/bengali/codemix
-```
-
-If a run gets interrupted or claims end up flagged with no evidence:
-
-```bash
-python retry_flagged.py --output outputs/English_subtask2.json --language english
-```
-
-If a `*_needs_review.json` file is ever lost or deleted, rebuild it from the main output + test file (no data is actually lost — it's a diff, not a restore):
-
-```bash
-python rebuild_review_files.py --test_claims "../data/Test SubTask 2/subtask2_english_test.json" --output outputs/English_subtask2.json
-```
-
-To understand *why* a specific claim has no evidence (search vs. fetch vs. Wikipedia vs. summarizer):
-
-```bash
-python ../diagnose_missing.py --review_file outputs/English_subtask2_needs_review.json --language english --n 8
-```
-
-### Validation
-
-```bash
-cd subtask1
-python validate_submission.py --subtask 1 --submission outputs/English_subtask1.json \
-  --test_claims "../data/Test SubTask 1/subtask1_english_test.json" \
-  --evidence_pool "../data/Test SubTask 1/evidence_pool_test.json"
-
-python validate_submission.py --subtask 2 --submission ../subtask2/outputs/English_subtask2.json \
-  --test_claims "../data/Test SubTask 2/subtask2_english_test.json"
-```
-
-Repeat both for Hindi, Bengali, and CodeMix before submitting.
-
-## Handling Claims With No Retrievable Evidence
-
-Because the task only allows `SUPPORTS`/`REFUTES` (no "not enough info" label), claims where the pipeline could not retrieve any relevant evidence are handled explicitly rather than silently guessed at or dropped:
-
-- Such claims are written to `outputs/<Lang>_subtask2_needs_review.json` first.
-- For final submission, unresolved no-evidence claims default to `Prediction: REFUTES`, with an `Evidence`/`Justification` that states plainly no evidence was retrievable — never a fabricated justification.
-- Separately, a quality pass scans every real classification for cases where the justification step itself disagreed with or refused to justify the predicted label (`outputs/quality_flagged_for_requalify.json`). These get their `Justification` rewritten from their own retrieved evidence to give real context, keeping the original label. A small number of these (hate-speech/violence-adjacent claims where even the summarizer refused) have no usable evidence at all — those are explicitly marked as unverified rather than backed by fabricated evidence, and flagged for manual review.
-
-## Final Submission Checklist
-
-Per shared-task rules, the final zip should contain:
-
-- All 8 prediction JSON files (`subtask1/outputs/*.json`, `subtask2/outputs/*.json`)
-- All source code (`.py` files)
-- `README.md`, `requirements.txt`, `IndicClaimVer_Final_Plan.md`
-
-**Do NOT include:**
-- `data/` (too large; provided by organizers)
-- Large model weights (`finetuned_*/`, `*_checkpoints/`, `indices/*.faiss`) — link to the Hugging Face models instead
-- Dev-only artifacts: `tmp_check_deps.py`, `tree.txt`, `__pycache__/`
-
-Run `validate_submission.py` on all 8 files immediately before zipping — you get 3 submission attempts total via the official Google Form.
-
-## Evaluation Metrics (dev-set tracking)
-
-- Subtask 1 retrieval: Success@3, nDCG@3
-- Subtask 1 & 2 veracity: macro F1-score (`SUPPORTS` vs. `REFUTES`)
-<<<<<<< HEAD
-
-## Citation
-
-If you use this pipeline or the fine-tuned models, please cite the IndicClaimVer@FIRE-2026 shared task and link back to this repository and the model cards above.
-=======
->>>>>>> 3f48aac96e77f0536fdf7ac0d9f7f2cc89a0ed56
+This is evidence-assisted verification, not a guarantee of truth. Search
+coverage, page availability, source quality, model calibration, and rapidly
+changing events can all affect the result. Treat `needs_review` as a normal
+and useful outcome for claims that require human judgment.

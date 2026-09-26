@@ -1,0 +1,69 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+      FACTCHECK_REQUIRE_API_KEY: "true"
+      FACTCHECK_CLASSIFIER_MODEL: ${FACTCHECK_CLASSIFIER_MODEL:-harshdevjha/indicclaimver-mdeberta-classifier}
+      FACTCHECK_RERANK_MODEL: ${FACTCHECK_RERANK_MODEL:-harshdevjha/indicclaimver-labse-retriever}
+      HF_HOME: /var/cache/huggingface
+    depends_on:
+      - ollama
+    expose:
+      - "8000"
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - huggingface_cache:/var/cache/huggingface
+
+  ollama:
+    image: ollama/ollama:latest
+    restart: unless-stopped
+    volumes:
+      - ollama_data:/root/.ollama
+    expose:
+      - "11434"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+
+  frontend:
+    build:
+      context: ./frontend
+    restart: unless-stopped
+    expose:
+      - "8080"
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    profiles: [public]
+    environment:
+      FACTCHECK_DOMAIN: ${FACTCHECK_DOMAIN:?Set FACTCHECK_DOMAIN in .env}
+      FACTCHECK_API_KEY: ${FACTCHECK_API_KEY:?Set FACTCHECK_API_KEY in .env}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - api
+      - frontend
+
+volumes:
+  huggingface_cache:
+  ollama_data:
+  caddy_data:
+  caddy_config:
