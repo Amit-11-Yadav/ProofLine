@@ -1,0 +1,46 @@
+envVarGroups:
+  - name: indicclaimver-secrets
+    envVars:
+      - key: FACTCHECK_API_KEY
+        generateValue: true
+
+services:
+  - type: pserv
+    name: indicclaimver-api
+    runtime: docker
+    region: singapore
+    plan: 2c-8g
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    disk:
+      name: huggingface-cache
+      mountPath: /var/cache/huggingface
+      sizeGB: 10
+    envVars:
+      - fromGroup: indicclaimver-secrets
+      - key: SERPER_API_KEY
+        sync: false
+      - key: ELEVENLABS_API_KEY
+        sync: false
+      - key: FACTCHECK_REQUIRE_API_KEY
+        value: "true"
+      - key: FACTCHECK_CLASSIFIER_MODEL
+        value: harshdevjha/indicclaimver-mdeberta-classifier
+      - key: FACTCHECK_RERANK_MODEL
+        value: harshdevjha/indicclaimver-labse-retriever
+
+  - type: web
+    name: indicclaimver-web
+    runtime: docker
+    region: singapore
+    plan: 0.5c-512mb
+    dockerfilePath: ./frontend/Dockerfile.render
+    dockerContext: .
+    healthCheckPath: /healthz
+    envVars:
+      - fromGroup: indicclaimver-secrets
+      - key: API_HOST
+        fromService:
+          type: pserv
+          name: indicclaimver-api
+          property: host

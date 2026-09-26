@@ -1,0 +1,19 @@
+:{$PORT:10000} {
+	encode zstd gzip
+
+	handle /api/* {
+		reverse_proxy {$API_HOST}:8000 {
+			header_up X-API-Key {$FACTCHECK_API_KEY}
+		}
+	}
+
+	handle /healthz {
+		respond "ok" 200
+	}
+
+	handle {
+		root * /srv
+		try_files {path} /index.html
+		file_server
+	}
+}

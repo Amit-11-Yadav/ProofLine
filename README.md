@@ -129,10 +129,10 @@ npm ci
 npm run dev
 ```
 
-For production, Docker Compose builds the frontend into Nginx, routes `/api/*`
-through Caddy to FastAPI, and injects the required `FACTCHECK_API_KEY`
-server-side. Ollama remains on the private container network. See
-[DEPLOY_VULTR.md](DEPLOY_VULTR.md) for GPU, DNS, TLS, and deployment steps.
+For production on Render, the Blueprint deploys a public Caddy service and a
+private FastAPI service. Caddy serves the frontend, routes `/api/*`, and
+injects the API key server-side. See [DEPLOY_RENDER.md](DEPLOY_RENDER.md) for
+setup and required environment variables.
 
 The command prints a result like:
 
