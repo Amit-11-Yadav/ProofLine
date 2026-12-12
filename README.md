@@ -260,3 +260,13 @@ This is evidence-assisted verification, not a guarantee of truth. Search
 coverage, page availability, source quality, model calibration, and rapidly
 changing events can all affect the result. Treat `needs_review` as a normal
 and useful outcome for claims that require human judgment.
+
+## 🏆 Hackathon Win
+ProofLine won the **ElevenLabs Track Prize** at **Hacknex 2026**.
+
+## Team
+| Name | Role |
+|------|------|
+| [Amit Kumar Yadav](https://github.com/Amit-11-Yadav) | Backend development |
+| [Dev](https://github.com/harshdevjha) | ML model |
+| [Dheeraj](https://github.com/dheerajpatel003300-svg) | Project integration and coordination |
